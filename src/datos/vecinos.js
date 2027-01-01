@@ -1,8 +1,26 @@
 // Vecinos y lo que dicen cuando no hay misión
-// Vecinos
-const N={truus:{n:'Truus',x:304,y:500},kees:{n:'Kees',x:282,y:392},noor:{n:'Noor',x:296,y:252},anna:{n:'Anna',x:196,y:206}};
-const SMALL={truus:['Lekker weertje, hè?','Qué buen tiempo, ¿eh?'],kees:['Alles rustig op het water.','Todo tranquilo en el agua.'],noor:['Alles is vers vandaag!','¡Hoy está todo fresco!'],anna:['Hoi! Lekker aan het leren?','¡Hola! ¿Qué tal va ese estudio?']};
-// Vecinos nuevos: [nombre, aspecto]
-Object.assign(N,{els:{n:'Els'},daan:{n:'Daan'},henk:{n:'Opa Henk'},sanne:{n:'Sanne'},mo:{n:'Mo'},lotte:{n:'Lotte'},joris:{n:'Joris'},fatima:{n:'Fatima'},wit:{n:'De heer De Wit'},vos:{n:'Dokter Vos'},bram:{n:'Bram'},sofie:{n:'Sofie'},sem:{n:'Sem'},ria:{n:'Ria'},karin:{n:'Karin'},jip:{n:'Jip'}});
-Object.assign(SMALL,{els:['Hoi! Wil je een kopje thee?','¡Hola! ¿Quieres una taza de té?'],daan:['Zullen we voetballen?','¿Jugamos al fútbol?'],henk:['Ah, daar ben je weer!','¡Ah, ya estás aquí otra vez!'],sanne:['Hoi! Nog een koffie?','¡Hola! ¿Otro café?'],mo:['Hallo! Zeg het maar.','¡Hola! Dime.'],lotte:['Leuke jas heb je aan!','¡Qué chulo el abrigo que llevas!'],joris:['Goede reis!','¡Buen viaje!'],fatima:['Hé! Doet je fiets het nog?','¡Eh! ¿Te funciona la bici?'],wit:['Goedemiddag. Kan ik u helpen?','Buenas tardes. ¿Puedo ayudarle?'],vos:['Hoi! Voel je je al beter?','¡Hola! ¿Ya te encuentras mejor?'],bram:['Heb je een verzoeknummer?','¿Quieres pedir alguna canción?'],sofie:['Heerlijk, dat zonnetje!','¡Qué gusto, este solecito!'],sem:['Hé, alles goed?','¡Eh! ¿Todo bien?'],ria:['En, bevalt het huis?','¿Qué, te gusta la casa?'],karin:['Lukt het allemaal?','¿Te vas apañando?'],jip:['Kom op, dansen!','¡Venga, a bailar!']});
-N.kiki={n:'Kiki'};N.willem={n:'Willem'};SMALL.kiki=['Hoi! Heb je al gezwommen?','¡Hola! ¿Ya te has bañado?'];SMALL.willem=['Fijn om hier te wonen.','Qué gusto vivir aquí.'];
+const N={};
+const SMALL={};
+const vecino=(k,n,nl)=>{N[k]={n};SMALL[k]=T(nl)};
+vecino('truus','Truus','Lekker weertje, hè?');
+vecino('kees','Kees','Alles rustig op het water.');
+vecino('noor','Noor','Alles is vers vandaag!');
+vecino('anna','Anna','Hoi! Lekker aan het leren?');
+vecino('els','Els','Hoi! Wil je een kopje thee?');
+vecino('daan','Daan','Zullen we voetballen?');
+vecino('henk','Opa Henk','Ah, daar ben je weer!');
+vecino('sanne','Sanne','Hoi! Nog een koffie?');
+vecino('mo','Mo','Hallo! Zeg het maar.');
+vecino('lotte','Lotte','Leuke jas heb je aan!');
+vecino('joris','Joris','Goede reis!');
+vecino('fatima','Fatima','Hé! Doet je fiets het nog?');
+vecino('wit','De heer De Wit','Goedemiddag. Kan ik u helpen?');
+vecino('vos','Dokter Vos','Hoi! Voel je je al beter?');
+vecino('bram','Bram','Heb je een verzoeknummer?');
+vecino('sofie','Sofie','Heerlijk, dat zonnetje!');
+vecino('sem','Sem','Hé, alles goed?');
+vecino('ria','Ria','En, bevalt het huis?');
+vecino('karin','Karin','Lukt het allemaal?');
+vecino('jip','Jip','Kom op, dansen!');
+vecino('kiki','Kiki','Hoi! Heb je al gezwommen?');
+vecino('willem','Willem','Fijn om hier te wonen.');

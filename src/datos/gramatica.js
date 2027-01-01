@@ -1,11 +1,12 @@
-// Gramática: explicación corta y frases para ordenar
-// Gramática: explicación corta y frases para ordenar
+// Gramática: frases para ordenar de cada capítulo. El título y la explicación están en src/textos/<idioma>/mundo.js.
+// GR: capítulo: [título, explicación, [[frase, traducción]]]
 const GR={
-2:['Mi, tu y los plurales','«Mijn» es mi y «jouw» es tu; no cambian nunca. Para el plural se añade casi siempre <b>-en</b> (boek, boeken) y a veces <b>-s</b> (tafel, tafels). En plural el artículo es siempre <b>de</b>: het boek, de boeken.',[['Dit is mijn familie','Esta es mi familia'],['Ik heb twee boeken','Tengo dos libros'],['Is dit jouw stoel','¿Es esta tu silla?'],['Wij hebben een grote tafel','Tenemos una mesa grande']]],
-3:['Niet y geen','«Geen» niega cosas sin artículo o con «een»: ik wil <b>geen</b> soep. «Niet» niega lo demás: ik drink <b>niet</b>, het is <b>niet</b> duur. Para preguntar, el verbo va delante: <b>Wil je</b> koffie?',[['Ik wil geen koffie','No quiero café'],['De jas is niet duur','El abrigo no es caro'],['Hoeveel kost de broek','¿Cuánto cuesta el pantalón?'],['Wil je thee of sap','¿Quieres té o zumo?']]],
-4:['El verbo va segundo y la hora','En una frase normal el verbo ocupa siempre el segundo sitio: <b>Vandaag ga</b> ik naar Utrecht. Y ojo con la hora: «half drie» no son las tres y media, son <b>las dos y media</b>, media hora antes de las tres.',[['Vandaag ga ik naar Utrecht','Hoy voy a Utrecht'],['Morgen neem ik de trein','Mañana cojo el tren'],['Het is half drie','Son las dos y media'],['Het hotel is naast het museum','El hotel está al lado del museo']]],
-5:['Poder, querer y tener que','Con «kunnen», «moeten», «mogen» y «willen» el otro verbo se va <b>al final</b> de la frase y no cambia: ik <b>moet</b> morgen <b>werken</b>.',[['Ik moet morgen werken','Mañana tengo que trabajar'],['Ik wil een afspraak maken','Quiero pedir una cita'],['Kun je mij helpen','¿Puedes ayudarme?'],['Mag ik jouw pen gebruiken','¿Puedo usar tu boli?']]],
-6:['Contar lo que hiciste','El pasado se hace con «hebben» y un participio, casi siempre con <b>ge-</b>, al final: ik <b>heb</b> friet <b>gegeten</b>. Con «geweest» y verbos de ir a un sitio se usa «zijn»: ik <b>ben</b> in Utrecht <b>geweest</b>.',[['Ik heb een ijsje gegeten','He comido un helado'],['Wij hebben veel gelachen','Nos hemos reído mucho'],['Ik ben op het strand geweest','He estado en la playa'],['Heb jij de zee gezien','¿Has visto el mar?']]],
-'7vivir':['Repaso final','Verbo en segundo lugar, y el otro verbo al final.',[['Ik wil deze woning huren','Quiero alquilar este piso'],['Morgen verhuizen wij','Mañana nos mudamos'],['Kun je de verwarming repareren','¿Puedes reparar la calefacción?']]],
-'7trabajar':['Repaso final','Verbo en segundo lugar, y el otro verbo al final.',[['Ik heb een vraag','Tengo una pregunta'],['Vandaag begin ik om negen uur','Hoy empiezo a las nueve'],['Wij moeten het project afmaken','Tenemos que terminar el proyecto']]],
-'7colegas':['Repaso final','Verbo en segundo lugar, y el otro verbo al final.',[['Zullen we morgen afspreken','¿Quedamos mañana?'],['Gisteravond hebben wij gedanst','Anoche bailamos'],['Wil je nog even blijven','¿Quieres quedarte un rato más?']]]};
+2:['Dit is mijn familie','Ik heb twee boeken','Is dit jouw stoel','Wij hebben een grote tafel'],
+3:['Ik wil geen koffie','De jas is niet duur','Hoeveel kost de broek','Wil je thee of sap'],
+4:['Vandaag ga ik naar Utrecht','Morgen neem ik de trein','Het is half drie','Het hotel is naast het museum'],
+5:['Ik moet morgen werken','Ik wil een afspraak maken','Kun je mij helpen','Mag ik jouw pen gebruiken'],
+6:['Ik heb een ijsje gegeten','Wij hebben veel gelachen','Ik ben op het strand geweest','Heb jij de zee gezien'],
+'7vivir':['Ik wil deze woning huren','Morgen verhuizen wij','Kun je de verwarming repareren'],
+'7trabajar':['Ik heb een vraag','Vandaag begin ik om negen uur','Wij moeten het project afmaken'],
+'7colegas':['Zullen we morgen afspreken','Gisteravond hebben wij gedanst','Wil je nog even blijven']};
+for(const k in GR)GR[k]=[...TXT.gramatica[k],GR[k].map(f=>[f,dic(f)])];

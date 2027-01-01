@@ -11,22 +11,21 @@ function meta(){const p=paso();if(st.fase=='casa')return['klinkerdam',null];if(s
 function flecha(){const m=meta();if(!m)return null;const[k,q]=m;if(k&&k!=mk_)return salidaHacia(k);if(!q)return null;if(q.npc)return NP.find(n=>n.npc==q.npc);if(q.riv)return q;return O.filter(o=>q.w?o.w==q.w:o.uso==q.uso).sort((a,b)=>dist(a,me.x,me.y)-dist(b,me.x,me.y))[0]}
 const kn=z=>zone(z).filter(i=>st.known[i]).length,faltan=p=>p.z.flatMap(z=>zone(z)).filter(i=>!st.known[i]);
 const lugar=n=>{const k=donde(n);return k&&k!=mk_?` (${MAPA[k].n})`:''};
-function goal(){if(st.fase=='casa')return['Ga naar buiten','Sal a la calle por la puerta de abajo'];if(st.ganso)return['Waar is de gans?','Busca al ganso entre los puestos del mercado'];
-  const p=paso();if(!p||p.t=='end')return['Goed gedaan!',st.hecho7[st.foco]?'Has terminado la historia. Quedan retos, recetas y otros enfoques':'¡Muy bien!'];const nn=p.n&&N[p.n].n,hab_=[`Praat met ${nn}`,`Habla con ${nn}${p.n?lugar(p.n):''}`];
-  if(p.t=='words')return st.ch==1&&!kn(0)&&p.z==0?['Vertaal de fiets','Acércate a la bicicleta y pulsa Traducir']:[`${Math.min(kn(p.z),p.k)} / ${p.k} woorden`,st.ch==1?p.z==0?'Traduce cosas del pueblo':'Traduce cosas de este lado del canal':'Traduce cosas nuevas'+(PISTA[p.z]?': '+PISTA[p.z]:'')];
-  if(p.t=='find'){const f=p.l[st.find];return[f[1],fallos>1?`Busca: ${W[f[0]][2]}`:f[2].replace('___','…')]}
-  if(p.t=='quiz'&&faltan(p).length){const n=p.z.flatMap(z=>zone(z)).length;return[`${n-faltan(p).length} / ${n} woorden`,`Traduce las que te faltan y ve a hablar con ${nn}`]}
-  if(p.t=='dish'){const r=REC[p.r];if(!st.rec[p.r])return hab_;if(st.plat.some(a=>a[0]==p.r))return[`Breng de ${r.n} naar ${nn}`,`Lleva la comida a ${nn}`+lugar(p.n)];return[`Maak de ${r.n}`,'Cocínala en tu casa'+(r.ing.every(i=>st.ing[i])?'':'. Te falta: '+r.ing.filter(i=>!st.ing[i]).map(i=>ING[i][2]).join(', '))]}
+function goal(){if(st.fase=='casa')return['Ga naar buiten',TXT.objetivo.salir];if(st.ganso)return['Waar is de gans?',TXT.objetivo.ganso];
+  const p=paso();if(!p||p.t=='end')return['Goed gedaan!',st.hecho7[st.foco]?TXT.objetivo.terminada:TXT.objetivo.bien];const nn=p.n&&N[p.n].n,hab_=[`Praat met ${nn}`,TXT.objetivo.habla(nn)+(p.n?lugar(p.n):'')];
+  if(p.t=='words')return st.ch==1&&!kn(0)&&p.z==0?['Vertaal de fiets',TXT.objetivo.bici]:[`${Math.min(kn(p.z),p.k)} / ${p.k} woorden`,st.ch==1?p.z==0?TXT.objetivo.pueblo:TXT.objetivo.canal:TXT.objetivo.nuevas(TXT.pistas[p.z])];
+  if(p.t=='find'){const f=p.l[st.find];return[f[1],fallos>1?TXT.objetivo.busca(W[f[0]][2]):f[2].replace('___','…')]}
+  if(p.t=='quiz'&&faltan(p).length){const n=p.z.flatMap(z=>zone(z)).length;return[`${n-faltan(p).length} / ${n} woorden`,TXT.objetivo.faltan(nn)]}
+  if(p.t=='dish'){const r=REC[p.r];if(!st.rec[p.r])return hab_;if(st.plat.some(a=>a[0]==p.r))return[`Breng de ${r.n} naar ${nn}`,TXT.objetivo.lleva(nn)+lugar(p.n)];return[`Maak de ${r.n}`,TXT.objetivo.cocina(r.ing.filter(i=>!st.ing[i]).map(i=>ING[i][2]))]}
   return hab_}
-const PISTA={2:'en casa de Els',3:'en la calle y en las tiendas de Winkelbeek',4:'por las calles de Spoordrecht',5:'en el ayuntamiento y la consulta',6:'en la playa','7vivir':'en tu piso','7trabajar':'en la oficina','7colegas':'en la fiesta'};
 const pagar=n=>{st.mon=Math.max(0,st.mon+n);hud()};
 function sig(){st.step++;st.find=0;fallos=0;guarda();hud();setTimeout(entrada,60)}
 function entrada(){const p=paso();if(!p||busy&&p.t!='end')return;if(p.t=='words'&&kn(p.z)>=p.k)return sig();if(p.t=='find')say(p.l[st.find][1]);if(p.t=='end')finCapitulo()}
-function trasPalabra(){const p=paso();if(p?.t=='words'&&kn(p.z)>=p.k){toast(`¡${p.k} palabras! Sigue con ${N[p.n].n}.`);sig()}else if(p?.t=='quiz'&&!faltan(p).length)toast(`Ya las conoces todas. Habla con ${N[p.n].n}.`);hud();guarda()}
+function trasPalabra(){const p=paso();if(p?.t=='words'&&kn(p.z)>=p.k){toast(TXT.avisos.palabras(p.k,N[p.n].n));sig()}else if(p?.t=='quiz'&&!faltan(p).length)toast(TXT.avisos.todas(N[p.n].n));hud();guarda()}
 function habla(k){const n=NP.find(a=>a.npc==k);if(n&&!n.fijo){encara(n,me);n.esp=6}if(n)encara(me,n);
-  const p=paso();if(!st.tolk&&k!='truus')return dialog(k,[T('Eh… eh…','','Abre la boca, pero no le salen las palabras. Truus te hace señas desde su casa.')]);
+  const p=paso();if(!st.tolk&&k!='truus')return dialog(k,[T('Eh… eh…')]);
   if(p&&p.n==k&&p.t!='words'&&p.t!='find'&&!st.ganso)return mision(p,k);
-  if(buscando())return dialog(k,[T('Heb je het al gevonden?','¿Ya lo has encontrado?')],()=>{hud();toast('Busca lo que te han pedido. Mira arriba si no te acuerdas.')});
+  if(buscando())return dialog(k,[T('Heb je het al gevonden?')],()=>{hud();toast(TXT.avisos.buscaLoPedido)});
   const r=Object.keys(REC).find(r=>REC[r].q==k&&st.rec[r]!=2&&recetaLista(r));if(r&&!(p?.t=='dish'&&p.r==r))return encargo(r,()=>hud());
   menuVecino(k)}
 const recetaLista=r=>REC[r].cap==8?!!Object.keys(st.hecho7).length:st.ch>REC[r].cap||st.ch==REC[r].cap&&(r!='tosti'?st.step>=2:paso()?.t=='dish'||st.step>9);

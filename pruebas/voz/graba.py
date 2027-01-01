@@ -29,6 +29,6 @@ if __name__=='__main__':
     with Pool(4) as p:O=p.map(uno,L,chunksize=12)
     P={}
     for x,o in zip(L,O):P.setdefault(x['c'],{})[x['k']]=base64.b64encode(open(o,'rb').read()).decode()
-    os.makedirs('/tmp/g/voz',exist_ok=True)
-    for c in P:json.dump(P[c],open(f'/tmp/g/voz/{c}.json','w'),ensure_ascii=False,separators=(',',':'))
-    print({c:os.path.getsize(f'/tmp/g/voz/{c}.json')//1024 for c in P})
+    V=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','recursos','voz')
+    for c in P:json.dump(P[c],open(f'{V}/{c}.json','w'),ensure_ascii=False,separators=(',',':'))
+    print({c:os.path.getsize(f'{V}/{c}.json')//1024 for c in P})

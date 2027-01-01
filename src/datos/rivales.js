@@ -1,4 +1,19 @@
-// Rivales de los combates y letras que se ganan
-// Rivales: [nombre, español, vida, frase, traducción]
-const FOE={gans:['de gans','el ganso',4,'Gak! Gak!','¡Cuac! ¡Cuac!'],meeuw:['de meeuw','la gaviota',7,'Dat is van mij!','¡Eso es mío!'],spin:['de spin','la araña',5,'Kom maar in mijn web!','¡Ven, ven a mi telaraña!'],stof:['het stofmonster','el monstruo de polvo',8,'Ik hou van rommel!','¡Me encanta el desorden!'],wesp:['de wesp','la avispa',5,'Zzz! Is dat taart?','¡Bzz! ¿Eso es tarta?'],robot:['de robot','el robot',9,'Betalen! Nu!','¡A pagar! ¡Ya!'],duif:['de duif','la paloma',5,'Roekoe! Heb je brood?','¡Cucurrú! ¿Tienes pan?'],wolk:['de stormwolk','la nube de tormenta',10,'Vandaag rijdt er niets!','¡Hoy no circula nada!'],mug:['de mug','el mosquito',5,'Ik heb honger!','¡Tengo hambre!'],draak:['de papierdraak','el dragón de papel',11,'Vul dit formulier in!','¡Rellena este formulario!'],kwal:['de kwal','la medusa',5,'Pas op!','¡Cuidado!'],krab:['de krab','el cangrejo',11,'Dit is míjn strand!','¡Esta es mi playa!'],dief:['de woordendief','el ladrón de palabras',14,'Alle woorden zijn van mij!','¡Todas las palabras son mías!']};
+// Rivales: [nombre, vida, lo que dice]
+// FOE queda como [nombre, traducción, vida, frase, traducción de la frase]
+const FOE={
+gans:['de gans',4,'Gak! Gak!'],
+meeuw:['de meeuw',7,'Dat is van mij!'],
+spin:['de spin',5,'Kom maar in mijn web!'],
+stof:['het stofmonster',8,'Ik hou van rommel!'],
+wesp:['de wesp',5,'Zzz! Is dat taart?'],
+robot:['de robot',9,'Betalen! Nu!'],
+duif:['de duif',5,'Roekoe! Heb je brood?'],
+wolk:['de stormwolk',10,'Vandaag rijdt er niets!'],
+mug:['de mug',5,'Ik heb honger!'],
+draak:['de papierdraak',11,'Vul dit formulier in!'],
+kwal:['de kwal',5,'Pas op!'],
+krab:['de krab',11,'Dit is míjn strand!'],
+dief:['de woordendief',14,'Alle woorden zijn van mij!']};
+for(const k in FOE){const[n,v,f]=FOE[k];FOE[k]=[n,TXT.rivales[k],v,f,dic(f)]}
+// Letras que se ganan al cerrar cada capítulo
 const LET=['W','O','O','R','D','EN'];

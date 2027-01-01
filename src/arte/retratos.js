@@ -96,7 +96,7 @@ function dibujaBusto(p,ella,{ex,boca,cierra_,ojo,viejo,tipo}){return mk(72,78,o=
 const mixh=(a,b)=>hex(mix(rgb3(a),rgb3(b),.5)),st_sol=p=>p.gafas=='#d8203c';
 // Expresión de cada frase: la pone el texto, salvo que la línea lleve la suya en EXP
 const EXP={};
-function gestoDe(nl,es=''){if(EXP[nl])return EXP[nl];const t=nl+' '+es;
+function gestoDe(nl){if(EXP[nl])return EXP[nl];const t=nl;
   if(/kwijt|ziek|pijn|jammer|spijt|honger|niemand|nog nooit|vergeten|Sorry|genoeg\?/i.test(t))return'triste';
   if(/Hé! Die|Stop|pikt|niks!/i.test(t))return'enfado';
   if(/raars|Help!|O nee|O jee|Au[,!]|Getver|Pas op|daar!|Diploma… Hé|gek geworden|bewegen|storm|zijn weg|rommel|Er zit iets/i.test(t))return'sorpresa';

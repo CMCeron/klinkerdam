@@ -1,3 +1,9 @@
-// Misiones del mercado
-const MERCADO={carteles:['Los carteles cambiados','Alle bordjes staan verkeerd! Wil jij ze goed zetten?','¡Todos los carteles están mal puestos! ¿Los colocas tú bien?'],puesto:['Atiende el puesto','Ik moet even weg. Wil jij de klanten helpen?','Tengo que irme un momento. ¿Atiendes tú a los clientes?'],cuenta:['La cuenta','Ik ben niet zo goed in rekenen. Hoeveel is het samen?','No se me da muy bien calcular. ¿Cuánto es todo junto?'],ganso:['El ganso del mercado','Hé! Die gans pikt mijn brood weer!','¡Eh! ¡Ese ganso me está robando el pan otra vez!']};
+// Mercado: lo que pide Noor en cada misión. MERCADO queda como [título, frase, traducción]
+const MERCADO={
+carteles:'Alle bordjes staan verkeerd! Wil jij ze goed zetten?',
+puesto:'Ik moet even weg. Wil jij de klanten helpen?',
+cuenta:'Ik ben niet zo goed in rekenen. Hoeveel is het samen?',
+ganso:'Hé! Die gans pikt mijn brood weer!'};
+for(const k in MERCADO)MERCADO[k]=[TXT.mercado.misiones[k],MERCADO[k],dic(MERCADO[k])];
+// Productos del mercado
 const PU=['kaas','brood','appel','vis','melk','ei'];

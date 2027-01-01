@@ -1,9 +1,9 @@
-// Tiendas y sus artículos
-// Tiendas. Cada artículo: [identificador, precio, dibujo, nombre holandés, qué es]
+// Tiendas. Cada artículo: [identificador, precio, dibujo, nombre]. Al final se le añade qué es, en el idioma de quien juega.
 const TIENDA={
-noor:{nl:'De kraam van Noor',l:[['wafel',3,'wafel','de stroopwafel','Recuperas un corazón en un combate'],['koffie',5,'koffie','de koffie','Tu siguiente golpe vale doble'],...Object.entries(ING).map(([k,v])=>['ing:'+k,v[3],k,v[0]+' '+v[1],v[2]+', para cocinar'])]},
-sanne:{nl:'Het café van Sanne',l:[['wafel',3,'wafel','de stroopwafel','Recuperas un corazón en un combate'],['koffie',5,'koffie','de koffie','Tu siguiente golpe vale doble'],['rec:appeltaart',12,'appeltaart','het recept: appeltaart','La receta de la tarta de manzana']]},
-mo:{nl:'De winkel van Mo',l:[['paraplu',6,'paraplu','de paraplu','Para un golpe del rival'],['hint',4,'tolk','de hint','Quita dos respuestas malas'],['rec:stamppot',12,'stamppot','het recept: stamppot','La receta del puré con verdura']]},
-lotte:{nl:'De winkel van Lotte',l:[['ab:8',8,'jas:#f4f0ea','de witte jas','El abrigo blanco'],['ab:9',8,'jas:#2f3a5c','de donkerblauwe jas','El abrigo azul oscuro'],['ab:10',10,'jas:#e4702e','de oranje jas','El abrigo naranja'],['ex:gorra',6,'gorro:#1c4fa8','de blauwe pet','La gorra azul'],['ex:sombrero',9,'gorro:#f0d08a','de hoed','El sombrero de paja'],['ex:capa',14,'jas:#8a55ab','de cape','La capa morada']]},
-fatima:{nl:'De fietsenmaker',l:[['bici',20,'bici:#e4572e','de fiets','Tu bicicleta: vas mucho más rápido'],['col:#2f74d0',5,'bici:#2f74d0','de blauwe fiets','La bici, en azul'],['col:#3fae5a',5,'bici:#3fae5a','de groene fiets','La bici, en verde'],['col:#e87fa0',5,'bici:#e87fa0','de roze fiets','La bici, en rosa']]},
-kiki:{nl:'De strandwinkel',l:[['ex:sol',8,'zonnebril','de zonnebril','Gafas de sol para tu personaje'],['vlieger',10,'vlieger','de vlieger','Una cometa para colgar en tu casa'],['rec:kibbeling',14,'kibbeling','het recept: kibbeling','La receta del pescado frito']]}};
+noor:{nl:'De kraam van Noor',l:[['wafel',3,'wafel','de stroopwafel'],['koffie',5,'koffie','de koffie'],...Object.entries(ING).map(([k,v])=>['ing:'+k,v[3],k,v[0]+' '+v[1]])]},
+sanne:{nl:'Het café van Sanne',l:[['wafel',3,'wafel','de stroopwafel'],['koffie',5,'koffie','de koffie'],['rec:appeltaart',12,'appeltaart','het recept: appeltaart']]},
+mo:{nl:'De winkel van Mo',l:[['paraplu',6,'paraplu','de paraplu'],['hint',4,'tolk','de hint'],['rec:stamppot',12,'stamppot','het recept: stamppot']]},
+lotte:{nl:'De winkel van Lotte',l:[['ab:8',8,'jas:#f4f0ea','de witte jas'],['ab:9',8,'jas:#2f3a5c','de donkerblauwe jas'],['ab:10',10,'jas:#e4702e','de oranje jas'],['ex:gorra',6,'gorro:#1c4fa8','de blauwe pet'],['ex:sombrero',9,'gorro:#f0d08a','de hoed'],['ex:capa',14,'jas:#8a55ab','de cape']]},
+fatima:{nl:'De fietsenmaker',l:[['bici',20,'bici:#e4572e','de fiets'],['col:#2f74d0',5,'bici:#2f74d0','de blauwe fiets'],['col:#3fae5a',5,'bici:#3fae5a','de groene fiets'],['col:#e87fa0',5,'bici:#e87fa0','de roze fiets']]},
+kiki:{nl:'De strandwinkel',l:[['ex:sol',8,'zonnebril','de zonnebril'],['vlieger',10,'vlieger','de vlieger'],['rec:kibbeling',14,'kibbeling','het recept: kibbeling']]}};
+for(const k in TIENDA)for(const a of TIENDA[k].l)a.push(a[0].startsWith('ing:')?TXT.tiendas.paraCocinar(ING[a[2]][2]):TXT.articulos[a[0]]);

@@ -6,34 +6,43 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;800&family=Pixelify+Sans:wght@500;700&display=swap">
 <link rel="stylesheet" href="src/interfaz/estilos.css">
 </head><body>
-<canvas id="world" aria-label="El mapa del juego. Muévete con las flechas, pulsa espacio para hablar o entrar y T para traducir."></canvas>
+<canvas id="world" data-ta="portada.mapa"></canvas>
 <div id="hud" hidden>
   <button id="goal"><b id="goalNl" lang="nl"></b><span id="goalEs"></span></button>
   <div id="tools">
-    <button id="monBtn" aria-label="Monedas y mochila"><canvas id="monIco"></canvas><span id="mon">0</span></button>
-    <button id="menuBtn">Menú</button>
+    <button id="monBtn" data-ta="accion.monedas"><canvas id="monIco"></canvas><span id="mon">0</span></button>
+    <button id="menuBtn" data-t="accion.menu"></button>
   </div>
 </div>
-<button id="act" hidden>Hablar</button>
-<button id="tolkBtn" hidden><canvas id="tolkIco"></canvas><span id="tolkTx">Traducir</span></button>
+<button id="act" hidden data-t="accion.hablar"></button>
+<button id="tolkBtn" hidden><canvas id="tolkIco"></canvas><span id="tolkTx" data-t="accion.traducir"></span></button>
 <div id="stick" hidden><i></i></div>
-<button id="salta" hidden>Saltar</button>
+<button id="salta" hidden data-t="comun.saltar"></button>
 <section id="title">
   <h1 lang="nl">Klinkerdam</h1>
-  <p>Alguien ha robado las palabras del pueblo. Recupéralas y aprende holandés desde cero.</p>
-  <button id="start" class="main">Jugar</button>
-  <button id="nueva" hidden>Partida nueva</button>
-  <small>Toca un sitio para caminar hasta allí, o arrastra el dedo.</small>
+  <p data-t="portada.lema"></p>
+  <button id="start" class="main" data-t="portada.jugar"></button>
+  <button id="nueva" hidden data-t="portada.nueva"></button>
+  <small data-t="portada.ayuda"></small>
 </section>
 <section id="arena" hidden></section>
 <section id="sheet" hidden><div id="sheetIn"></div></section>
 <canvas id="busto" width="72" height="78" hidden aria-hidden="true"></canvas>
 <section id="talk" class="panel" hidden aria-live="polite"></section>
 <div id="toast" role="status"></div>
+<!-- El orden importa: cada capa usa las anteriores. portada.js arranca el juego y va la última. -->
+<!-- Textos: el idioma de quien juega -->
+<script src="src/textos/idioma.js"></script>
+<script src="src/textos/es/interfaz.js"></script>
+<script src="src/textos/es/palabras.js"></script>
+<script src="src/textos/es/dialogos.js"></script>
+<script src="src/textos/es/mundo.js"></script>
+<script src="src/textos/elige.js"></script>
+<!-- Datos: el neerlandés y el contenido -->
+<script src="src/datos/lineas.js"></script>
 <script src="src/datos/vocabulario.js"></script>
 <script src="src/datos/numeros-y-frases.js"></script>
 <script src="src/datos/vecinos.js"></script>
-<script src="src/datos/enfoques.js"></script>
 <script src="src/datos/gramatica.js"></script>
 <script src="src/datos/rivales.js"></script>
 <script src="src/datos/dialogos.js"></script>
@@ -41,6 +50,7 @@
 <script src="src/datos/recetas.js"></script>
 <script src="src/datos/tiendas.js"></script>
 <script src="src/datos/mercado.js"></script>
+<!-- Arte -->
 <script src="src/arte/pincel.js"></script>
 <script src="src/arte/pueblo.js"></script>
 <script src="src/arte/personas.js"></script>
@@ -53,6 +63,7 @@
 <script src="src/arte/muebles.js"></script>
 <script src="src/arte/objetos.js"></script>
 <script src="src/arte/retratos.js"></script>
+<!-- Motor -->
 <script src="src/motor/utiles.js"></script>
 <script src="src/motor/partida.js"></script>
 <script src="src/motor/voz.js"></script>
@@ -62,6 +73,7 @@
 <script src="src/motor/movimiento.js"></script>
 <script src="src/motor/controles.js"></script>
 <script src="src/motor/bucle.js"></script>
+<!-- Sistemas -->
 <script src="src/sistemas/palabras.js"></script>
 <script src="src/sistemas/preguntas.js"></script>
 <script src="src/sistemas/misiones.js"></script>
@@ -73,12 +85,14 @@
 <script src="src/sistemas/mercado.js"></script>
 <script src="src/sistemas/cocina.js"></script>
 <script src="src/sistemas/retos.js"></script>
+<!-- Interfaz -->
 <script src="src/interfaz/paneles.js"></script>
 <script src="src/interfaz/retrato.js"></script>
 <script src="src/interfaz/marcador.js"></script>
 <script src="src/interfaz/personaje.js"></script>
 <script src="src/interfaz/menu.js"></script>
 <script src="src/interfaz/registro.js"></script>
+<!-- Escenas -->
 <script src="src/escenas/pueblos.js"></script>
 <script src="src/escenas/interiores.js"></script>
 <script src="src/escenas/ambiente.js"></script>

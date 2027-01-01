@@ -5,6 +5,6 @@ function llegada(){oculto=0;carga('klinkerdam',240,640);musica(4);noche=1;busy=t
     if(me.y>596){me.x=240;me.y=596}await camina(tr,me.x+20,me.y-4,84);encara(tr,me);encara(me,tr);
     dialog('truus',BIENVENIDA,async()=>{busy=true;$('hud').hidden=true;$('act').hidden=$('tolkBtn').hidden=true;
       await Promise.all([camina(tr,144,494,62),camina(me,122,494,62,.45)]);encara(tr,me);me.dir=1;await new Promise(r=>setTimeout(r,still?0:350));me.dir=2;
-      dialog('truus',PUERTA,()=>elegirFoco(()=>{noche=0;st.fase='casa';cierra();$('hud').hidden=false;irA('micasa',164,120,()=>{musica(4);toast(gen('Ya es de día. Estás list{a} para salir.'));hud()})}))})};
+      dialog('truus',PUERTA,()=>elegirFoco(()=>{noche=0;st.fase='casa';cierra();$('hud').hidden=false;irA('micasa',164,120,()=>{musica(4);toast(gen(TXT.avisos.yaEsDeDia));hud()})}))})};
   const iv=setInterval(()=>{if(me.y>590){me.y-=1.1;me.t+=1.1}else me.t=0},24);const b=$('salta');b.hidden=false;b.onclick=fin;
-  const pasoL=n=>{if(salta)return;if(n==1)vuela=performance.now();if(n>=LLEGADA.length)return fin();panel(`<p class="es gr">${LLEGADA[n][1]}</p><div class="row"><button class="go" id="ok">Seguir</button></div>`);$('ok').onclick=()=>pasoL(n+1)};pasoL(0)}
+  const pasoL=n=>{if(salta)return;if(n==1)vuela=performance.now();if(n>=LLEGADA.length)return fin();panel(`<p class="es gr">${LLEGADA[n][1]}</p><div class="row"><button class="go" id="ok">${TXT.comun.seguir}</button></div>`);$('ok').onclick=()=>pasoL(n+1)};pasoL(0)}

@@ -8,4 +8,4 @@ let marca=0;const marcaAtras=()=>{if(marca)return;try{history.pushState({k:1},''
 const cabeza=k=>{const z=k=='yo'?S.p_yo[0][0]:S['p_'+k]?.[0]?.[0];const c=document.createElement('canvas');c.width=18;c.height=19;if(z)c.getContext('2d').drawImage(z,1,1);return c};
 const cara=k=>`<canvas class="pic" data-cara="${k}"></canvas>`,caras=r=>r.querySelectorAll('[data-cara]').forEach(c=>{const s=c.dataset.cara=='tolk'?I.tolk:c.dataset.cara=='mis'?S.dief[0]:cabeza(c.dataset.cara);c.width=s.width;c.height=s.height;c.getContext('2d').drawImage(s,0,0)});
 const hoja=(h,cerrar=cierra)=>{bk=null;$('busto').hidden=true;busy=true;path=null;stop();$('talk').hidden=true;const s=$('sheet');s.hidden=false;$('act').hidden=$('tolkBtn').hidden=true;$('sheetIn').innerHTML=h;s.scrollTop=0;iconos(s);caras(s);atras=()=>{s.hidden=true;cerrar()};marcaAtras();const f=atras;s.querySelector('#shut')?.addEventListener('click',()=>{atras=null;f()});return s};
-const cab=(t,b='Volver')=>`<div class="head"><h2>${t}</h2><button id="shut">${b}</button></div>`;
+const cab=(t,b=TXT.comun.volver)=>`<div class="head"><h2>${t}</h2><button id="shut">${b}</button></div>`;

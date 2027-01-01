@@ -1,345 +1,346 @@
-// Vocabulario: todas las palabras del juego, por zonas
-const W={
-huis:['het','huis','la casa','háuis','Dit is mijn huis.','Esta es mi casa.',0],
-fiets:['de','fiets','la bicicleta','fits','Ik heb een fiets.','Tengo una bicicleta.',0],
-boom:['de','boom','el árbol','bóom','De boom is groot.','El árbol es grande.',0],
-hond:['de','hond','el perro','jont','De hond is lief.','El perro es cariñoso.',0],
-kat:['de','kat','el gato','kat','De kat slaapt.','El gato duerme.',0],
-bloem:['de','bloem','la flor','blum','De bloem is rood.','La flor es roja.',0],
-bank:['de','bank','el banco','bank','Ik zit op de bank.','Estoy sentado en el banco.',0],
-lantaarn:['de','lantaarn','la farola','lantáarn','De lantaarn is aan.','La farola está encendida.',0],
-eend:['de','eend','el pato','éent','De eend zwemt.','El pato nada.',0],
-water:['het','water','el agua','uáater','Het water is koud.','El agua está fría.',0],
-bord:['het','bord','el letrero','bort','Ik lees het bord.','Leo el letrero.',0],
-brug:['de','brug','el puente','brüj','Ik loop over de brug.','Camino por el puente.',0],
-molen:['de','molen','el molino','móole','De molen draait.','El molino gira.',1],
-school:['de','school','la escuela','sjóol','Ik ga naar school.','Voy a la escuela.',1],
-kaas:['de','kaas','el queso','káas','Ik eet kaas.','Como queso.',1],
-brood:['het','brood','el pan','bróot','Het brood is warm.','El pan está caliente.',1],
-appel:['de','appel','la manzana','ápel','Ik eet een appel.','Como una manzana.',1],
-vis:['de','vis','el pescado','fis','De vis is vers.','El pescado es fresco.',1],
-melk:['de','melk','la leche','melk','Ik drink melk.','Bebo leche.',1],
-ei:['het','ei','el huevo','éi','Ik wil een ei.','Quiero un huevo.',1],
-koe:['de','koe','la vaca','ku','De koe eet gras.','La vaca come hierba.',1],
-schaap:['het','schaap','la oveja','sjáap','Het schaap is wit.','La oveja es blanca.',1],
-boot:['de','boot','el barco','bóot','De boot is klein.','El barco es pequeño.',1],
-tulp:['de','tulp','el tulipán','tülp','De tulp is geel.','El tulipán es amarillo.',1]};
-const zona=(z,t)=>t.trim().split('\n').forEach(l=>{const[p,es,pr,a,b]=l.split('|'),m=p.match(/^(de|het) (.+)$/),w=m?m[2]:p;if(!W[w])W[w]=[m?m[1]:'',w,es,pr,a,b,z]});
-// Con dibujo en el mapa: zonas '2'..'6' y '7vivir', '7trabajar', '7colegas'. Sin dibujo: letra al final.
-zona('2',`de tafel|la mesa|táafel|De tafel is groot.|La mesa es grande.
-de stoel|la silla|stul|De stoel is nieuw.|La silla es nueva.
-het bed|la cama|bet|Het bed is zacht.|La cama es blanda.
-de kast|el armario|kast|De jas hangt in de kast.|El abrigo está en el armario.
-de lamp|la lámpara|lamp|De lamp is uit.|La lámpara está apagada.
-de deur|la puerta|dör|De deur is dicht.|La puerta está cerrada.
-het raam|la ventana|ráam|Het raam is open.|La ventana está abierta.
-de koelkast|la nevera|kúlkast|De melk staat in de koelkast.|La leche está en la nevera.
-het bad|la bañera|bat|Ik zit in bad.|Estoy en la bañera.
-de plant|la planta|plant|De plant heeft water nodig.|La planta necesita agua.
-het boek|el libro|buk|Ik lees een boek.|Leo un libro.
-de klok|el reloj|klok|De klok hangt aan de muur.|El reloj cuelga de la pared.
-de televisie|la televisión|televísi|De televisie is kapot.|La televisión está rota.
-de spiegel|el espejo|spíjel|Ik kijk in de spiegel.|Me miro en el espejo.
-de wc|el váter|ue-sé|Waar is de wc?|¿Dónde está el baño?
-de sleutel|la llave|slötel|Ik zoek mijn sleutel.|Busco mi llave.`);
-zona('2a',`de moeder|la madre|múder|Mijn moeder heet Els.|Mi madre se llama Els.
-de vader|el padre|fáader|Mijn vader kookt.|Mi padre cocina.
-de zus|la hermana|süs|Ik heb een zus.|Tengo una hermana.
-de broer|el hermano|brur|Mijn broer is klein.|Mi hermano es pequeño.
-de opa|el abuelo|óopa|Opa zit in de tuin.|El abuelo está en el jardín.
-de oma|la abuela|óoma|Oma drinkt koffie.|La abuela bebe café.
-het kind|el niño o la niña|kint|Het kind slaapt.|El niño duerme.
-de familie|la familia|famíli|Dit is mijn familie.|Esta es mi familia.`);
-zona('2b',`zijn|ser, estar|séin|Wij zijn thuis.|Estamos en casa.
-hebben|tener|jébe|Wij hebben een hond.|Tenemos un perro.
-wonen|vivir (en un sitio)|uóone|Ik woon in Klinkerdam.|Vivo en Klinkerdam.
-slapen|dormir|sláape|Wij slapen boven.|Dormimos arriba.
-koken|cocinar|kóoke|Ik kook vandaag.|Hoy cocino yo.
-mijn|mi|méin|Dit is mijn kamer.|Esta es mi habitación.
-jouw|tu|yáu|Is dit jouw boek?|¿Es este tu libro?`);
-zona('2c',`groot|grande|jróot|Het huis is groot.|La casa es grande.
-klein|pequeño|kléin|De keuken is klein.|La cocina es pequeña.
-mooi|bonito|móoi|Wat mooi!|¡Qué bonito!
-oud|viejo|áut|De klok is oud.|El reloj es viejo.
-nieuw|nuevo|níu|Mijn bed is nieuw.|Mi cama es nueva.
-hier|aquí|jir|Ik ben hier.|Estoy aquí.
-daar|allí|dáar|De kat is daar.|El gato está allí.`);
-zona('3',`de koffie|el café|kófi|Een koffie, alsjeblieft.|Un café, por favor.
-de thee|el té|tée|De thee is heet.|El té está muy caliente.
-het bier|la cerveza|bir|Twee bier, alsjeblieft.|Dos cervezas, por favor.
-het sap|el zumo|sap|Ik drink sap.|Bebo zumo.
-de taart|la tarta|táart|De taart is lekker.|La tarta está rica.
-de soep|la sopa|sup|De soep is warm.|La sopa está caliente.
-de friet|las patatas fritas|frit|Friet met mayonaise.|Patatas fritas con mayonesa.
-de pannenkoek|la tortita|páne-kuk|Ik eet een pannenkoek.|Como una tortita.
-de kassa|la caja (de pagar)|kása|Je betaalt bij de kassa.|Se paga en la caja.
-het geld|el dinero|jelt|Ik heb geen geld.|No tengo dinero.
-de tas|la bolsa, el bolso|tas|Wil je een tas?|¿Quieres una bolsa?
-de aardappel|la patata|áard-apel|Een kilo aardappels.|Un kilo de patatas.
-de tomaat|el tomate|tomáat|De tomaat is rood.|El tomate es rojo.
-de banaan|el plátano|banáan|De banaan is geel.|El plátano es amarillo.
-de broek|el pantalón|bruk|De broek is te lang.|El pantalón es demasiado largo.
-de jas|el abrigo|yas|Ik koop een jas.|Compro un abrigo.
-de schoen|el zapato|sjun|Mijn schoen is nat.|Mi zapato está mojado.
-het shirt|la camiseta|shürt|Het shirt is blauw.|La camiseta es azul.`);
-zona('3a',`eten|comer|éete|Wij eten om zes uur.|Comemos a las seis.
-drinken|beber|drínke|Wat wil je drinken?|¿Qué quieres beber?
-lekker|rico|léker|Lekker, die soep!|¡Qué rica, esa sopa!
-met|con|met|Koffie met melk.|Café con leche.
-zonder|sin|sónder|Thee zonder suiker.|Té sin azúcar.
-niet|no (con verbos)|nit|Ik drink niet.|No bebo.
-geen|ningún, no (con cosas)|jéen|Ik wil geen vis.|No quiero pescado.
-de rekening|la cuenta|réekening|De rekening, alsjeblieft.|La cuenta, por favor.`);
-zona('3b',`kopen|comprar|kóope|Ik wil een tas kopen.|Quiero comprar un bolso.
-betalen|pagar|betáale|Kan ik hier betalen?|¿Puedo pagar aquí?
-duur|caro|dür|Dat is duur!|¡Eso es caro!
-goedkoop|barato|jut-kóop|De appels zijn goedkoop.|Las manzanas son baratas.
-hoeveel|cuánto|jufée|Hoeveel kost dit?|¿Cuánto cuesta esto?
-twaalf|doce|tuáalf|Dat is twaalf euro.|Son doce euros.
-twintig|veinte|tuíntej|De broek kost twintig euro.|El pantalón cuesta veinte euros.
-vijftig|cincuenta|féiftej|Vijftig euro is te duur.|Cincuenta euros es demasiado.
-honderd|cien|jóndert|Ik heb honderd euro.|Tengo cien euros.`);
-zona('3c',`rood|rojo|róot|Een rood shirt.|Una camiseta roja.
-blauw|azul|bláu|De lucht is blauw.|El cielo es azul.
-groen|verde|jrun|Het gras is groen.|La hierba es verde.
-geel|amarillo|jéel|Mijn jas is geel.|Mi abrigo es amarillo.
-zwart|negro|suart|Ik zoek zwarte schoenen.|Busco zapatos negros.
-wit|blanco|uit|Het shirt is wit.|La camiseta es blanca.`);
-zona('4',`de trein|el tren|tréin|De trein is laat.|El tren llega tarde.
-de tram|el tranvía|trem|De tram stopt hier.|El tranvía para aquí.
-de auto|el coche|áuto|De auto is rood.|El coche es rojo.
-de bus|el autobús|büs|Ik neem de bus.|Cojo el autobús.
-het station|la estación|stasión|Waar is het station?|¿Dónde está la estación?
-het stoplicht|el semáforo|stóplijt|Het stoplicht is rood.|El semáforo está en rojo.
-de kerk|la iglesia|kerk|De kerk is oud.|La iglesia es antigua.
-het museum|el museo|müséiüm|Het museum is open.|El museo está abierto.
-het hotel|el hotel|jotél|Ik slaap in een hotel.|Duermo en un hotel.
-de halte|la parada|jálte|Ik wacht bij de halte.|Espero en la parada.
-het kaartje|el billete|káartye|Een kaartje naar Utrecht.|Un billete a Utrecht.
-de koffer|la maleta|kófer|Mijn koffer is zwaar.|Mi maleta pesa.
-de winkel|la tienda|uínkel|De winkel is dicht.|La tienda está cerrada.
-het zebrapad|el paso de cebra|séebra-pat|Ik loop over het zebrapad.|Cruzo por el paso de cebra.`);
-zona('4a',`links|a la izquierda|links|Ga hier links.|Ve aquí a la izquierda.
-rechts|a la derecha|rejts|Het hotel is rechts.|El hotel está a la derecha.
-rechtdoor|todo recto|rejt-dóor|Ga rechtdoor.|Ve todo recto.
-naast|al lado de|náast|De bank is naast de kerk.|El banco está junto a la iglesia.
-op|encima de|op|Het boek ligt op de tafel.|El libro está en la mesa.
-onder|debajo de|ónder|De kat zit onder de stoel.|El gato está bajo la silla.
-achter|detrás de|ájter|Het park is achter het museum.|El parque está detrás del museo.
-dichtbij|cerca|dijt-béi|Het station is dichtbij.|La estación está cerca.
-ver|lejos|fer|Is het ver?|¿Está lejos?`);
-zona('4b',`het uur|la hora|ür|Het is drie uur.|Son las tres.
-half|media (hora antes)|jalf|Het is half drie.|Son las dos y media.
-het kwartier|el cuarto de hora|kuartír|Ik kom over een kwartier.|Llego en un cuarto de hora.
-vandaag|hoy|fandáaj|Vandaag is het maandag.|Hoy es lunes.
-morgen|mañana|mórje|Tot morgen!|¡Hasta mañana!
-gisteren|ayer|jístere|Gisteren was het koud.|Ayer hizo frío.
-nu|ahora|nü|Ik ga nu.|Me voy ahora.
-laat|tarde|láat|Hoe laat is het?|¿Qué hora es?
-vroeg|temprano|fruj|Het is nog vroeg.|Todavía es temprano.`);
-zona('4c',`gaan|ir|jáan|Wij gaan naar huis.|Vamos a casa.
-komen|venir|kóome|Kom je ook?|¿Vienes tú también?
-lopen|andar|lóope|Ik loop naar het werk.|Voy andando al trabajo.
-rijden|conducir, circular|réide|De bus rijdt niet.|El autobús no circula.
-wachten|esperar|uájte|Wacht even!|¡Espera un momento!
-zoeken|buscar|súke|Ik zoek de halte.|Busco la parada.`);
-zona('5',`de computer|el ordenador|kompyúter|De computer is traag.|El ordenador va lento.
-de telefoon|el teléfono|telefóon|Mijn telefoon is leeg.|Mi teléfono no tiene batería.
-de brief|la carta|brif|Ik krijg een brief.|Recibo una carta.
-de pen|el bolígrafo|pen|Heb je een pen?|¿Tienes un boli?
-het formulier|el formulario|formülír|Vul het formulier in.|Rellena el formulario.
-het paspoort|el pasaporte|páspóort|Hier is mijn paspoort.|Aquí está mi pasaporte.
-de dokter|el médico, la médica|dókter|Ik ga naar de dokter.|Voy al médico.
-het bureau|el escritorio|büróo|Het bureau is vol.|El escritorio está lleno.
-de printer|la impresora|prínter|De printer doet het niet.|La impresora no funciona.
-de pil|la pastilla|pil|Neem twee pillen.|Toma dos pastillas.
-de pleister|la tirita|pléister|Ik heb een pleister nodig.|Necesito una tirita.
-de thermometer|el termómetro|térmo-méeter|De thermometer zegt 38.|El termómetro marca 38.
-de agenda|la agenda|ajénda|Het staat in mijn agenda.|Está en mi agenda.`);
-zona('5a',`de naam|el nombre|náam|Wat is je naam?|¿Cómo te llamas?
-het adres|la dirección|adrés|Dit is mijn adres.|Esta es mi dirección.
-het nummer|el número|nümer|Wat is je nummer?|¿Cuál es tu número?
-de afspraak|la cita|áfspraak|Ik heb een afspraak.|Tengo una cita.
-kunnen|poder, saber hacer|küne|Kun je me helpen?|¿Puedes ayudarme?
-moeten|tener que|múte|Ik moet werken.|Tengo que trabajar.
-mogen|poder (permiso)|móoje|Mag ik hier zitten?|¿Puedo sentarme aquí?
-willen|querer|uíle|Ik wil naar huis.|Quiero ir a casa.
-helpen|ayudar|jélpe|Kan ik u helpen?|¿Puedo ayudarle?`);
-zona('5b',`het hoofd|la cabeza|jóoft|Mijn hoofd doet pijn.|Me duele la cabeza.
-de buik|la barriga|báuk|Ik heb pijn in mijn buik.|Me duele la barriga.
-de rug|la espalda|rüj|Mijn rug doet pijn.|Me duele la espalda.
-de arm|el brazo|arm|Mijn arm is gebroken.|Tengo el brazo roto.
-het been|la pierna|béen|Mijn been is moe.|Tengo la pierna cansada.
-de hand|la mano|jant|Geef me je hand.|Dame la mano.
-de keel|la garganta|kéel|Ik heb keelpijn.|Me duele la garganta.
-ziek|enfermo|sik|Ik ben ziek.|Estoy enfermo.
-de pijn|el dolor|péin|Waar heb je pijn?|¿Dónde te duele?`);
-zona('5c',`maandag|lunes|máandaj|Maandag werk ik.|El lunes trabajo.
-dinsdag|martes|dínsdaj|Tot dinsdag!|¡Hasta el martes!
-woensdag|miércoles|uúnsdaj|Kan het woensdag?|¿Puede ser el miércoles?
-donderdag|jueves|dónderdaj|Donderdag is de markt.|El jueves hay mercado.
-vrijdag|viernes|fréidaj|Vrijdag ben ik vrij.|El viernes libro.
-zaterdag|sábado|sáaterdaj|Zaterdag slaap ik lang.|El sábado duermo mucho.
-zondag|domingo|sóndaj|Zondag is alles dicht.|El domingo está todo cerrado.`);
-zona('6',`de zee|el mar|sée|De zee is koud.|El mar está frío.
-de bal|la pelota|bal|Gooi de bal!|¡Lanza la pelota!
-de parasol|la sombrilla|parasól|Ik zit onder de parasol.|Estoy bajo la sombrilla.
-het ijs|el helado, el hielo|éis|Ik wil een ijsje.|Quiero un helado.
-de schelp|la concha|sjelp|De schelp is wit.|La concha es blanca.
-de vlieger|la cometa|flíjer|De vlieger is hoog.|La cometa está alta.
-de zonnebril|las gafas de sol|sóne-bril|Waar is mijn zonnebril?|¿Dónde están mis gafas de sol?
-de paraplu|el paraguas|paraplü|Neem een paraplu mee.|Llévate un paraguas.
-de tent|la tienda de campaña|tent|Wij slapen in een tent.|Dormimos en una tienda.
-het vuur|el fuego|für|Het vuur is warm.|El fuego calienta.
-de gitaar|la guitarra|jitáar|Bram speelt gitaar.|Bram toca la guitarra.
-de radio|la radio|ráadio|De radio staat aan.|La radio está puesta.
-de ballon|el globo|balón|De ballon is rood.|El globo es rojo.
-het cadeau|el regalo|kadóo|Dit cadeau is voor jou.|Este regalo es para ti.`);
-zona('6a',`het weer|el tiempo (clima)|uéer|Mooi weer, hè?|Qué buen tiempo, ¿eh?
-de zon|el sol|son|De zon schijnt.|Brilla el sol.
-de regen|la lluvia|réeje|Ik hou niet van regen.|No me gusta la lluvia.
-de wind|el viento|uint|Er is veel wind.|Hace mucho viento.
-de sneeuw|la nieve|snéeu|De sneeuw is wit.|La nieve es blanca.
-warm|caliente, calor|uarm|Het is warm vandaag.|Hoy hace calor.
-koud|frío|káut|Ik heb het koud.|Tengo frío.`);
-zona('6b',`spelen|jugar, tocar|spéele|De kinderen spelen buiten.|Los niños juegan fuera.
-zwemmen|nadar|suéme|Ik zwem in de zee.|Nado en el mar.
-dansen|bailar|dánse|Wil je dansen?|¿Quieres bailar?
-lachen|reír|láje|Wij lachen veel.|Nos reímos mucho.
-zingen|cantar|sínge|Zij zingt mooi.|Ella canta bien.
-leuk|divertido, chulo|lök|Wat leuk!|¡Qué chulo!
-moe|cansado|mu|Ik ben moe.|Estoy cansado.
-blij|contento|bléi|Ik ben blij.|Estoy contento.`);
-zona('6c',`gegeten|comido|jejéete|Ik heb friet gegeten.|He comido patatas fritas.
-gedronken|bebido|jedrónke|Ik heb thee gedronken.|He bebido té.
-gezien|visto|jesín|Ik heb de zee gezien.|He visto el mar.
-gespeeld|jugado|jespéelt|Wij hebben gespeeld.|Hemos jugado.
-gewerkt|trabajado|jeuérkt|Ik heb gisteren gewerkt.|Ayer trabajé.
-geweest|estado, sido|jeuéest|Ik ben in Utrecht geweest.|He estado en Utrecht.
-gekocht|comprado|jekójt|Ik heb een jas gekocht.|He comprado un abrigo.
-altijd|siempre|áltéit|Hij is altijd laat.|Él siempre llega tarde.
-nooit|nunca|nóoit|Ik ben nooit moe.|Nunca estoy cansado.`);
-// Palabras propias de cada enfoque
-zona('2vivir',`de woning|la vivienda|uóoning|Ik zoek een woning.|Busco vivienda.
-huren|alquilar|hüre|Ik wil een kamer huren.|Quiero alquilar una habitación.
-de huur|el alquiler|hür|De huur is hoog.|El alquiler es alto.
-de verdieping|la planta (piso)|ferdíping|Ik woon op de eerste verdieping.|Vivo en la primera planta.
-de buurman|el vecino|bürman|De buurman is aardig.|El vecino es majo.`);
-zona('3vivir',`de boodschappen|la compra|bóot-sjape|Ik doe boodschappen.|Hago la compra.
-de aanbieding|la oferta|áan-biding|De kaas is in de aanbieding.|El queso está de oferta.
-de bon|el recibo|bon|Wilt u de bon?|¿Quiere el recibo?
-het statiegeld|el depósito por envase|stáatsi-jelt|Er zit statiegeld op de fles.|La botella lleva depósito.
-open|abierto|óope|De winkel is open.|La tienda está abierta.`);
-zona('4vivir',`de buurt|el barrio|bürt|Een rustige buurt.|Un barrio tranquilo.
-het fietspad|el carril bici|físpat|Niet op het fietspad lopen!|¡No andes por el carril bici!
-het abonnement|el abono|abonemént|Ik heb een abonnement.|Tengo un abono.
-inchecken|validar al entrar|ín-cheke|Vergeet niet in te checken.|No olvides validar al entrar.
-uitchecken|validar al salir|áut-cheke|Vergeet niet uit te checken.|No olvides validar al salir.`);
-zona('5vivir',`de gemeente|el ayuntamiento|jeméente|Ik ga naar de gemeente.|Voy al ayuntamiento.
-de huisarts|el médico de cabecera|háus-arts|Mijn huisarts is dichtbij.|Mi médico está cerca.
-de verzekering|el seguro|ferséekering|Een verzekering is verplicht.|Tener seguro es obligatorio.
-inschrijven|inscribirse|ín-sjréife|Ik wil me inschrijven.|Quiero inscribirme.
-de apotheek|la farmacia|apotéek|De apotheek is open.|La farmacia está abierta.`);
-zona('6vivir',`de verjaardag|el cumpleaños|feryáardaj|Fijne verjaardag!|¡Feliz cumpleaños!
-de buurvrouw|la vecina|bürfrau|De buurvrouw bakt taart.|La vecina hace tarta.
-uitnodigen|invitar|áut-noodije|Ik nodig je uit.|Te invito.
-samen|juntos|sáame|Wij eten samen.|Comemos juntos.
-thuis|en casa|táus|Ik ben thuis.|Estoy en casa.`);
-zona('2trabajar',`het werk|el trabajo|uerk|Ik ga naar mijn werk.|Voy al trabajo.
-werken|trabajar|uérke|Waar werk je?|¿Dónde trabajas?
-de baas|el jefe, la jefa|báas|Mijn baas heet Karin.|Mi jefa se llama Karin.
-de collega|el compañero de trabajo|koléeja|Dit is mijn collega.|Este es mi compañero.
-thuiswerken|teletrabajar|táus-uerke|Ik werk vandaag thuis.|Hoy trabajo en casa.`);
-zona('3trabajar',`de lunch|el almuerzo|lunch|De lunch is om twaalf uur.|El almuerzo es a las doce.
-de pauze|el descanso|páuse|Wij hebben pauze.|Tenemos descanso.
-de kantine|el comedor|kantíne|Ik eet in de kantine.|Como en el comedor.
-de boterham|el sándwich, la rebanada|bóoteram|Een boterham met kaas.|Un sándwich de queso.
-snel|rápido|snel|Ik eet snel.|Como rápido.`);
-zona('4trabajar',`op tijd|a tiempo|op téit|Ik ben op tijd.|Llego a tiempo.
-de vertraging|el retraso|fertráajing|De trein heeft vertraging.|El tren lleva retraso.
-de file|el atasco|fíle|Ik sta in de file.|Estoy en un atasco.
-vertrekken|salir, partir|fertréke|De trein vertrekt om acht uur.|El tren sale a las ocho.
-aankomen|llegar|áan-koome|Hoe laat kom je aan?|¿A qué hora llegas?`);
-zona('5trabajar',`het contract|el contrato|kontrákt|Ik teken het contract.|Firmo el contrato.
-het salaris|el sueldo|saláaris|Mijn salaris is goed.|Mi sueldo es bueno.
-de vergadering|la reunión|ferjáadering|De vergadering begint om negen uur.|La reunión empieza a las nueve.
-de e-mail|el correo|í-meil|Ik stuur een e-mail.|Mando un correo.
-vrij|libre|fréi|Morgen ben ik vrij.|Mañana libro.`);
-zona('6trabajar',`de vakantie|las vacaciones|fakánsi|Ik ga op vakantie.|Me voy de vacaciones.
-de borrel|las copas con compañeros|bórel|Kom je naar de borrel?|¿Vienes a las copas?
-het weekend|el fin de semana|uíkent|Fijn weekend!|¡Buen fin de semana!
-het bedrijf|la empresa|bedréif|Het bedrijf is klein.|La empresa es pequeña.
-klaar|listo, terminado|kláar|Ik ben klaar.|He terminado.`);
-zona('2colegas',`de vriend|el amigo|frint|Sem is mijn vriend.|Sem es mi amigo.
-de vriendin|la amiga|frindín|Mijn vriendin heet Lotte.|Mi amiga se llama Lotte.
-het bericht|el mensaje|berijt|Stuur me een bericht.|Mándame un mensaje.
-kletsen|charlar|klétse|Wij kletsen uren.|Charlamos durante horas.
-gezellig|agradable, acogedor|jeséllej|Wat gezellig hier!|¡Qué bien se está aquí!`);
-zona('3colegas',`proost|salud (al brindar)|próost|Proost allemaal!|¡Salud a todos!
-trakteren|invitar (pagar tú)|traktéere|Ik trakteer!|¡Invito yo!
-het rondje|la ronda|róntye|Dit rondje is van mij.|Esta ronda la pago yo.
-de honger|el hambre|jónger|Ik heb honger.|Tengo hambre.
-de dorst|la sed|dorst|Heb je dorst?|¿Tienes sed?`);
-zona('4colegas',`afspreken|quedar|áf-spreeke|Zullen we afspreken?|¿Quedamos?
-meegaan|acompañar, venirse|mée-jaan|Ga je mee?|¿Te vienes?
-de plek|el sitio|plek|Dit is een leuke plek.|Este sitio está bien.
-straks|luego, en un rato|straks|Tot straks!|¡Hasta luego!
-onderweg|de camino|onderuéj|Ik ben onderweg.|Voy de camino.`);
-zona('5colegas',`sorry|perdón|sóri|Sorry, ik ben te laat.|Perdón, llego tarde.
-jammer|qué pena|yámer|Wat jammer!|¡Qué pena!
-beterschap|que te mejores|béetersjap|Beterschap, hè?|Que te mejores, ¿eh?
-geen probleem|no pasa nada|jéen probléem|Nee hoor, geen probleem.|Que no, no pasa nada.
-natuurlijk|claro|natürlek|Ja, natuurlijk!|¡Sí, claro!`);
-zona('6colegas',`het feest|la fiesta|féest|Het feest is zaterdag.|La fiesta es el sábado.
-het lied|la canción|lit|Ken je dit lied?|¿Conoces esta canción?
-het spel|el juego|spel|Wij spelen een spel.|Jugamos a un juego.
-grappig|gracioso|jrápej|Jij bent grappig.|Eres gracioso.
-verliefd|enamorado|ferlíft|Is Sem verliefd?|¿Sem está enamorado?`);
-zona('7vivir',`de doos|la caja|dóos|De doos is zwaar.|La caja pesa.
-de verf|la pintura|ferf|De verf is nog nat.|La pintura está fresca.
-de ladder|la escalera (de mano)|láder|Ik sta op de ladder.|Estoy en la escalera.
-de hamer|el martillo|jáamer|Mag ik je hamer lenen?|¿Me dejas tu martillo?
-de brievenbus|el buzón|brífe-büs|Er zit post in de brievenbus.|Hay correo en el buzón.
-de bezem|la escoba|béesem|Ik veeg met de bezem.|Barro con la escoba.
-de wasmachine|la lavadora|uás-mashine|De wasmachine is kapot.|La lavadora está rota.
-de verwarming|la calefacción|feruárming|De verwarming staat aan.|La calefacción está puesta.`);
-zona('7vivirt',`verhuizen|mudarse|ferháuse|Wij verhuizen morgen.|Nos mudamos mañana.
-tekenen|firmar, dibujar|téekene|Ik teken het contract.|Firmo el contrato.
-de huurbaas|el casero, la casera|hürbaas|De huurbaas komt vandaag.|El casero viene hoy.
-de borg|la fianza|borj|De borg is twee maanden huur.|La fianza son dos meses.
-de rommel|el desorden|rómel|Wat een rommel!|¡Qué desorden!
-schoon|limpio|sjóon|De keuken is schoon.|La cocina está limpia.
-kapot|roto|kapót|Het raam is kapot.|La ventana está rota.
-repareren|reparar|reparéere|Kun je dat repareren?|¿Puedes repararlo?`);
-zona('7trabajar',`het scherm|la pantalla|sjerm|Kijk naar het scherm.|Mira la pantalla.
-het toetsenbord|el teclado|tútse-bort|Mijn toetsenbord is nieuw.|Mi teclado es nuevo.
-de muis|el ratón|máus|De muis werkt niet.|El ratón no funciona.
-de map|la carpeta|map|Het zit in de map.|Está en la carpeta.
-het whiteboard|la pizarra blanca|uáitbort|Schrijf het op het whiteboard.|Escríbelo en la pizarra.
-de koffiemachine|la cafetera|kófi-mashine|De koffiemachine is leeg.|La cafetera está vacía.
-de lift|el ascensor|lift|Neem de lift.|Coge el ascensor.
-de prullenbak|la papelera|prüle-bak|Gooi het in de prullenbak.|Tíralo a la papelera.`);
-zona('7trabajart',`het project|el proyecto|proyékt|Het project is klaar.|El proyecto está terminado.
-de klant|el cliente|klant|De klant is blij.|El cliente está contento.
-de planning|la planificación|pléning|De planning is krap.|El calendario va justo.
-het idee|la idea|idée|Goed idee!|¡Buena idea!
-de vraag|la pregunta|fráaj|Ik heb een vraag.|Tengo una pregunta.
-het antwoord|la respuesta|ántuoort|Wat is het antwoord?|¿Cuál es la respuesta?
-beginnen|empezar|bejíne|Zullen we beginnen?|¿Empezamos?
-eindigen|terminar|éindije|De les eindigt om vijf uur.|La clase termina a las cinco.`);
-zona('7colegas',`de microfoon|el micrófono|míkrofoon|Geef mij de microfoon!|¡Dame el micrófono!
-de speaker|el altavoz|spíker|De speaker staat hard.|El altavoz está alto.
-het glas|el vaso|jlas|Het glas is leeg.|El vaso está vacío.
-de fles|la botella|fles|Een fles water.|Una botella de agua.
-de pizza|la pizza|pídsa|Wie wil er pizza?|¿Quién quiere pizza?
-de slinger|la guirnalda|slínger|Ik hang de slinger op.|Cuelgo la guirnalda.
-de discobal|la bola de discoteca|dískobal|De discobal draait.|La bola de discoteca gira.
-de camera|la cámara|káamera|Lach naar de camera!|¡Sonríe a la cámara!`);
-zona('7colegast',`de gast|el invitado, el tío|jast|Er zijn twintig gasten.|Hay veinte invitados.
-de grap|la broma|jrap|Dat was een grap!|¡Era broma!
-meezingen|cantar a coro|mée-singe|Iedereen zingt mee.|Todos cantan.
-uitslapen|dormir hasta tarde|áut-slaape|Morgen ga ik uitslapen.|Mañana duermo hasta tarde.
-blijven|quedarse|bléife|Blijf nog even!|¡Quédate un rato más!
-weggaan|irse|uéj-jaan|Ga je al weg?|¿Ya te vas?
-gisteravond|anoche|jísteráafont|Gisteravond was leuk.|Anoche estuvo bien.
-tof|guay|tof|Echt tof!|¡Muy guay!`);
+// Vocabulario: todas las palabras del juego, por zonas. Cada línea: palabra|frase de ejemplo. La palabra es también su identificador.
+// Su traducción y cómo suena están en src/textos/<idioma>/palabras.js.
+// W: identificador: [artículo, palabra, traducción, cómo suena, frase, traducción de la frase, zona]
+const W={};
+const zona=(z,t)=>t.trim().split('\n').forEach(l=>{const[p,a]=l.split('|'),m=p.match(/^(de|het) (.+)$/),w=m?m[2]:p,[es,pr,b]=TXT.palabras[w];W[w]=[m?m[1]:'',w,es,pr,a,b,z]});
+// Con dibujo en el mapa: zonas 0 y 1 (capítulo 1), '2' a '6' y '7vivir', '7trabajar', '7colegas'. Sin dibujo: letra al final. Por enfoque: '2vivir' a '6colegas'.
+zona(0,`het huis|Dit is mijn huis.
+de fiets|Ik heb een fiets.
+de boom|De boom is groot.
+de hond|De hond is lief.
+de kat|De kat slaapt.
+de bloem|De bloem is rood.
+de bank|Ik zit op de bank.
+de lantaarn|De lantaarn is aan.
+de eend|De eend zwemt.
+het water|Het water is koud.
+het bord|Ik lees het bord.
+de brug|Ik loop over de brug.`);
+zona(1,`de molen|De molen draait.
+de school|Ik ga naar school.
+de kaas|Ik eet kaas.
+het brood|Het brood is warm.
+de appel|Ik eet een appel.
+de vis|De vis is vers.
+de melk|Ik drink melk.
+het ei|Ik wil een ei.
+de koe|De koe eet gras.
+het schaap|Het schaap is wit.
+de boot|De boot is klein.
+de tulp|De tulp is geel.`);
+zona('2',`de tafel|De tafel is groot.
+de stoel|De stoel is nieuw.
+het bed|Het bed is zacht.
+de kast|De jas hangt in de kast.
+de lamp|De lamp is uit.
+de deur|De deur is dicht.
+het raam|Het raam is open.
+de koelkast|De melk staat in de koelkast.
+het bad|Ik zit in bad.
+de plant|De plant heeft water nodig.
+het boek|Ik lees een boek.
+de klok|De klok hangt aan de muur.
+de televisie|De televisie is kapot.
+de spiegel|Ik kijk in de spiegel.
+de wc|Waar is de wc?
+de sleutel|Ik zoek mijn sleutel.`);
+zona('2a',`de moeder|Mijn moeder heet Els.
+de vader|Mijn vader kookt.
+de zus|Ik heb een zus.
+de broer|Mijn broer is klein.
+de opa|Opa zit in de tuin.
+de oma|Oma drinkt koffie.
+het kind|Het kind slaapt.
+de familie|Dit is mijn familie.`);
+zona('2b',`zijn|Wij zijn thuis.
+hebben|Wij hebben een hond.
+wonen|Ik woon in Klinkerdam.
+slapen|Wij slapen boven.
+koken|Ik kook vandaag.
+mijn|Dit is mijn kamer.
+jouw|Is dit jouw boek?`);
+zona('2c',`groot|Het huis is groot.
+klein|De keuken is klein.
+mooi|Wat mooi!
+oud|De klok is oud.
+nieuw|Mijn bed is nieuw.
+hier|Ik ben hier.
+daar|De kat is daar.`);
+zona('3',`de koffie|Een koffie, alsjeblieft.
+de thee|De thee is heet.
+het bier|Twee bier, alsjeblieft.
+het sap|Ik drink sap.
+de taart|De taart is lekker.
+de soep|De soep is warm.
+de friet|Friet met mayonaise.
+de pannenkoek|Ik eet een pannenkoek.
+de kassa|Je betaalt bij de kassa.
+het geld|Ik heb geen geld.
+de tas|Wil je een tas?
+de aardappel|Een kilo aardappels.
+de tomaat|De tomaat is rood.
+de banaan|De banaan is geel.
+de broek|De broek is te lang.
+de jas|Ik koop een jas.
+de schoen|Mijn schoen is nat.
+het shirt|Het shirt is blauw.`);
+zona('3a',`eten|Wij eten om zes uur.
+drinken|Wat wil je drinken?
+lekker|Lekker, die soep!
+met|Koffie met melk.
+zonder|Thee zonder suiker.
+niet|Ik drink niet.
+geen|Ik wil geen vis.
+de rekening|De rekening, alsjeblieft.`);
+zona('3b',`kopen|Ik wil een tas kopen.
+betalen|Kan ik hier betalen?
+duur|Dat is duur!
+goedkoop|De appels zijn goedkoop.
+hoeveel|Hoeveel kost dit?
+twaalf|Dat is twaalf euro.
+twintig|De broek kost twintig euro.
+vijftig|Vijftig euro is te duur.
+honderd|Ik heb honderd euro.`);
+zona('3c',`rood|Een rood shirt.
+blauw|De lucht is blauw.
+groen|Het gras is groen.
+geel|Mijn jas is geel.
+zwart|Ik zoek zwarte schoenen.
+wit|Het shirt is wit.`);
+zona('4',`de trein|De trein is laat.
+de tram|De tram stopt hier.
+de auto|De auto is rood.
+de bus|Ik neem de bus.
+het station|Waar is het station?
+het stoplicht|Het stoplicht is rood.
+de kerk|De kerk is oud.
+het museum|Het museum is open.
+het hotel|Ik slaap in een hotel.
+de halte|Ik wacht bij de halte.
+het kaartje|Een kaartje naar Utrecht.
+de koffer|Mijn koffer is zwaar.
+de winkel|De winkel is dicht.
+het zebrapad|Ik loop over het zebrapad.`);
+zona('4a',`links|Ga hier links.
+rechts|Het hotel is rechts.
+rechtdoor|Ga rechtdoor.
+naast|De bank is naast de kerk.
+op|Het boek ligt op de tafel.
+onder|De kat zit onder de stoel.
+achter|Het park is achter het museum.
+dichtbij|Het station is dichtbij.
+ver|Is het ver?`);
+zona('4b',`het uur|Het is drie uur.
+half|Het is half drie.
+het kwartier|Ik kom over een kwartier.
+vandaag|Vandaag is het maandag.
+morgen|Tot morgen!
+gisteren|Gisteren was het koud.
+nu|Ik ga nu.
+laat|Hoe laat is het?
+vroeg|Het is nog vroeg.`);
+zona('4c',`gaan|Wij gaan naar huis.
+komen|Kom je ook?
+lopen|Ik loop naar het werk.
+rijden|De bus rijdt niet.
+wachten|Wacht even!
+zoeken|Ik zoek de halte.`);
+zona('5',`de computer|De computer is traag.
+de telefoon|Mijn telefoon is leeg.
+de brief|Ik krijg een brief.
+de pen|Heb je een pen?
+het formulier|Vul het formulier in.
+het paspoort|Hier is mijn paspoort.
+de dokter|Ik ga naar de dokter.
+het bureau|Het bureau is vol.
+de printer|De printer doet het niet.
+de pil|Neem twee pillen.
+de pleister|Ik heb een pleister nodig.
+de thermometer|De thermometer zegt 38.
+de agenda|Het staat in mijn agenda.`);
+zona('5a',`de naam|Wat is je naam?
+het adres|Dit is mijn adres.
+het nummer|Wat is je nummer?
+de afspraak|Ik heb een afspraak.
+kunnen|Kun je me helpen?
+moeten|Ik moet werken.
+mogen|Mag ik hier zitten?
+willen|Ik wil naar huis.
+helpen|Kan ik u helpen?`);
+zona('5b',`het hoofd|Mijn hoofd doet pijn.
+de buik|Ik heb pijn in mijn buik.
+de rug|Mijn rug doet pijn.
+de arm|Mijn arm is gebroken.
+het been|Mijn been is moe.
+de hand|Geef me je hand.
+de keel|Ik heb keelpijn.
+ziek|Ik ben ziek.
+de pijn|Waar heb je pijn?`);
+zona('5c',`maandag|Maandag werk ik.
+dinsdag|Tot dinsdag!
+woensdag|Kan het woensdag?
+donderdag|Donderdag is de markt.
+vrijdag|Vrijdag ben ik vrij.
+zaterdag|Zaterdag slaap ik lang.
+zondag|Zondag is alles dicht.`);
+zona('6',`de zee|De zee is koud.
+de bal|Gooi de bal!
+de parasol|Ik zit onder de parasol.
+het ijs|Ik wil een ijsje.
+de schelp|De schelp is wit.
+de vlieger|De vlieger is hoog.
+de zonnebril|Waar is mijn zonnebril?
+de paraplu|Neem een paraplu mee.
+de tent|Wij slapen in een tent.
+het vuur|Het vuur is warm.
+de gitaar|Bram speelt gitaar.
+de radio|De radio staat aan.
+de ballon|De ballon is rood.
+het cadeau|Dit cadeau is voor jou.`);
+zona('6a',`het weer|Mooi weer, hè?
+de zon|De zon schijnt.
+de regen|Ik hou niet van regen.
+de wind|Er is veel wind.
+de sneeuw|De sneeuw is wit.
+warm|Het is warm vandaag.
+koud|Ik heb het koud.`);
+zona('6b',`spelen|De kinderen spelen buiten.
+zwemmen|Ik zwem in de zee.
+dansen|Wil je dansen?
+lachen|Wij lachen veel.
+zingen|Zij zingt mooi.
+leuk|Wat leuk!
+moe|Ik ben moe.
+blij|Ik ben blij.`);
+zona('6c',`gegeten|Ik heb friet gegeten.
+gedronken|Ik heb thee gedronken.
+gezien|Ik heb de zee gezien.
+gespeeld|Wij hebben gespeeld.
+gewerkt|Ik heb gisteren gewerkt.
+geweest|Ik ben in Utrecht geweest.
+gekocht|Ik heb een jas gekocht.
+altijd|Hij is altijd laat.
+nooit|Ik ben nooit moe.`);
+zona('2vivir',`de woning|Ik zoek een woning.
+huren|Ik wil een kamer huren.
+de huur|De huur is hoog.
+de verdieping|Ik woon op de eerste verdieping.
+de buurman|De buurman is aardig.`);
+zona('3vivir',`de boodschappen|Ik doe boodschappen.
+de aanbieding|De kaas is in de aanbieding.
+de bon|Wilt u de bon?
+het statiegeld|Er zit statiegeld op de fles.
+open|De winkel is open.`);
+zona('4vivir',`de buurt|Een rustige buurt.
+het fietspad|Niet op het fietspad lopen!
+het abonnement|Ik heb een abonnement.
+inchecken|Vergeet niet in te checken.
+uitchecken|Vergeet niet uit te checken.`);
+zona('5vivir',`de gemeente|Ik ga naar de gemeente.
+de huisarts|Mijn huisarts is dichtbij.
+de verzekering|Een verzekering is verplicht.
+inschrijven|Ik wil me inschrijven.
+de apotheek|De apotheek is open.`);
+zona('6vivir',`de verjaardag|Fijne verjaardag!
+de buurvrouw|De buurvrouw bakt taart.
+uitnodigen|Ik nodig je uit.
+samen|Wij eten samen.
+thuis|Ik ben thuis.`);
+zona('2trabajar',`het werk|Ik ga naar mijn werk.
+werken|Waar werk je?
+de baas|Mijn baas heet Karin.
+de collega|Dit is mijn collega.
+thuiswerken|Ik werk vandaag thuis.`);
+zona('3trabajar',`de lunch|De lunch is om twaalf uur.
+de pauze|Wij hebben pauze.
+de kantine|Ik eet in de kantine.
+de boterham|Een boterham met kaas.
+snel|Ik eet snel.`);
+zona('4trabajar',`op tijd|Ik ben op tijd.
+de vertraging|De trein heeft vertraging.
+de file|Ik sta in de file.
+vertrekken|De trein vertrekt om acht uur.
+aankomen|Hoe laat kom je aan?`);
+zona('5trabajar',`het contract|Ik teken het contract.
+het salaris|Mijn salaris is goed.
+de vergadering|De vergadering begint om negen uur.
+de e-mail|Ik stuur een e-mail.
+vrij|Morgen ben ik vrij.`);
+zona('6trabajar',`de vakantie|Ik ga op vakantie.
+de borrel|Kom je naar de borrel?
+het weekend|Fijn weekend!
+het bedrijf|Het bedrijf is klein.
+klaar|Ik ben klaar.`);
+zona('2colegas',`de vriend|Sem is mijn vriend.
+de vriendin|Mijn vriendin heet Lotte.
+het bericht|Stuur me een bericht.
+kletsen|Wij kletsen uren.
+gezellig|Wat gezellig hier!`);
+zona('3colegas',`proost|Proost allemaal!
+trakteren|Ik trakteer!
+het rondje|Dit rondje is van mij.
+de honger|Ik heb honger.
+de dorst|Heb je dorst?`);
+zona('4colegas',`afspreken|Zullen we afspreken?
+meegaan|Ga je mee?
+de plek|Dit is een leuke plek.
+straks|Tot straks!
+onderweg|Ik ben onderweg.`);
+zona('5colegas',`sorry|Sorry, ik ben te laat.
+jammer|Wat jammer!
+beterschap|Beterschap, hè?
+geen probleem|Nee hoor, geen probleem.
+natuurlijk|Ja, natuurlijk!`);
+zona('6colegas',`het feest|Het feest is zaterdag.
+het lied|Ken je dit lied?
+het spel|Wij spelen een spel.
+grappig|Jij bent grappig.
+verliefd|Is Sem verliefd?`);
+zona('7vivir',`de doos|De doos is zwaar.
+de verf|De verf is nog nat.
+de ladder|Ik sta op de ladder.
+de hamer|Mag ik je hamer lenen?
+de brievenbus|Er zit post in de brievenbus.
+de bezem|Ik veeg met de bezem.
+de wasmachine|De wasmachine is kapot.
+de verwarming|De verwarming staat aan.`);
+zona('7vivirt',`verhuizen|Wij verhuizen morgen.
+tekenen|Ik teken het contract.
+de huurbaas|De huurbaas komt vandaag.
+de borg|De borg is twee maanden huur.
+de rommel|Wat een rommel!
+schoon|De keuken is schoon.
+kapot|Het raam is kapot.
+repareren|Kun je dat repareren?`);
+zona('7trabajar',`het scherm|Kijk naar het scherm.
+het toetsenbord|Mijn toetsenbord is nieuw.
+de muis|De muis werkt niet.
+de map|Het zit in de map.
+het whiteboard|Schrijf het op het whiteboard.
+de koffiemachine|De koffiemachine is leeg.
+de lift|Neem de lift.
+de prullenbak|Gooi het in de prullenbak.`);
+zona('7trabajart',`het project|Het project is klaar.
+de klant|De klant is blij.
+de planning|De planning is krap.
+het idee|Goed idee!
+de vraag|Ik heb een vraag.
+het antwoord|Wat is het antwoord?
+beginnen|Zullen we beginnen?
+eindigen|De les eindigt om vijf uur.`);
+zona('7colegas',`de microfoon|Geef mij de microfoon!
+de speaker|De speaker staat hard.
+het glas|Het glas is leeg.
+de fles|Een fles water.
+de pizza|Wie wil er pizza?
+de slinger|Ik hang de slinger op.
+de discobal|De discobal draait.
+de camera|Lach naar de camera!`);
+zona('7colegast',`de gast|Er zijn twintig gasten.
+de grap|Dat was een grap!
+meezingen|Iedereen zingt mee.
+uitslapen|Morgen ga ik uitslapen.
+blijven|Blijf nog even!
+weggaan|Ga je al weg?
+gisteravond|Gisteravond was leuk.
+tof|Echt tof!`);
