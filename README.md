@@ -39,9 +39,15 @@ JavaScript, HTML y CSS sin librerías ni compilación. El mundo se dibuja en un 
 
 ```
 index.html      Página del juego y orden de carga
-style.css       Interfaz
-*.js            Datos, dibujos, mapas y motor
-voz/            Voces grabadas, por capítulos
+src/
+  textos/       Lo que se lee en español; aquí irán otros idiomas
+  datos/        Palabras, diálogos, misiones, recetas y tiendas
+  arte/         Dibujos, hechos por código
+  motor/        Mapa, movimiento, sonido y partida guardada
+  sistemas/     Reglas: misiones, preguntas, tiendas, cocina, retos
+  interfaz/     Menús, paneles y estilos
+  escenas/      Pueblos, interiores, combate, principio y final
+recursos/voz/   Voces grabadas, por capítulos
 pruebas/        Pruebas automáticas y grabación de voz
 CHANGELOG.md    Cambios de cada versión
 LICENSE         Licencia MIT

@@ -28,9 +28,12 @@ Hechas con Playwright y Chromium sobre la versión del 1 de enero de 2027.
 | `func.js`, `func2.js` | Tiendas, recetas, mercado, retos y recarga | Todo correcto menos el último paso. Ver P-01 y P-02 |
 | `vieja.js` | Convertir partidas antiguas | Correcto |
 | `suena.js` | Voz de los capítulos | Ninguna frase de los capítulos sin voz |
+| `textos.js` | 961 paneles y textos, con un idioma de mentira | Ningún texto fuera de `src/textos/`, ninguna frase sin usar ni sin traducir |
 | `mov.js`, `amb.js` | Viento y ajuste de movimiento | Correcto |
 | `pan.js`, `dial.js`, `ini2.js` | Paneles, diálogos y comienzo | Sin errores |
 | `chico.js`, `corto.js` | De 360 × 560 a 844 × 390 | Sin errores |
+
+**Cambio de estructura (versión 0.10.0).** Se comparó la versión anterior con la nueva: 24.361 pasos de juego y 603 dibujos, iguales. Después se repitieron la partida completa en los tres enfoques, `llega.js`, `anda3.js`, `func.js`, `func2.js`, `vieja.js` y `suena.js`. También abre con doble clic.
 
 Para repetirlas, ver la [guía de compilación](../3-lanzamiento/01-guia-de-compilacion.md#pasar-las-pruebas).
 
@@ -134,6 +137,6 @@ En GitHub, cada fallo es una incidencia, y su arreglo va en una rama `feature/�
 
 - [ ] `bot.js` termina en los tres enfoques
 - [ ] `llega.js` y `anda3.js` correctos
-- [ ] `suena.js` sin frases mudas, si cambió algún texto
+- [ ] `suena.js` sin frases mudas y `textos.js` sin avisos, si cambió algún texto
 - [ ] Una partida guardada anterior se abre bien
 - [ ] Capítulo 1 jugado en un móvil real

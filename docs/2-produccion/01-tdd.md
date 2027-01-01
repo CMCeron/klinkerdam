@@ -18,40 +18,52 @@ Estado del código el 1 de enero de 2027.
 
 ## Arquitectura
 
+El código está repartido **por capas**. Cada capa usa las anteriores:
+
 ```mermaid
 flowchart TD
-  D[Datos: datos, datos2, datos3] --> J[juego.js: motor]
-  G[Dibujos: dibujos, dibujos2, rivales, escala, muebles, objetos, retratos] --> M[mundo.js: mapas]
-  M --> J
-  P[preguntas.js] --> C[combate.js]
-  P --> E[extras.js: tiendas, cocina, mercado, retos, menús]
-  P --> J
-  A[ambiente.js] --> J
-  C --> J
-  E --> J
-  J --> K[Canvas: el mundo]
-  J --> H[HTML: paneles y botones]
-  J --> S[localStorage]
+  T[textos: lo que se lee en tu idioma] --> D[datos: palabras, diálogos, misiones]
+  D --> M[motor: mapa, movimiento, sonido, partida]
+  A[arte: todos los dibujos] --> M
+  M --> S[sistemas: las reglas del juego]
+  M --> I[interfaz: paneles y menús]
+  S --> E[escenas: pueblos, combate, principio y final]
+  I --> E
 ```
 
-Son scripts clásicos, no módulos: todos comparten un ámbito global. Por eso importan dos reglas: **respetar el orden de carga** de `index.html` y **no repetir nombres** de constantes o funciones.
+| Carpeta | Contenido | Para cambiar… |
+| --- | --- | --- |
+| `src/textos/` | Todo lo que se lee en español, en `es/`, y la elección de idioma | una traducción, un botón, una explicación |
+| `src/datos/` | Lo neerlandés y las listas: vocabulario, diálogos, capítulos, gramática, recetas, tiendas | una frase, un precio, una misión |
+| `src/arte/` | Dibujos hechos por código: personas, suelo, edificios, objetos, comida, rivales, retratos | cómo se ve algo |
+| `src/motor/` | Pantalla, mapa, movimiento, controles, sonido, voz, partida guardada y bucle | cómo se mueve o se guarda |
+| `src/sistemas/` | Reglas: misiones, preguntas, De Tolk, tiendas, mercado, cocina, retos | cómo se juega |
+| `src/interfaz/` | Paneles, menú, registro, creación de personaje y `estilos.css` | cómo son los menús |
+| `src/escenas/` | Mapas de pueblos e interiores, ambiente, combate, llegada, final y portada | un lugar o una escena |
+| `recursos/voz/` | Grabaciones: `comun` y de `c1` a `c7` | |
 
-| Archivo | Contenido |
-| --- | --- |
-| `datos.js` | Vocabulario y diálogos del capítulo 1 |
-| `datos2.js` | Vocabulario, diálogos, gramática y rivales de los capítulos 2 a 7 |
-| `datos3.js` | Llegada, final, recetas, tiendas y mercado |
-| `dibujos.js`, `dibujos2.js` | Sistema de dibujo, edificios y personajes |
-| `rivales.js` | Animación de los rivales |
-| `escala.js`, `muebles.js`, `objetos.js` | Objetos del mapa y de los interiores, a escala |
-| `mundo.js` | Los 17 mapas: suelo, objetos, puertas, vecinos y rivales |
-| `preguntas.js` | Preguntas, lecciones, repaso y gramática |
-| `retratos.js` | Bustos con expresiones |
-| `ambiente.js` | Viento, hojas, pájaros, humo y nubes |
-| `combate.js` | Combate por turnos |
-| `extras.js` | Creación de personaje, tiendas, cocina, mercado, retos y menús |
-| `juego.js` | Partida, voz, música, movimiento, misiones y bucle de dibujo |
-| `voz/*.json` | Grabaciones: `comun` y de `c1` a `c7` |
+Cada archivo empieza con una línea que dice qué contiene.
+
+Son scripts clásicos, no módulos, para que el juego se abra con doble clic. Todos comparten un ámbito global, y de ahí salen dos reglas: **respetar el orden de carga** de `index.html` y **no repetir nombres** de constantes o funciones. El reparto en capas es, por tanto, un acuerdo: el navegador no impide saltárselo. Dentro de una función sí se usan nombres de capas posteriores, por ejemplo cuando el bucle del motor dibuja una escena; al cargar el archivo, no.
+
+`portada.js` se carga el último porque arranca el juego.
+
+## Idiomas
+
+El juego enseña siempre neerlandés. Lo que puede cambiar es el idioma de quien juega, que de momento es solo español.
+
+- **Diálogos.** En `src/datos/` está solo la frase neerlandesa. Su traducción se busca por esa misma frase, igual que la voz: `T('Welkom!')` encuentra la suya en `src/textos/es/dialogos.js`.
+- **Resto de textos.** El código pide `TXT.parte.nombre`. Los textos fijos de la página llevan `data-t` (o `data-ta` para el lector de pantalla) en `index.html`.
+- **Idioma elegido.** Se lee de `klinkerdam-idioma` en `localStorage`. Lo que un idioma no tenga traducido sale en español.
+
+**Para añadir uno:**
+
+1. Copiar `src/textos/es/` con el código del idioma, por ejemplo `en/`, y cambiar `idioma('es'` por `idioma('en'` en sus archivos.
+2. Traducir la parte derecha de cada frase. La neerlandesa no se toca.
+3. Añadir los archivos a `index.html`, detrás de los de `es`, y el idioma a `IDIOMAS`, en `src/textos/idioma.js`.
+4. Pasar `node pruebas/textos.js`, que avisa de lo que falta y de cualquier texto escrito fuera de su capa.
+
+Falta un botón en Ajustes para elegirlo: se hará con el segundo idioma.
 
 ## Bucle principal
 
@@ -150,8 +162,8 @@ Botones de 44 píxeles o más, foco visible, teclado completo en el mapa, etique
 
 ## Deuda técnica
 
-1. Las pruebas usan el puerto 8125 fijo y guardan sus capturas en `/tmp`. Conviene poder elegir los dos.
-2. El código está muy compactado: cuesta leerlo y revisarlo. Un formateador y dividir `juego.js` ayudarían.
+1. Las pruebas guardan sus capturas en `/tmp`. Conviene poder elegir la carpeta.
+2. El código está muy compactado: cuesta leerlo y revisarlo. Ya está repartido en archivos pequeños; falta pasarle un formateador.
 3. Ámbito global compartido: pasar a módulos evitaría choques de nombres, pero impediría abrir el juego con doble clic.
 4. El base64 pesa alrededor de un tercio más que el mp3.
 5. No hay integración continua.

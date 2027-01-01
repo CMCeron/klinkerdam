@@ -1,5 +1,12 @@
 # Cambios
 
+## 0.10.0 (2027-01-01)
+
+- Código repartido por capas en `src/`, y voces en `recursos/voz/`. El juego se ve y se juega igual, y las partidas guardadas siguen valiendo.
+- Textos en español reunidos en `src/textos/es/`, preparados para añadir otros idiomas.
+- Prueba nueva, `pruebas/textos.js`, que avisa de textos fuera de su sitio o sin traducir.
+- Quitados seis dibujos que nunca llegaban a verse.
+
 ## 0.9.4 (2027-01-01)
 
 - Presentación en PowerPoint y PDF. El juego no cambia.
