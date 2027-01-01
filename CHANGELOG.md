@@ -2,6 +2,17 @@
 
 ## Sin publicar
 
+- Los capítulos 2 a 6 dejan de repetir los mismos diez pasos. Cada uno cuenta algo y se aprende haciéndolo:
+  - **2, cena familiar:** señalar quién es quién en la foto, poner cada cosa en su sitio, hacer tortitas con Daan y repartirlas.
+  - **3, día de trabajo:** dos turnos en el café de Sanne, una tarta, pasarle cosas a Mo, comprar lo de la lista con cien euros y vestir el escaparate de Lotte.
+  - **4, llegar a tiempo:** repartir cajas siguiendo indicaciones, poner cada maleta en su tren según la hora y una búsqueda contra el reloj.
+  - **5, papeleo:** rellenar formularios de oído, atender a los pacientes de la doctora y apuntar las citas en la agenda.
+  - **6, fiesta de la playa:** traer lo que pide el tiempo, completar la canción de Bram y averiguar qué hizo ayer cada uno.
+- Las palabras, la historia, los jefes y el repaso son los de antes. Las partidas guardadas siguen valiendo, también a mitad de capítulo.
+- Se ganan menos monedas (2 por paso y 12 por jefe) y la historia pasa por las tiendas de Lotte, Fatima y Kiki.
+- En pantallas pequeñas, los botones de los paneles quedan siempre a la vista.
+- Unas 215 grabaciones de voz nuevas.
+- Pruebas nuevas: `pruebas/capitulos.js`, y `pruebas/copia.js`, que hace una copia para probar capítulos sueltos. `bot.js` usa ahora `pruebas/jugador.js`, que sabe jugar todos los pasos.
 - Repaso entre capítulos: del 2 al 7, cada lección añade dos preguntas de capítulos anteriores, marcadas como «Repaso», y los jefes del 2 al 6 mezclan palabras de antes.
 - La primera búsqueda ya no enseña la respuesta en español: lleva un hueco, como las demás.
 - Los letreros del puente y de la escuela pierden las letras con el robo y las recuperan al terminar la historia.

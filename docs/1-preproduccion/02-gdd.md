@@ -30,7 +30,7 @@ Describe el juego tal como está construido el 1 de enero de 2027. Las cifras sa
 ![Ciclo del juego](../img/flujo-ciclo.png)
 
 - **Cada minuto:** acercarse, traducir o hablar, responder, recibir monedas.
-- **Cada capítulo:** conversar, traducir palabras, lección, búsqueda de memoria, gramática, rival importante, letra y pista.
+- **Cada capítulo:** conversar, aprender las palabras de una situación y usarlas enseguida en un juego propio de ese capítulo, gramática, charla de Sem, rival importante, letra y pista.
 - **Toda la partida:** reunir las seis letras de WOORDEN, encontrar al ladrón y terminar el capítulo 7 del enfoque elegido. Después quedan los otros dos enfoques.
 
 ## Controles
@@ -60,6 +60,22 @@ Los vecinos hablan en neerlandés y la traducción va debajo, en la franja de De
 ### Buscar de memoria
 
 Un vecino pide algo, por ejemplo «Waar is de kat?», y lo señalas en el mapa. Son cuatro encargos por búsqueda. Tras dos fallos aparece una ayuda.
+
+Solo la del capítulo 4 va contra el reloj: 75 segundos para llegar al tren. Si se acaban no se pierde nada; cambia lo que te dicen.
+
+### Juegos de los capítulos 2 a 6
+
+Las palabras se enseñan con fichas y se practican haciendo algo con ellas, en vez de con un examen. Todo se entiende escuchando: la traducción deja en blanco justo lo que hay que descubrir.
+
+| Cap. | Situación | Qué se hace |
+| --- | --- | --- |
+| 2 | Cena familiar | Señalar en la foto, poner cada cosa en su sitio, cocinar con Daan y repartir las tortitas |
+| 3 | Día de trabajo | Servir en el café en dos turnos, hornear la tarta, pasarle cosas a Mo, comprar sin pasarse de cien euros y vestir un maniquí |
+| 4 | Llegar a tiempo | Repartir cajas con indicaciones, poner maletas en su tren según la hora y correr al andén |
+| 5 | Papeleo | Rellenar formularios, atender a quien le duele algo y apuntar citas en la agenda |
+| 6 | Fiesta de la playa | Traer lo que hace falta según el tiempo, completar una canción y averiguar qué hizo ayer cada uno |
+
+Fallar nunca corta el juego: te lo dicen y repites. Cada acierto cuenta como repaso de esa palabra.
 
 ### Andar
 
@@ -140,11 +156,13 @@ Una sola moneda, sin dinero real.
 
 | Entrada | Monedas |
 | --- | --- |
-| Rival importante / pequeño | +20 / +5 |
+| Rival importante / pequeño | +12 / +5 |
 | Plato entregado a quien lo pidió | +10 |
 | Reto del día | +10 |
 | Prueba de un vecino, reto o misión del mercado | +5 |
-| Búsqueda, lección o práctica de gramática | +3 |
+| Cada paso de la historia que se completa | +2 |
+| Cliente atendido en el café, sin fallos / con alguno | +2 / +1 |
+| La tarta para Sanne | +5 |
 
 | Salida | Monedas |
 | --- | --- |
@@ -160,7 +178,7 @@ Una sola moneda, sin dinero real.
 
 Comprar también enseña: el precio se oye en neerlandés y hay que pagar la cantidad correcta. En las seis tiendas se pide cada cosa con su frase y se paga moneda a moneda, mientras se oye la cuenta.
 
-**Equilibrio observado:** tres partidas automáticas con un 85 % de aciertos acabaron con 265 monedas en el bolsillo. Comprar todo lo que se vende una sola vez cuesta 146. Es un indicio de que sobran monedas al final; conviene confirmarlo con jugadores antes de tocar precios.
+**Equilibrio observado:** tres partidas automáticas, con entre un 70 % y un 100 % de aciertos, acabaron con 179 a 185 monedas después de comprar lo que pide la historia en los capítulos 3, 4 y 6. Antes eran 265. Comprar todo lo que se vende una sola vez cuesta 146. Falta confirmarlo con jugadores.
 
 ## Cocina
 

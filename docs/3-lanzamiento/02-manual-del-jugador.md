@@ -44,6 +44,15 @@ Los nombres no se quedan en el mapa. Si olvidas uno, tradúcelo otra vez o míra
 
 Los vecinos hablan en neerlandés y la traducción sale debajo. Pulsa **Escuchar** para oírlo otra vez. Desde el capítulo 2 puedes tocar palabras sueltas para ver qué significan.
 
+## Ayudar a los vecinos
+
+Del capítulo 2 al 6, cada uno tiene sus propios encargos: servir en un café, repartir cajas, rellenar formularios…
+
+- **Escucha primero.** La traducción deja en blanco lo que tienes que entender.
+- **Para llevar algo,** acércate y pulsa el botón amarillo. Lo verás sobre tu cabeza. Púlsalo otra vez donde haya que dejarlo.
+- **Si fallas, no pasa nada:** te lo dicen y lo intentas otra vez.
+- **¿No recuerdas qué te han pedido?** Vuelve a hablar con esa persona.
+
 ## Combatir
 
 ![Combate](kit-de-prensa/capturas/ancha-06-combate.png)

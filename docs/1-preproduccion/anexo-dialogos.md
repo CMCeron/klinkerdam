@@ -172,6 +172,7 @@ Mensaje que llega a De Tolk al cerrar el capítulo:
   - ✓ «Wat een mooi huis!» (¡Qué casa tan bonita!)
   - ✗ «Wat een klein huis!» (¡Qué casa tan pequeña!) Aviso: No es muy amable.
 - **Els:** «Dank je! Kijk maar rond. Doe of je thuis bent.» (¡Gracias! Mira lo que quieras. Como si estuvieras en tu casa.)
+- **Els:** «Vanavond komt de hele familie eten. Blijf je ook?» (Esta noche viene a cenar toda la familia. ¿Te quedas?)
 
 ### 2. Traducir palabras con Els
 
@@ -181,19 +182,46 @@ Traducir hasta tener 8 palabras de la zona.
 
 - **Els:** «Kijk, een foto van mijn familie. Zal ik ze even voorstellen?» (Mira, una foto de mi familia. ¿Te los presento?)
 
-### 4. Búsqueda de memoria
+Solo fichas: las palabras se practican en lo que viene después.
 
-- «Ik ben mijn sleutel kwijt!» (¡He perdido mi ___!) Respuesta: **sleutel**
-- «Hoe laat is het? Kijk eens op de klok.» (¿Qué hora es? Mira el ___.) Respuesta: **klok**
-- «Is er nog melk? Kijk even in de koelkast.» (¿Queda leche? Mira en la ___.) Respuesta: **koelkast**
-- «Hoe zit mijn haar? Waar is de spiegel?» (¿Cómo llevo el pelo? ¿Dónde está el ___?) Respuesta: **spiegel**
+### 4. Señalar en la foto, con Els
 
-### 5. Lección con Opa Henk
+- **Els:** «Weet jij nu wie wie is?» (¿Ya sabes quién es quién?)
+
+Escuchas quién es quién y lo señalas en la foto de la familia.
+
+- **Els:** «Mijn moeder kookt heel goed.» (Mi madre cocina muy bien.)
+- **Els:** «Mijn vader slaapt graag op de bank.» (A mi padre le gusta dormir en el sofá.)
+- **Els:** «Mijn broer woont in Utrecht.» (Mi hermano vive en Utrecht.)
+- **Els:** «Mijn zus is altijd vrolijk.» (Mi hermana siempre está alegre.)
+- **Daan:** «Hoi! Zie je dat kind? Dat ben ik!» (¡Hola! ¿Ves a ese niño? ¡Soy yo!)
+- **Daan:** «Mijn oma maakt rare dingen.» (Mi abuela hace cosas raras.)
+- **Daan:** «En mijn opa vertelt altijd verhalen.» (Y mi abuelo siempre cuenta historias.)
+- **Daan:** «En wie is mijn moeder?» (¿Y quién es mi madre?)
+
+- **Els:** «Knap, hoor! Nu ken je iedereen.» (¡Muy bien! Ya conoces a todos.)
+
+### 5. Encargo en el mapa, con Els
+
+- **Els:** «O nee, niets ligt op zijn plek! En de familie komt zo.» (¡Ay, no, nada está en su sitio! Y la familia llega enseguida.)
+- **Els:** «Help je me even opruimen?» (¿Me ayudas a recoger?)
+
+Cada cosa va a su sitio.
+
+- **Els:** «Het boek hoort in de kast.» (El libro va en el armario.)
+- **Els:** «De vis hoort in de koelkast, niet in het bad!» (¡El pescado va en la nevera, no en la bañera!)
+- **Els:** «De sleutel hoort bij de deur.» (La llave va junto a la puerta.)
+- **Els:** «De plant hoort bij het raam.» (La planta va junto a la ventana.)
+- **Els:** «Het brood hoort op de tafel.» (El pan va en la mesa.)
+
+- **Els:** «Zo, dat is beter! Wat ben jij handig.» (¡Así está mejor! Qué maña te das.)
+
+### 6. Lección con Opa Henk
 
 - **Opa Henk:** «Dag! Ik ben opa Henk. Kom er gezellig bij zitten.» (¡Buenas! Soy el abuelo Henk. Ven, siéntate con nosotros.)
 - **Opa Henk:** «Vertel eens, waar woon jij?» (Cuéntame, ¿dónde vives?)
 
-### 6. Truco de gramática con Daan
+### 7. Truco de gramática con Daan
 
 - **Daan:** «Hé, dit is mijn kamer!» (¡Eh, esta es mi habitación!)
 - **Daan:** «Nou ja, je mag wel even kijken.» (Bueno, puedes mirar un momento.)
@@ -205,25 +233,50 @@ Traducir hasta tener 8 palabras de la zona.
 - Is dit jouw stoel? (¿Es esta tu silla?)
 - Wij hebben een grote tafel. (Tenemos una mesa grande)
 
-### 7. Traducir palabras con Daan
+### 8. Traducir palabras con Daan
 
 Traducir hasta tener 16 palabras de la zona.
 
-### 8. Charla de Sem, según el enfoque
+### 9. Charla de Sem, según el enfoque
 
 Está en el apartado «Charlas de Sem».
 
-### 9. Lección con Daan
+### 10. Lección con Daan
 
 - **Daan:** «Mijn bed is klein, maar mijn kast is heel groot!» (Mi cama es pequeña, ¡pero mi armario es muy grande!)
 
-### 10. Combate con Els
+Solo fichas: las palabras se practican en lo que viene después.
+
+### 11. Cocinar juntos, con Daan
+
+- **Daan:** «Ik heb zo’n honger! Zullen we pannenkoeken bakken?» (¡Qué hambre tengo! ¿Hacemos tortitas?)
+- **Eliges.** Dile que te apetece:
+  - ✓ «Ja, lekker!» (¡Sí, qué rico!)
+  - ✗ «Ja, jammer!» (¡Sí, qué pena!) Aviso: «Jammer» es «qué pena».
+- **Daan:** «Ik heb alles al: bloem, melk en een ei!» (Ya lo tengo todo: harina, leche y un huevo.)
+
+- **Daan:** «Mmm, dat ruikt lekker! Mama, het eten is klaar!» (¡Mmm, qué bien huele! ¡Mamá, la cena está lista!)
+
+### 12. Repartir las tortitas, con Daan
+
+- **Daan:** «Kijk, vier borden! Wie krijgt welke pannenkoek?» (¡Mira, cuatro platos! ¿Qué tortita es para quién?)
+
+Cada cual dice qué quiere y le das su plato.
+
+- **Opa Henk:** «Ik heb honger! Een grote pannenkoek op het oude bord, graag.» (¡Tengo hambre! Una tortita grande en el plato viejo, por favor.)
+- **Truus:** «Voor mij een kleine, op het nieuwe bord.» (Para mí una pequeña, en el plato nuevo.)
+- **Els:** «Ik heb niet zo veel honger. Doe mij maar een kleine.» (No tengo mucha hambre. Ponme una pequeña.)
+- **Daan:** «Joepie! De grote op het nieuwe bord is voor mij!» (¡Yupi! ¡La grande del plato nuevo es para mí!)
+
+- **Daan:** «Eet smakelijk, allemaal!» (¡Que aproveche a todos!)
+
+### 13. Combate con Els
 
 - **Els:** «Getver, wat een rommel! Er zit iets onder het bed!» (¡Puaj, qué desorden! ¡Hay algo debajo de la cama!)
 - **Els:** «Help je me even?» (¿Me ayudas?)
 - **het stofmonster** (el monstruo de polvo, 8 de vida): «Ik hou van rommel!» (¡Me encanta el desorden!)
 
-### 11. Fin del capítulo
+### 14. Fin del capítulo
 
 El monstruo guardaba otra letra y un recibo del café de Sanne.
 
@@ -241,30 +294,47 @@ Mensaje que llega a De Tolk al cerrar el capítulo:
 - **Eliges.** Pide un café:
   - ✓ «Een koffie, alsjeblieft.» (Un café, por favor.)
   - ✗ «Een kast, alsjeblieft.» (Un armario, por favor.) Aviso: Un armario no se bebe.
-- **Sanne:** «Komt eraan! Kijk ondertussen maar even in de straat.» (¡Ahora mismo! Mientras, date una vuelta por la calle.)
+- **Sanne:** «Komt eraan! Kijk ondertussen maar even rond.» (¡Ahora mismo! Mientras, echa un vistazo.)
 
 ### 2. Traducir palabras con Sanne
 
-Traducir hasta tener 8 palabras de la zona.
+Traducir: koffie, thee, taart, sap, bier, soep, pannenkoek.
 
-### 3. Lección con Sanne
+### 3. Servir en el café, con Sanne
 
-- **Sanne:** «Alsjeblieft, je koffie. Wil je er iets bij eten?» (Aquí tienes tu café. ¿Quieres comer algo con él?)
+- **Sanne:** «Poeh, wat is het druk vandaag! Kun jij me even helpen?» (¡Uf, cuánta gente hay hoy! ¿Me echas una mano?)
+- **Eliges.** Acepta:
+  - ✓ «Ja, natuurlijk!» (¡Sí, claro!)
+  - ✗ «Nee, dank je.» (No, gracias.) Aviso: Así le dices que no.
+- **Sanne:** «Fijn! Vraag maar wat ze willen.» (¡Qué bien! Pregúntales qué quieren.)
 
-### 4. Búsqueda de memoria
+- **Opa Henk:** «Goedemorgen! Een koffie, alsjeblieft.» (¡Buenos días! Un café, por favor.)
+- **Daan:** «Ik heb zo’n dorst! Mag ik een glas sap?» (¡Qué sed tengo! ¿Me pones un vaso de zumo?)
+- **Els:** «Voor mij een thee en een stuk taart, graag.» (Para mí un té y un trozo de tarta, por favor.)
 
-- «Ik heb het koud. Doe mij maar soep.» (Tengo frío. Ponme una ___.) Respuesta: **soep**
-- «Brr! Ik zoek een warme jas.» (¡Brr! Busco un ___ que abrigue.) Respuesta: **jas**
-- «Mag ik een banaan?» (¿Me das un ___?) Respuesta: **banaan**
-- «Hé, ik ben mijn schoen kwijt!» (¡Eh, he perdido mi ___!) Respuesta: **schoen**
+Lo que se dice en cualquier turno:
 
-### 5. Lección con Mo
+- «Lekker, dank je wel!» (¡Qué rico, muchas gracias!)
+- «Dank je, maar ik mis nog iets.» (Gracias, pero me falta algo.)
+- «Eh… dat heb ik niet besteld.» (Eh… yo no he pedido eso.)
+- «Mag ik de rekening, alsjeblieft?» (¿Me traes la cuenta, por favor?)
+- «Hier is de rekening, voor Truus.» (Aquí está la cuenta, para Truus.)
+- «Dank je wel! Tot de volgende keer!» (¡Muchas gracias! ¡Hasta la próxima!)
+- «Vraag maar wat ze willen!» (¡Pregúntales qué quieren!)
+- «Heerlijk, hoor!» (¡Qué rico está!)
+- «Met melk of zonder melk?» (¿Con leche o sin leche?)
 
-- **Mo:** «Hallo! Kom binnen, alles is lekker goedkoop!» (¡Hola! ¡Entra, está todo muy barato!)
+- **Sanne:** «Dat ging hartstikke goed!» (¡Lo has hecho de maravilla!)
 
-### 6. Truco de gramática con Mo
+### 4. Lección con Sanne
 
-- **Mo:** «Korting? Nee joh, het is al zo goedkoop!» (¿Descuento? ¡Qué va, si ya está baratísimo!)
+- **Sanne:** «Kom, even pauze. Alsjeblieft, een koffie voor jou.» (Ven, un descanso. Toma, un café para ti.)
+
+Solo fichas: las palabras se practican en lo que viene después.
+
+### 5. Truco de gramática con Sanne
+
+- **Sanne:** «Let op, hè? Niet iedereen wil melk in de koffie.» (Ojo, ¿eh? No todo el mundo quiere leche en el café.)
 
 **Niet y geen.** «Geen» niega cosas sin artículo o con «een»: ik wil **geen** soep. «Niet» niega lo demás: ik drink **niet**, het is **niet** duur. Para preguntar, el verbo va delante: **Wil je** koffie?
 
@@ -273,26 +343,115 @@ Traducir hasta tener 8 palabras de la zona.
 - Hoeveel kost de broek? (¿Cuánto cuesta el pantalón?)
 - Wil je thee of sap? (¿Quieres té o zumo?)
 
-### 7. Traducir palabras con Lotte
+### 6. Servir en el café, con Sanne
 
-Traducir hasta tener 18 palabras de la zona.
+- **Sanne:** «O, daar komen nog meer mensen! Help je nog even?» (¡Ay, ahí viene más gente! ¿Me ayudas un rato más?)
 
-### 8. Charla de Sem, según el enfoque
+- **Kees:** «Ik wil iets eten, maar geen soep. Doe mij maar een pannenkoek.» (Quiero comer algo, pero nada de sopa. Ponme una tortita.)
+- **Anna:** «Mag ik een koffie zonder melk? En een kom soep, graag.» (¿Me pones un café sin leche? Y un plato de sopa, por favor.)
+- **Opa Henk:** «Vandaag drink ik geen koffie. Ik neem een biertje!» (Hoy no bebo café. ¡Me tomo una cerveza!)
+- **Truus:** «Een koffie met melk, alsjeblieft. Nee, geen taart, ik heb niet zo’n honger.» (Un café con leche, por favor. No, tarta no, no tengo mucha hambre.)
+
+- **Sanne:** «Wat een team! Zonder jou was het niet gelukt.» (¡Menudo equipo! Sin ti no habría podido.)
+
+### 7. Plato para Sanne
+
+- **Sanne:** «O nee, de appeltaart is op! En iedereen wil taart.» (¡Ay, no, se ha acabado la tarta de manzana! Y todo el mundo quiere tarta.)
+- **Sanne:** «Ik heb hier het recept. Wil jij er eentje bakken?» (Aquí tengo la receta. ¿Quieres hacer tú una?)
+- **Eliges.** Dile que claro que sí:
+  - ✓ «Ja hoor, geen probleem!» (¡Claro, sin problema!)
+  - ✗ «Ja hoor, geen taart!» (¡Claro, nada de tarta!) Aviso: «Geen» es «nada de» o «ningún»: así te quedas sin tarta.
+- **Sanne:** «Super! Op de markt hebben ze alles vers.» (¡Genial! En el mercado lo tienen todo fresco.)
+
+- **Sanne:** «Wat ruikt dat heerlijk! Even proeven, hoor…» (¡Qué bien huele! Voy a probarla…)
+- **Sanne:** «Mmm! De lekkerste appeltaart van Winkelbeek!» (¡Mmm! ¡La mejor tarta de manzana de Winkelbeek!)
+- **Sanne:** «Zeg, ik heb ook nieuwe spullen nodig voor het café.» (Oye, también necesito cosas nuevas para el café.)
+- **Sanne:** «Hier is honderd euro en een lijstje. Ga je even naar Mo?» (Aquí tienes cien euros y una lista. ¿Te acercas a la tienda de Mo?)
+
+### 8. Traducir palabras con Mo
+
+Traducir: friet, kassa, geld, tomaat, banaan, aardappel.
+
+### 9. Encargo en el mapa, con Mo
+
+- **Mo:** «Ah, daar ben je! Geef je me even wat spullen aan?» (¡Ah, ya estás aquí! ¿Me vas pasando unas cosas?)
+
+Piensas qué hace falta y lo traes.
+
+- **Mo:** «Ik maak friet. Geef me even een aardappel!» (Estoy haciendo patatas fritas. ¡Pásame una patata!)
+- **Mo:** «En nu een tomaat, voor de saus.» (Y ahora un tomate, para la salsa.)
+- **Mo:** «Poeh, ik heb honger! Mag ik een banaan?» (¡Uf, qué hambre! ¿Me das un plátano?)
+- **Mo:** «Wat ligt daar? Dat geld moet in de kassa!» (¿Qué hay ahí? ¡Ese dinero tiene que ir en la caja!)
+- **Mo:** «Nee joh, dat bedoel ik niet!» (¡Que no, eso no!)
+- **Mo:** «Ja, die bedoel ik!» (¡Sí, eso es!)
+
+- **Mo:** «Top! Zonder jou stond ik hier tot morgen.» (¡Estupendo! Sin ti me daban aquí las mil.)
+
+### 10. Lección con Mo
+
+- **Mo:** «Hallo! Kom binnen, alles is lekker goedkoop!» (¡Hola! ¡Entra, está todo muy barato!)
+
+Solo fichas: las palabras se practican en lo que viene después.
+
+### 11. La lista de Sanne, con Mo
+
+- **Mo:** «Een lijstje van Sanne? Laat eens zien!» (¿Una lista de Sanne? ¡A ver!)
+
+En la lista: «een lamp», «een stoel», «een klok, maar geen kleine».
+
+- **Mo:** «Twaalf euro. Dat is bijna gratis!» (Doce euros. ¡Casi regalado!)
+- **Mo:** «Twintig euro. Goedkoop, hè?» (Veinte euros. Barato, ¿eh?)
+- **Mo:** «Vijftig euro. Dat is toch niet duur?» (Cincuenta euros. No es caro, ¿no?)
+- **Mo:** «Korting? Nee joh, het is al zo goedkoop!» (¿Descuento? ¡Qué va, si ya está baratísimo!)
+- **Mo:** «Dat is samen te duur. Je hebt maar honderd euro!» (Todo junto es demasiado caro. ¡Solo tienes cien euros!)
+- **Mo:** «Die klok is wel klein, hoor. Wil Sanne dat?» (Ese reloj es pequeño, ¿eh? ¿Sanne quiere eso?)
+- **Mo:** «Precies goed! Ik breng alles vanavond naar Sanne.» (¡Justo! Esta noche se lo llevo todo a Sanne.)
+
+### 12. Charla de Sem, según el enfoque
 
 Está en el apartado «Charlas de Sem».
 
-### 9. Lección con Lotte
+### 13. Traducir palabras con Lotte
+
+Traducir: tas, broek, jas, schoen, shirt.
+
+### 14. Lección con Lotte
 
 - **Lotte:** «Hoi! Zoek je iets speciaals?» (¡Hola! ¿Buscas algo en especial?)
 - **Lotte:** «Welke kleur vind je mooi?» (¿Qué color te gusta?)
 
-### 10. Combate con Mo
+Solo fichas: las palabras se practican en lo que viene después.
+
+### 15. El escaparate, con Lotte
+
+- **Lotte:** «Mijn etalage is nog leeg. Kun jij de pop aankleden?» (Mi escaparate sigue vacío. ¿Puedes vestir el maniquí?)
+
+- **Lotte:** «Ik wil een geel shirt en een zwarte broek.» (Quiero una camiseta amarilla y un pantalón negro.)
+- **Lotte:** «Nu een blauwe jas, een witte broek en zwarte schoenen.» (Ahora un abrigo azul, un pantalón blanco y zapatos negros.)
+- **Lotte:** «De jas is groen en de schoenen zijn wit. En de broek? Niet blauw, maar rood!» (El abrigo es verde y los zapatos son blancos. ¿Y el pantalón? Azul no, ¡rojo!)
+- **Lotte:** «De jas klopt nog niet.» (El abrigo todavía no está bien.)
+- **Lotte:** «Het shirt klopt nog niet.» (La camiseta todavía no está bien.)
+- **Lotte:** «De broek klopt nog niet.» (El pantalón todavía no está bien.)
+- **Lotte:** «De schoenen kloppen nog niet.» (Los zapatos todavía no están bien.)
+- **Lotte:** «Ja, precies zo!» (¡Sí, así mismo!)
+
+- **Lotte:** «Prachtig! Zo komt iedereen naar binnen.» (¡Precioso! Así entra todo el mundo.)
+
+### 16. Compra, con Lotte
+
+- **Lotte:** «Je hebt hard gewerkt vandaag. Zoek eens iets moois uit voor jezelf!» (Hoy has trabajado mucho. ¡Elige algo bonito para ti!)
+
+Hay que llevarse una cosa de la tienda. Si no te llega para nada, se salta.
+
+- **Lotte:** «Wauw, dat staat je goed!» (¡Vaya, qué bien te queda!)
+
+### 17. Combate con Mo
 
 - **Mo:** «Help! De kassa is gek geworden!» (¡Socorro! ¡La caja se ha vuelto loca!)
 - **Mo:** «Hij wil steeds meer geld!» (¡Quiere cada vez más dinero!)
 - **de robot** (el robot, 9 de vida): «Betalen! Nu!» (¡A pagar! ¡Ya!)
 
-### 11. Fin del capítulo
+### 18. Fin del capítulo
 
 Dentro del robot había una letra y un billete de tren.
 
@@ -312,27 +471,65 @@ Mensaje que llega a De Tolk al cerrar el capítulo:
   - ✗ «Alsjeblieft. Waar is het bad?» (Aquí tienes. ¿Dónde está la bañera?) Aviso: «Bad» es bañera. En el hotel habrá una.
 - **Joris:** «In het centrum. Loop maar een rondje door de stad!» (En el centro. ¡Date una vuelta por la ciudad!)
 
-### 2. Traducir palabras con Joris
+### 2. Traducir palabras con Fatima
 
-Traducir hasta tener 7 palabras de la zona.
+Traducir: station, halte, kerk, museum, hotel, bus, winkel.
 
 ### 3. Lección con Fatima
 
 - **Fatima:** «Hoi! Ben je de weg kwijt?» (¡Hola! ¿Te has perdido?)
 - **Fatima:** «Geen probleem, ik leg het even uit.» (No pasa nada, te lo explico.)
 
-### 4. Búsqueda de memoria
+Solo fichas: las palabras se practican en lo que viene después.
 
-- «Ga hier rechtdoor, naar het museum.» (Ve todo recto, hasta el ___.) Respuesta: **museum**
-- «Ik sta bij de halte. Waar ben jij?» (Estoy en la ___. ¿Dónde estás tú?) Respuesta: **halte**
-- «Heb jij mijn koffer gezien?» (¿Has visto mi ___?) Respuesta: **koffer**
-- «We zien elkaar bij de kerk.» (Nos vemos en la ___.) Respuesta: **kerk**
+### 4. Compra, con Fatima
 
-### 5. Lección con Joris
+- **Fatima:** «Met een fiets ben je overal veel sneller. Wil je er eentje?» (En bici llegas mucho antes a todas partes. ¿Quieres una?)
+
+Hay que llevarse una cosa de la tienda. Si no te llega para nada, se salta.
+
+- **Fatima:** «Veel plezier met je fiets! Rijd je wel voorzichtig?» (¡Que disfrutes de la bici! ¿Irás con cuidado?)
+
+### 5. Encargo en el mapa, con Fatima
+
+- **Fatima:** «Zeg, ik moet vijf dozen naar de stad brengen, maar ik heb geen tijd.» (Oye, tengo que llevar cinco cajas por la ciudad, pero no tengo tiempo.)
+- **Eliges.** Ofrécete a llevarlas:
+  - ✓ «Ik breng ze wel!» (¡Yo las llevo!)
+  - ✗ «Ik eet ze wel!» (¡Yo me las como!) Aviso: Las cajas no se comen.
+- **Fatima:** «Super! Ik vertel je steeds waar je heen moet.» (¡Genial! Yo te voy diciendo adónde tienes que ir.)
+
+Llevas cada caja adonde te dicen.
+
+- **Fatima:** «Deze doos is voor de winkel. Die is dichtbij, rechts naast mijn werkplaats.» (Esta caja es para la tienda. Está cerca, a la derecha, al lado de mi taller.)
+- **Fatima:** «Deze is voor een man naast de kerk. Nee, niet links. Rechts!» (Esta es para un señor que está al lado de la iglesia. No, a la izquierda no. ¡A la derecha!)
+- **Fatima:** «Ga bij de kerk naar links. Het is het grote gebouw.» (Desde la iglesia, ve a la izquierda. Es el edificio grande.)
+- **Fatima:** «Ga nu rechtdoor naar het station. Joris wacht daar bij de halte.» (Ahora ve todo recto hacia la estación. Joris espera allí, en la parada.)
+- **Fatima:** «De laatste is ver! Iemand zit op de bank, achter de bus.» (¡La última está lejos! Hay alguien sentado en el banco, detrás del autobús.)
+
+- **Fatima:** «Alles bezorgd? Wat ben jij snel!» (¿Todo entregado? ¡Qué rapidez!)
+
+### 6. Lección con Joris
 
 - **Joris:** «Weet je hoe laat het is? De trein wacht niet!» (¿Sabes qué hora es? ¡El tren no espera!)
 
-### 6. Truco de gramática con Joris
+Solo fichas: las palabras se practican en lo que viene después.
+
+### 7. Maletas y trenes, con Joris
+
+- **Joris:** «Kijk, al die koffers! Welke koffer moet in welke trein?» (¡Mira cuántas maletas! ¿Qué maleta va en cada tren?)
+
+Cada cual dice a qué hora sale y pones su maleta en ese tren.
+
+- **Kees:** «Mijn trein gaat om drie uur.» (Mi tren sale a las tres.)
+- **Anna:** «Ik neem de trein van half drie.» (Cojo el tren de las dos y media.)
+- **Lotte:** «Ik ben altijd laat! Mijn trein gaat om half vier.» (¡Siempre llego tarde! Mi tren sale a las tres y media.)
+- **Mo:** «Het is nu kwart over twee. Mijn trein gaat over een kwartier.» (Ahora son las dos y cuarto. Mi tren sale dentro de un cuarto de hora.)
+- **Opa Henk:** «Vandaag blijf ik hier. Ik ga morgen!» (Hoy me quedo aquí. ¡Me voy mañana!)
+- **Sanne:** «Ik ben veel te vroeg. Mijn trein gaat pas om vier uur.» (Vengo demasiado pronto. Mi tren no sale hasta las cuatro.)
+
+- **Joris:** «Perfect! Alle koffers zijn op tijd.» (¡Perfecto! Todas las maletas llegan a tiempo.)
+
+### 8. Truco de gramática con Joris
 
 - **Joris:** «Rustig maar, je hebt nog vijf minuten.» (Tranquil{a}, te quedan cinco minutos.)
 
@@ -343,25 +540,37 @@ Traducir hasta tener 7 palabras de la zona.
 - Het is half drie. (Son las dos y media)
 - Het hotel is naast het museum. (El hotel está al lado del museo)
 
-### 7. Traducir palabras con Fatima
+### 9. Traducir palabras con Fatima
 
 Traducir hasta tener 14 palabras de la zona.
 
-### 8. Charla de Sem, según el enfoque
+### 10. Charla de Sem, según el enfoque
 
 Está en el apartado «Charlas de Sem».
 
-### 9. Lección con Fatima
+### 11. Lección con Fatima
 
 - **Fatima:** «Ik ga naar huis. Loop je een stukje mee?» (Me voy a casa. ¿Me acompañas un trozo?)
 
-### 10. Combate con Joris
+### 12. Búsqueda contra el reloj
+
+- «O jee, zo laat al! Waar is mijn kaartje?» (¡Ay, qué tarde es ya! ¿Dónde está mi billete?) Respuesta: **kaartje**
+- «En mijn koffer? Waar staat die?» (¿Y mi maleta? ¿Dónde está?) Respuesta: **koffer**
+- «Stop! Het is rood. Wacht bij het stoplicht.» (¡Para! Está en rojo. Espera en el semáforo.) Respuesta: **stoplicht**
+- «Daar staat de trein! Rennen!» (¡Ahí está el tren! ¡Corre!) Respuesta: **trein**
+
+Al llegar a tiempo o tarde:
+
+- **Joris:** «Mooi op tijd! Stap maar in.» (¡Justo a tiempo! Sube.)
+- **Joris:** «Je bent te laat, maar de trein ook. Wat een geluk!» (Llegas tarde, pero el tren también. ¡Qué suerte!)
+
+### 13. Combate con Joris
 
 - **Joris:** «Dames en heren, er rijden geen treinen door de storm.» (Señoras y señores, no circulan trenes por la tormenta.)
 - **Joris:** «Kun jij die wolk wegjagen?» (¿Puedes espantar tú esa nube?)
 - **de stormwolk** (la nube de tormenta, 10 de vida): «Vandaag rijdt er niets!» (¡Hoy no circula nada!)
 
-### 11. Fin del capítulo
+### 14. Fin del capítulo
 
 Al irse la nube cayó una letra y un sobre del ayuntamiento.
 
@@ -383,25 +592,55 @@ Mensaje que llega a De Tolk al cerrar el capítulo:
 
 ### 2. Traducir palabras con De heer De Wit
 
-Traducir hasta tener 7 palabras de la zona.
+Traducir: formulier, paspoort, pen, computer, telefoon, brief.
 
 ### 3. Lección con De heer De Wit
 
 - **De heer De Wit:** «Zegt u het maar. Wat is uw naam?» (Usted dirá. ¿Cómo se llama?)
 
-### 4. Búsqueda de memoria
+Solo fichas: las palabras se practican en lo que viene después.
 
-- «Mag ik uw paspoort even zien?» (¿Me enseña su ___?) Respuesta: **paspoort**
-- «Wilt u hier tekenen? Hier is een pen.» (¿Puede firmar aquí? Tenga un ___.) Respuesta: **pen**
-- «Au! Heeft iemand een pleister?» (¡Ay! ¿Alguien tiene una ___?) Respuesta: **pleister**
-- «Volgende week? Even in mijn agenda kijken.» (¿La semana que viene? Voy a mirar mi ___.) Respuesta: **agenda**
+### 4. Formularios, con De heer De Wit
 
-### 5. Lección con Dokter Vos
+- **De heer De Wit:** «Wat is het druk! Kunt u mij even helpen met de formulieren?» (¡Cuánta gente! ¿Me ayuda un momento con los formularios?)
+
+Rellenas las casillas con lo que te cuentan.
+
+- **Opa Henk:** «Goedemorgen! Mijn naam is Henk de Boer. Mijn adres is Molenweg acht. En mijn nummer is nul zes, twee vier, drie negen.» (¡Buenos días! Me llamo Henk de Boer. Mi dirección es Molenweg, ocho. Y mi número es cero seis, dos cuatro, tres nueve.)
+- **Sanne:** «Hoi! Ik wil een nieuw paspoort, want ik ga op reis. Mijn nummer is nul zes, vijf één, zeven twee. Nee, wacht: zeven drie! Ik woon op Dorpsstraat elf. O ja, mijn naam is Sanne Bakker.» (¡Hola! Quiero un pasaporte nuevo, que me voy de viaje. Mi número es cero seis, cinco uno, siete dos. No, espera: ¡siete tres! Vivo en Dorpsstraat, once. Ah, sí: me llamo Sanne Bakker.)
+- **De heer De Wit:** «Dat klopt niet helemaal. Kijkt u nog even?» (Hay algo que no está bien. ¿Lo mira otra vez?)
+- **De heer De Wit:** «Uitstekend! Een stempel erop en klaar.» (¡Excelente! Un sello y listo.)
+
+- **De heer De Wit:** «Dank u wel. Dat scheelt mij een uur werk!» (Muchas gracias. ¡Me ahorra una hora de trabajo!)
+
+### 5. Traducir palabras con Dokter Vos
+
+Traducir: dokter, pil, pleister, thermometer.
+
+### 6. Lección con Dokter Vos
 
 - **Dokter Vos:** «Hallo, ik ben dokter Vos. Wat is er aan de hand?» (Hola, soy la doctora Vos. ¿Qué te pasa?)
 - **Dokter Vos:** «Waar heb je pijn?» (¿Dónde te duele?)
 
-### 6. Truco de gramática con Dokter Vos
+Solo fichas: las palabras se practican en lo que viene después.
+
+### 7. Pacientes, con Dokter Vos
+
+- **Dokter Vos:** «De wachtkamer zit vol! Help je me met de patiënten?» (¡La sala de espera está llena! ¿Me ayudas con los pacientes?)
+
+Coges lo que hace falta y tocas dónde le duele.
+
+- **Joris:** «Ik ben van mijn fiets gevallen. Kijk, mijn been! Een pleister, graag.» (Me he caído de la bici. ¡Mira mi pierna! Una tirita, por favor.)
+- **Sanne:** «Ik heb keelpijn. Mag ik een pil?» (Me duele la garganta. ¿Me das una pastilla?)
+- **Daan:** «Au, mijn hand! Ik wil een pleister!» (¡Ay, mi mano! ¡Quiero una tirita!)
+- **Els:** «Ik ben ziek. Mijn hoofd is zo warm!» (Estoy mala. ¡Tengo la cabeza ardiendo!)
+- **Fatima:** «Ik heb buikpijn. Helpt een pil daartegen?» (Me duele la barriga. ¿Una pastilla ayuda?)
+- **Mo:** «Ik heb te veel dozen gedragen. Nu doet mijn arm pijn. Een pleister, misschien?» (He cargado demasiadas cajas. Ahora me duele el brazo. ¿Una tirita, quizá?)
+- **Opa Henk:** «O, mijn rug! Ik word oud. Een pil, alstublieft.» (¡Ay, mi espalda! Me hago viejo. Una pastilla, por favor.)
+
+- **Dokter Vos:** «Jij wordt later vast ook dokter!» (¡Seguro que tú también acabas en medicina!)
+
+### 8. Truco de gramática con Dokter Vos
 
 - **Dokter Vos:** «Je moet een paar dagen rusten. En veel water drinken!» (Tienes que descansar unos días. ¡Y beber mucha agua!)
 
@@ -412,25 +651,44 @@ Traducir hasta tener 7 palabras de la zona.
 - Kun je mij helpen? (¿Puedes ayudarme?)
 - Mag ik jouw pen gebruiken? (¿Puedo usar tu boli?)
 
-### 7. Traducir palabras con De heer De Wit
+### 9. Plato para Dokter Vos
+
+Está en el apartado «Encargos de comida».
+
+### 10. Traducir palabras con De heer De Wit
 
 Traducir hasta tener 13 palabras de la zona.
 
-### 8. Charla de Sem, según el enfoque
+### 11. Charla de Sem, según el enfoque
 
 Está en el apartado «Charlas de Sem».
 
-### 9. Lección con Dokter Vos
+### 12. Lección con De heer De Wit
 
-- **Dokter Vos:** «Kun je volgende week terugkomen? Maandag misschien?» (¿Puedes volver la semana que viene? ¿El lunes, quizás?)
+- **De heer De Wit:** «Ik zoek een gaatje in de agenda. Welke dag komt u uit?» (Busco un hueco en la agenda. ¿Qué día le viene bien?)
 
-### 10. Combate con De heer De Wit
+### 13. La agenda, con De heer De Wit
+
+- **De heer De Wit:** «Iedereen wil een afspraak! Zet u ze in de agenda?» (¡Todo el mundo quiere una cita! ¿Las apunta en la agenda?)
+
+Apuntas a cada cual en su día.
+
+- **Truus:** «Kan ik dinsdag komen?» (¿Puedo venir el martes?)
+- **Mo:** «Maandag moet ik werken. Woensdag kan ik wel.» (El lunes tengo que trabajar. El miércoles sí puedo.)
+- **Joris:** «Donderdag rijd ik de hele dag. Kan het een dag later?» (El jueves conduzco todo el día. ¿Puede ser un día después?)
+- **Lotte:** «Ik kan alleen in het weekend, maar zondag niet.» (Solo puedo el fin de semana, pero el domingo no.)
+- **Anna:** «Is vrijdag vol? Dan kom ik een dag eerder.» (¿El viernes está lleno? Pues vengo un día antes.)
+- **Kees:** «Dan neem ik de dag voor dinsdag.» (Entonces me quedo con el día antes del martes.)
+
+- **De heer De Wit:** «Keurig! De hele week is gevuld.» (¡Impecable! La semana entera está completa.)
+
+### 14. Combate con De heer De Wit
 
 - **De heer De Wit:** «O jee, er zijn veel te veel formulieren!» (¡Ay, madre, hay demasiados formularios!)
 - **De heer De Wit:** «Pas op, ze bewegen!» (¡Cuidado, se mueven!)
 - **de papierdraak** (el dragón de papel, 11 de vida): «Vul dit formulier in!» (¡Rellena este formulario!)
 
-### 11. Fin del capítulo
+### 15. Fin del capítulo
 
 Entre los papeles había una letra y una postal de la playa.
 
@@ -449,27 +707,67 @@ Mensaje que llega a De Tolk al cerrar el capítulo:
   - ✓ «Ja, heerlijk!» (¡Sí, buenísimo!)
   - ✗ «Ja, jammer!» (¡Sí, qué pena!) Aviso: «Jammer» es una pena.
 - **Sofie:** «Kom, we gaan lekker naar het strand!» (¡Venga, vamos a la playa!)
+- **Sofie:** «Vanavond is er een feestje. Help je mee?» (Esta noche hay una fiesta. ¿Nos ayudas?)
 
 ### 2. Traducir palabras con Sofie
 
-Traducir hasta tener 7 palabras de la zona.
+Traducir: parasol, paraplu, ijs, vlieger, zonnebril, bal, schelp.
 
 ### 3. Lección con Sofie
 
 - **Sofie:** «Zie je die wolken? Straks gaat het regenen.» (¿Ves esas nubes? Dentro de un rato va a llover.)
 
-### 4. Búsqueda de memoria
+Solo fichas: las palabras se practican en lo que viene después.
 
-- «Het regent! Heb jij een paraplu?» (¡Está lloviendo! ¿Tienes un ___?) Respuesta: **paraplu**
-- «Bram, waar is je gitaar?» (Bram, ¿dónde está tu ___?) Respuesta: **gitaar**
-- «Ik heb zin in ijs!» (¡Me apetece un ___!) Respuesta: **ijs**
-- «Sst! Dit cadeau is voor Sofie.» (¡Chis! Este ___ es para Sofie.) Respuesta: **cadeau**
+### 4. Encargo en el mapa, con Sofie
 
-### 5. Lección con Bram
+- **Sofie:** «Het weer verandert hier steeds. Kun je halen wat we nodig hebben?» (Aquí el tiempo cambia a cada rato. ¿Puedes traer lo que haga falta?)
+
+Piensas qué hace falta y lo traes.
+
+- **Sofie:** «De zon schijnt in mijn ogen. Ik zie niets!» (Me da el sol en los ojos. ¡No veo nada!)
+- **Sofie:** «Pff, het is zo warm! Ik wil iets kouds eten.» (¡Uf, qué calor! Quiero comer algo frío.)
+- **Sofie:** «Die zon is te warm voor mij. Ik wil in de schaduw zitten.» (Este sol es demasiado para mí. Quiero sentarme a la sombra.)
+- **Sofie:** «Er is nu veel wind. Wat kunnen we daarmee doen?» (Ahora hace mucho viento. ¿Qué podemos hacer con él?)
+- **Sofie:** «Kijk, die wolken! Straks komt er regen.» (¡Mira qué nubes! Dentro de un rato viene lluvia.)
+- **Sofie:** «Nee, dat helpt niet. Denk nog eens goed na!» (No, eso no ayuda. ¡Piénsalo bien otra vez!)
+- **Sofie:** «Ja, precies wat ik nodig had!» (¡Sí, justo lo que necesitaba!)
+
+- **Sofie:** «Nu kan er niets meer misgaan!» (¡Ahora ya no puede salir nada mal!)
+
+### 5. Compra, con Kiki
+
+- **Kiki:** «Ga je naar het feest? Ik heb nog leuke dingen voor op het strand!» (¿Vas a la fiesta? ¡Tengo cosas divertidas para la playa!)
+
+Hay que llevarse una cosa de la tienda. Si no te llega para nada, se salta.
+
+- **Kiki:** «Alsjeblieft! En veel plezier vanavond.» (¡Aquí tienes! Y que lo pases bien esta noche.)
+
+### 6. Lección con Bram
 
 - **Bram:** «Ken je dit liedje? Zing maar mee!» (¿Conoces esta canción? ¡Canta conmigo!)
 
-### 6. Truco de gramática con Bram
+Solo fichas: las palabras se practican en lo que viene después.
+
+### 7. La canción, con Bram
+
+- **Bram:** «Ik ben de helft van mijn liedje kwijt. Help je me zoeken?» (He perdido la mitad de mi canción. ¿Me ayudas a buscarla?)
+
+Faltan las palabras entre corchetes.
+
+- «De zon is warm, de zee is blauw,» (El sol calienta, el mar es azul,)
+- «wij [zingen] een liedje, speciaal voor jou.» (cantamos una canción, especial para ti.)
+- «Wij [dansen] samen op het strand» (Bailamos juntos en la playa)
+- «en [spelen] met een bal in het zand.» (y jugamos con una pelota en la arena.)
+
+- «Wij [zwemmen] ver, wij [lachen] veel,» (Nadamos lejos, nos reímos mucho,)
+- «tot ik pijn heb in mijn keel.» (hasta que me duele la garganta.)
+- «Nu ben ik [moe], maar ook zo [blij],» (Ahora estoy cansado, pero también muy contento,)
+- «want jij zingt lekker mee met mij!» (¡porque tú cantas conmigo!)
+
+- **Bram:** «Dat wordt dé hit van de zomer!» (¡Va a ser el éxito del verano!)
+
+### 8. Truco de gramática con Bram
 
 - **Bram:** «Wat heb je gisteren gedaan?» (¿Qué hiciste ayer?)
 
@@ -480,24 +778,41 @@ Traducir hasta tener 7 palabras de la zona.
 - Ik ben op het strand geweest. (He estado en la playa)
 - Heb jij de zee gezien? (¿Has visto el mar?)
 
-### 7. Traducir palabras con Sofie
+### 9. Traducir palabras con Sofie
 
 Traducir hasta tener 14 palabras de la zona.
 
-### 8. Charla de Sem, según el enfoque
+### 10. Charla de Sem, según el enfoque
 
 Está en el apartado «Charlas de Sem».
 
-### 9. Lección con Bram
+### 11. Lección con Bram
 
 - **Bram:** «Ik heb de hele dag gitaar gespeeld. En jij?» (He estado todo el día tocando la guitarra. ¿Y tú?)
 
-### 10. Combate con Sofie
+Solo fichas: las palabras se practican en lo que viene después.
+
+### 12. ¿Qué hizo ayer cada uno?, con Sofie
+
+- **Sofie:** «Hé, de taart is weg! Wat heeft iedereen gisteren gedaan?» (¡Eh, no está la tarta! ¿Qué hizo ayer cada uno?)
+
+Unes a cada persona con lo que hizo. Sobra una carta.
+
+- **Bram:** «Ik heb de hele dag gitaar gespeeld. Ik heb niets gegeten.» (He tocado la guitarra todo el día. No he comido nada.)
+- **Sem:** «Ik ben in een winkel geweest. En Kiki? Die werkt altijd!» (He estado en una tienda. ¿Y Kiki? ¡Esa siempre trabaja!)
+- **Kiki:** «Ik heb gisteren gewerkt. Sem heeft iets leuks gekocht, voor de wind!» (Ayer trabajé. Sem ha comprado algo divertido, ¡para el viento!)
+- **Sofie:** «Ik heb een ijsje gegeten en de zee gezien. Taart? Nooit!» (Me he comido un helado y he visto el mar. ¿Tarta? ¡Nunca!)
+- **Sofie:** «Nee, dat klopt niet. Luister nog eens goed!» (No, eso no es así. ¡Escucha bien otra vez!)
+- **Sofie:** «Klopt! Maar wie heeft de taart dan gegeten?» (¡Eso es! Pero entonces, ¿quién se ha comido la tarta?)
+
+- **Sofie:** «Kijk, sporen in het zand! Het was geen mens…» (¡Mira, huellas en la arena! No ha sido una persona…)
+
+### 13. Combate con Sofie
 
 - **Sofie:** «Au, mijn teen! Wat een enorme krab!» (¡Ay, mi dedo! ¡Qué cangrejo más enorme!)
 - **de krab** (el cangrejo, 11 de vida): «Dit is míjn strand!» (¡Esta es mi playa!)
 
-### 11. Fin del capítulo
+### 14. Fin del capítulo
 
 El cangrejo escondía las últimas letras. Juntas forman WOORDEN: palabras. Ya sabes adónde ha ido el ladrón.
 
