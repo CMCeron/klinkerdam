@@ -2,6 +2,11 @@
 
 La presentación está en **[Klinkerdam: pitch deck](https://claude.ai/artifact/BdB2ikoW51f3phxZauDhVr)**. Es privada hasta que Clementina Maria Ceron Sanchez la comparta, y desde «Share» se puede exportar a PDF o PowerPoint.
 
+También está en archivo:
+
+- [PowerPoint](klinkerdam-pitch-deck.pptx), con el tráiler dentro. Los textos se pueden editar; los rótulos en letra de píxel son imágenes.
+- [PDF](klinkerdam-pitch-deck.pdf), con el aspecto exacto. El tráiler se abre desde un botón.
+
 ## Guion
 
 | Nº | Diapositiva | Mensaje |
