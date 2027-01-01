@@ -1,0 +1,12 @@
+// De Tolk: traducir cosas del mapa y buscar lo que te piden
+const aciegas=o=>buscando()&&st.known[o.w];   // en las búsquedas De Tolk solo traduce lo que nunca has visto
+function traduce(o){if(!o||aciegas(o))return;path=null;if(still)return ficha(o.w);busy=true;scan={o,t:performance.now()};beep(880,1175);setTimeout(()=>{scan=null;busy=false;ficha(o.w)},420)}
+function ficha(i,vuelta){const nueva=!st.known[i];if(nueva){st.known[i]={s:0,t:Date.now()};beep(659,880)}else if(!vuelta)st.known[i].t=Date.now();const w=W[i],z=zone(w[6]),fin=()=>{cierra();if(vuelta)vuelta();else if(nueva)trasPalabra()};
+  panel(`<div class="tolk"><div class="tt"><span>De Tolk</span><span>${nueva?'¡Palabra nueva!':'Ya la conoces'} ${kn(w[6])} de ${z.length}</span></div><div class="pt"><div class="top">${I[i]?`<canvas class="pic" data-ic="${i}"></canvas>`:''}<div><p class="nl" lang="nl">${art(i)}</p><p class="es">${esc(w[2])}</p><p class="pron">Suena «${esc(w[3])}»</p></div></div><div class="ex"><b lang="nl">${esc(w[4])}</b>${esc(w[5])}</div></div></div><div class="row"><button id="hear">Escuchar</button><button id="hear2">Oír la frase</button><button class="go" id="ok">${nueva?'Guardar':'Listo'}</button></div>`,{cls:'dev',cerrar:fin});
+  say(full(i));$('hear').onclick=()=>say(full(i),1);$('hear2').onclick=()=>say(w[4],1);$('ok').onclick=fin;guarda()}
+function responde(o){const p=paso(),f=buscando();if(!f)return;path=null;
+  if(o.w==f[0]){good();say(full(o.w));fallos=0;crece(o.w,1);const end=st.find>=p.l.length-1;if(!end)st.find++;
+    panel(`<div class="top"><canvas class="pic" data-ic="${o.w}"></canvas><div><p class="who">¡Eso es!</p><p class="nl" lang="nl">${art(o.w)}</p><p class="es">${W[o.w][2]}</p></div></div><div class="row"><button class="go" id="ok">${end?'Seguir':'Siguiente'}</button></div>`);
+    guarda();$('ok').onclick=()=>{cierra();if(!end){say(buscando()[1]);return hud()}if(p.da)p.da.forEach(i=>st.ing[i]=(st.ing[i]||0)+1);pagar(3);if(p.end)viene(p.end[0],()=>dialog(p.end[0],p.end.slice(1),()=>sig()));else sig()}}
+  else{bad();fallos++;say('Dat is '+full(o.w));toast(`Dat is ${full(o.w)}. Eso es ${W[o.w][2]}.`);hud()}}
+function tolkNuevo(fn){good();panel(`<div class="top"><canvas class="pic" data-ic="tolk"></canvas><div><p class="who">Objeto nuevo</p><p class="nl">De Tolk</p><p class="es">«El intérprete». Traduce lo que dice la gente y las cosas que ves. Acércate a algo y pulsa «Traducir».</p></div></div><div class="row"><button class="go" id="ok">Encenderlo</button></div>`);$('ok').onclick=()=>{cierra();fn()}}

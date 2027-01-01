@@ -4,7 +4,6 @@ const RN=8,mover=(o,dx,dy)=>({r:(x,y,w,h,k)=>o.r(Math.round(x)+dx,Math.round(y)+
 // s(amplitud, desfase): vaivén redondeado a píxeles enteros
 const riv=(w,h,fn)=>Array.from({length:RN},(_,f)=>mk(w+8,h+8,o=>{PARPADEO=f==6;o.g.translate(4,4);fn(o,(a,d=0)=>Math.round(Math.sin((f/RN+d)*6.2832)*a),f);o.g.setTransform(1,0,0,1,0,0)}));
 const mira=(o,a,b,y,g=4,k='#fff')=>{for(const[x,s]of[[a,1],[b,-1]]){if(PARPADEO){o.r(x-g,y,g*2,2,INK)}else{o.e(x,y,g,g,k);o.e(x+s,y+1,g*.5,g*.5,INK);o.r(x+s-1,y-1,1,1,'#fff')}o.l(x-s*g,y-g-1,x+s*g,y-g+2,INK,2)}};
-
 S.gans=riv(48,48,(o,s,f)=>{const c=s(2),b=s(1,.25),gr=f>1&&f<5,B=mover(o,0,b>0?1:0),H=mover(o,c+(gr?2:0),(b>0?1:0)+(gr?1:0));
   o.r(16,38,3,7,'#e58a1f');o.r(24,38,3,7,'#e58a1f');o.r(14,44,7,2,'#ffab2e');o.r(22,44,7,2,'#ffab2e');B.p([[2,22+s(2,.5)],[14,26],[8,34]],'#d6d2c8');B.e(20,31,14,10,'#e8e4da');B.e(19,28,11,7,'#fff');
   B.p([[8-(gr?3:0),26-(gr?6:0)],[26,26],[20,36]],'#c9c3b6');for(let y=0;y<20;y++){const d=Math.round((c+(gr?2:0))*(1-y/20));B.r(28+d,10+y,6,1,'#fff');B.r(32+d,10+y,3,1,'#dcd7cb')}

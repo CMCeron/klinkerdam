@@ -1,0 +1,13 @@
+// Controles: teclado, dedo y botones
+const keys={};let ptr=null,joy=[0,0];const stop=()=>{ptr=null;joy=[0,0];$('stick').hidden=true;for(const k in keys)keys[k]=0};
+addEventListener('keydown',e=>{if(e.key=='Escape'&&atras){const f=atras;atras=null;return f()}if(busy)return;if(/^Arrow|^[wasd]$/i.test(e.key)){keys[e.key.toLowerCase()]=1;path=null;e.preventDefault()}if((e.key==' '||e.key=='Enter')&&!e.repeat&&e.target.tagName!='BUTTON'){e.preventDefault();if(nA)usa_(nA);else if(nW)$('tolkBtn').click()}if(e.key=='t'&&nW)$('tolkBtn').click()});
+addEventListener('keyup',e=>keys[e.key.toLowerCase()]=0);addEventListener('blur',stop);
+cv.addEventListener('pointerdown',e=>{if(st.op.mus||st.op.fx)try{audio()}catch{}if(busy||ptr)return;ptr={id:e.pointerId,x:e.clientX,y:e.clientY,drag:0};try{cv.setPointerCapture(e.pointerId)}catch{}});
+cv.addEventListener('pointermove',e=>{if(!ptr||e.pointerId!=ptr.id)return;let dx=e.clientX-ptr.x,dy=e.clientY-ptr.y,d=Math.hypot(dx,dy);if(!ptr.drag&&d<14)return;ptr.drag=1;path=want=null;const k=Math.min(1,d/42)/(d||1);joy=[dx*k,dy*k];const s=$('stick');s.hidden=false;s.style.left=ptr.x+'px';s.style.top=ptr.y+'px';s.firstElementChild.style.transform=`translate(${joy[0]*36}px,${joy[1]*36}px)`});
+const up=e=>{if(!ptr||e.pointerId!=ptr.id)return;const tap=!ptr.drag&&e.type=='pointerup';stop();if(tap&&!busy)tapAt(e.clientX,e.clientY)};cv.addEventListener('pointerup',up);cv.addEventListener('pointercancel',up);
+function tapAt(X,Y){const x=camX+X*dpr/Z,y=camY+Y*dpr/Z;let hit=null,hp=-1;const f=buscando();for(const o of[...O,...NP,...RV]){const a=activa(o);if(!o.w&&!a)continue;if(f&&!o.w&&!o.door)continue;const b=caja_(o);if(x>b[0]&&x<b[2]&&y>b[1]&&y<b[3]){const pr=(o.area?0:o.door&&!o.salida?3000:o.sobre?2500:1000)+(o.sobre||o.y);if(pr>hp){hit=o;hp=pr}}}
+  if(hit?.w=='brug'&&abierto()&&st.known.brug&&!f)hit=null;if(hit?.w=='zebrapad'&&st.known.zebrapad&&!f)hit=null;
+  if(hit&&!hit.suelta&&dist(hit,me.x,me.y)<alcance(hit))return llega(hit);want=hit;path=route(x,y,hit)}
+function llega(o){path=want=null;if(activa(o)&&!(buscando()&&o.w))return usa_(o);if(!o.w)return;if(aciegas(o))return responde(o);if(!st.tolk)return toast('No sabes cómo se llama esto. Todavía no tienes traductor.');traduce(o)}
+$('act').onclick=()=>nA&&!busy&&usa_(nA);$('tolkBtn').onclick=()=>{if(busy)return;if(!nW&&buscando())return toast('Acércate a lo que buscas.');nW?aciegas(nW)?responde(nW):traduce(nW):toast('Acércate más a algo para traducirlo.')};
+$('menuBtn').onclick=()=>!busy&&menu();$('goal').onclick=()=>{const m=goal()[0].match(/^(\d+) \/ (\d+) woorden$/),n=m?m[2]-m[1]:0;say(m?n==1?'Nog één woord.':`Nog ${CIF[n]||''} woorden.`:goal()[0],1)};$('monBtn').onclick=()=>!busy&&mochila(cierra);

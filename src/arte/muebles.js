@@ -1,4 +1,4 @@
-// Muebles e interiores. Escala: el personaje mide 16 × 32.
+// Muebles de los interiores, a escala del personaje
 // Encimera, mostrador y mesa: a la cintura (unos 20). Puerta, nevera y armario: algo más altos que él (unos 40).
 const F={};
 const tablero=(o,w,h=6,k='#e9b878')=>{o.r(0,0,w,h,k);o.r(0,0,w,1,cla(k));o.r(0,h-1,w,1,osc(k,.25))};

@@ -1,4 +1,4 @@
-// Dibujos de los capítulos 2 a 7, a la escala del personaje (16 × 32). ob() vale para el mapa y para la ficha de De Tolk.
+// Objetos del mapa y de los interiores, a escala del personaje
 const ob=(k,w,h,f,ol)=>S[k]=I[k]=mk(w,h,f,ol);
 const usa=(k,s)=>{S[k]=I[k]=s};
 // ---------- Capítulo 2: la casa ----------
