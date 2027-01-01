@@ -246,8 +246,8 @@ Capítulo 7, enfoque colegas. Música, comida y luces.
 
 ## Cómo añadir un mapa
 
-1. Añadir la entrada en `MAPA` (`mundo.js`) con tamaño, objetos, puertas, vecinos y rivales.
-2. Las palabras nuevas, en `datos2.js`, con su dibujo.
+1. Añadir la entrada en `MAPA` (`src/escenas/pueblos.js` o `interiores.js`) con tamaño, objetos, puertas, vecinos y rivales.
+2. Las palabras nuevas, en `src/datos/vocabulario.js`, con su traducción en `src/textos/es/palabras.js` y su dibujo en `src/arte/`.
 3. Poner una puerta en cada sentido.
 4. Pasar `llega.js` y `anda3.js` para comprobar que se llega a todo.
 5. Regenerar el plano con `mapas.js`.

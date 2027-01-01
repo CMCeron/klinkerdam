@@ -1,6 +1,6 @@
 # Biblia de arte
 
-Todo lo que se ve está dibujado por código para este juego: no hay imágenes de terceros. Los archivos son `dibujos.js`, `dibujos2.js`, `rivales.js`, `escala.js`, `muebles.js`, `objetos.js` y `retratos.js`.
+Todo lo que se ve está dibujado por código para este juego: no hay imágenes de terceros. Los archivos están en `src/arte/`.
 
 Las láminas de este documento se hicieron durante el diseño con el sistema de dibujo del juego; las capturas son del juego real.
 

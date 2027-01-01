@@ -1,5 +1,5 @@
 const s=require('../base.js'),fs=require('fs');(async()=>{const{b,p}=await s(390,780);
-const src=['juego.js','extras.js','combate.js'].map(f=>fs.readFileSync('/tmp/g/'+f,'utf8')).join('\n');
+const src=['motor','sistemas','interfaz','escenas'].flatMap(c=>{const d=__dirname+'/../../src/'+c+'/';return fs.readdirSync(d).filter(f=>f.endsWith('.js')).map(f=>fs.readFileSync(d+f,'utf8'))}).join('\n');
 const R=await p.evaluate(src=>{const out=new Map();const add=(t,v,c)=>{if(!t)return;for(const m of t.includes('{n}')?[t.replace(/ ?\{n\}.*$/,''),...(t.match(/[^.!?]+[.!?]+/g)||[]).filter(x=>!x.includes('{n}'))]:[t]){const k=(v=='f'||v=='m'?v+'|':'')+nk(m);if(nk(m)&&!out.has(k))out.set(k,{k,t:m.trim(),v,c})}};
  const suel=(t,c)=>t.split(' ').forEach(w=>busca(w)&&add(w.replace(/[^A-Za-zà-ÿÀ-ß’'-]/g,''),'tolk',c));
  const linea=(l,k,c)=>{if(!l)return;if(l.q){l.o.forEach(o=>{add(o[0],'f',c);add(o[0],'m',c)});return}if(l.tolk)return;if(l[0]){add(l[0],k,c);suel(l[0],c)}};

@@ -61,7 +61,7 @@ Propuesta ordenada por prioridad. Sin fechas comprometidas.
 ### 2.0: más mundo
 
 - Un quinto pueblo y un nivel más alto de neerlandés.
-- Explicaciones en otros idiomas.
+- Explicaciones en otros idiomas. El código ya está preparado: ver [TDD](../2-produccion/01-tdd.md#idiomas).
 - Aplicación para Google Play o Steam.
 
 ### Descartado por ahora

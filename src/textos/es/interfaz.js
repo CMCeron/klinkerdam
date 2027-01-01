@@ -1,0 +1,106 @@
+// Menús, avisos y preguntas en español.
+// Algunos textos son funciones porque llevan un número o un nombre: así cada idioma ordena la frase y hace los plurales a su manera.
+idioma('es',{
+// Cambia {a}, {el} y {n} según el personaje: «Eres nuev{a}», «{el} nuev{a}», «Soy {n}»
+genero:(s,chica,nombre)=>s.replace(/\{a\}/g,chica?'a':'o').replace(/\{el\}/g,chica?'la':'el').replace('{n}',nombre||(chica?'la nueva vecina':'el nuevo vecino')),
+portada:{
+mapa:'El mapa del juego. Muévete con las flechas, pulsa espacio para hablar o entrar y T para traducir.',
+lema:'Alguien ha robado las palabras del pueblo. Recupéralas y aprende holandés desde cero.',
+jugar:'Jugar',continuar:'Continuar',nueva:'Partida nueva',ayuda:'Toca un sitio para caminar hasta allí, o arrastra el dedo.',
+deCero:'¿Empezar de cero?',seBorra:'Se borran las palabras, las monedas y los capítulos de esta partida.',borrar:'Borrar y empezar',conservar:'Seguir con la mía'},
+comun:{
+escuchar:'Escuchar',seguir:'Seguir',siguiente:'Siguiente',anterior:'Anterior',volver:'Volver',salir:'Salir',saltar:'Saltar',guardar:'Guardar',listo:'Listo',cerrar:'Cerrar',cancelar:'Cancelar',ahoraNo:'Ahora no',
+si:'Sí',no:'No',bien:'¡Bien!',tu:'Tú',hueco:'palabra que falta',
+de:(n,total)=>`${n} de ${total}`,suena:p=>`Suena «${p}»`},
+// Botones de arriba y de abajo
+accion:{
+monedas:'Monedas y mochila',menu:'Menú',
+hablar:'Hablar',retar:'Retar',viajar:'Viajar',entrar:'Entrar',cocina:'Cocinar',nevera:'Abrir',recetas:'Recetas',espejo:'Mirarte',retos:'Retos',
+traducir:'Traducir',esEsto:'¡Es esto!'},
+objetivo:{
+salir:'Sal a la calle por la puerta de abajo',ganso:'Busca al ganso entre los puestos del mercado',
+terminada:'Has terminado la historia. Quedan retos, recetas y otros enfoques',bien:'¡Muy bien!',
+habla:quien=>`Habla con ${quien}`,bici:'Acércate a la bicicleta y pulsa Traducir',
+pueblo:'Traduce cosas del pueblo',canal:'Traduce cosas de este lado del canal',nuevas:donde=>'Traduce cosas nuevas'+(donde?': '+donde:''),
+busca:que=>`Busca: ${que}`,faltan:quien=>`Traduce las que te faltan y ve a hablar con ${quien}`,
+lleva:quien=>`Lleva la comida a ${quien}`,cocina:falta=>'Cocínala en tu casa'+(falta.length?'. Te falta: '+falta.join(', '):'')},
+avisos:{
+palabras:(n,quien)=>`¡${n} palabras! Sigue con ${quien}.`,todas:quien=>`Ya las conoces todas. Habla con ${quien}.`,
+buscaLoPedido:'Busca lo que te han pedido. Mira arriba si no te acuerdas.',
+sinTolk:'No sabes cómo se llama esto. Todavía no tienes traductor.',acercateBusca:'Acércate a lo que buscas.',acercate:'Acércate más a algo para traducirlo.',
+sinVoz:'No se ha podido cargar esta voz. Comprueba la conexión y prueba otra vez.',
+stroopwafel:(n,nl,es,suena)=>`${n} ${nl}: ${es}. Suena «${suena}». Te guardas el stroopwafel.`,
+crecido:'¡El juego ha crecido! Tus palabras siguen contigo.',yaEsDeDia:'Ya es de día. Estás list{a} para salir.'},
+tolk:{
+nueva:'¡Palabra nueva!',conocida:'Ya la conoces',oirFrase:'Oír la frase',esoEs:'¡Eso es!',noEs:(nl,es)=>`Dat is ${nl}. Eso es ${es}.`,
+objeto:'Objeto nuevo',explica:'«El intérprete». Traduce lo que dice la gente y las cosas que ves. Acércate a algo y pulsa «Traducir».',encender:'Encenderlo'},
+// Lo que ofrece un vecino: [título, explicación]
+vecinos:{
+comprar:'Comprar',deNoor:'Stroopwafels, café e ingredientes',mercado:['Ayudar en el mercado','Misiones con premio'],repaso:['Repasar 8 palabras','Las que llevas más tiempo sin ver'],enfoque:'Cambiar de enfoque',adios:'Adiós'},
+puertas:{winkelbeek:'El camino a Winkelbeek se abre en el capítulo 3.',enfoque:'Esta puerta es de otro enfoque o de más adelante.',cerrada:'Todavía no puedes entrar aquí.'},
+tren:{
+noCircula:'Los trenes no circulan todavía: los carteles están en blanco.',masAdelante:'Podrás viajar en tren a partir del capítulo 4.',adonde:'¿Adónde quieres ir?',aqui:'Estás aquí',sinDuinzand:'El tren a Duinzand no sale todavía.',
+pueblos:{klinkerdam:'El canal, el mercado y tu casa',winkelbeek:'Las tiendas',spoordrecht:'La ciudad',duinzand:'La playa'}},
+tiendas:{
+yaTienes:'Ya lo tienes',sinBici:'Primero necesitas la bici',noLlega:n=>`Son ${n}. Ay, ¿no te llega?`,tienes:n=>`Tienes ${n} ${n==1?'moneda':'monedas'}. Gana más con retos, combates y misiones.`,
+cuantasPagas:que=>`${que}. ¿Cuántas monedas pagas?`,mejorNo:'Mejor no',cifra:(nl,n)=>`«${nl}» es ${n}.`,noEsPrecio:'Ese no es el precio. Escúchalo otra vez.',
+// Si la explicación es una frase («Recuperas…», «Quita…»), se dice el nombre neerlandés
+yaEsTuyo:(nl,es)=>`Ya es tuyo: ${/^(recuper|Tu|Para|Quita)/.test(es)||/^recuper/i.test(es)?nl:es[0].toLowerCase()+es.slice(1)}.`,
+paraCocinar:es=>es+', para cocinar',seguir:'Seguir comprando',cometa:'La verás colgada en tu casa.'},
+mercado:{
+misiones:{carteles:'Los carteles cambiados',puesto:'Atiende el puesto',cuenta:'La cuenta',ganso:'El ganso del mercado'},
+premio:'Cada misión da 5 monedas, y un ingrediente la primera vez.',hecha:'Hecha. Se puede repetir',hechaSinPremio:'Hecha. Puedes repetirla sin premio',recibes:(n,ademas)=>`Recibes ${n} monedas${ademas?' y '+ademas:''}.`,
+noEsEso:'No es eso. Prueba otra vez.',queCartel:'¿Qué cartel va en este puesto?',cartelBien:nl=>`Cartel en su sitio: <b lang="nl">${nl}</b>.`,
+quePide:'¿Qué te pide?',esoEs:nl=>`Eso es, <b lang="nl">${nl}</b>.`,cuantos:'¿Cuántos?',cifra:(nl,n)=>`<b lang="nl">${nl}</b> es ${n}.`,cuantoCobras:'¿Cuánto cobras en total?'},
+cocina:{
+verbos:{snijden:'Cortar',bakken:'Freír u hornear',koken:'Hervir',roeren:'Remover'},
+favorita:'¿Cuál es su comida favorita?',noParece:'No parece eso. Mira otra vez las pistas.',
+apuntas:(nl,ingredientes,tosti)=>`Tiene que ser <b lang="nl">${nl}</b>. Te apuntas la receta: ${ingredientes.join(', ')}. ${tosti?'La mantequilla está en la nevera de tu casa.':'Los ingredientes se compran en el mercado de Noor.'}`,
+asiSeLlama:plato=>`¡${plato}! ¡Sí, así se llama! ¡Muchas gracias!`,premio:'Te quedas la receta y 10 monedas.',
+cocinaEnCasa:(plato,falta)=>`Cocina en tu casa ${plato}${falta.length?'. Te falta: '+falta.join(', '):''}.`,
+enNevera:'En la nevera hay',mantequilla:'la mantequilla. Te la guardas.',sinIngredientes:'No te queda ningún ingrediente. Se compran en el mercado de Klinkerdam.',
+misRecetas:(n,platos)=>`Mis recetas: ${n} de 9. Puedes llevar 3 platos a la vez (tienes ${platos}).`,devuelve:(plato,n)=>`${plato}. Devuelve ${n} corazones`,
+seVende:donde=>`Se vende en ${donde}`,noRecuerda:quien=>`${quien} no recuerda el nombre`,ninguna:'Todavía no conoces ninguna receta.',
+otroVerbo:nl=>`Eso es «${nl}». Prueba otra cosa.`,otroIngrediente:(nl,es)=>`Eso es «${nl}», ${es}.`,
+regular:'Ha salido regular',maravilla:'¡Te ha salido de maravilla!',aLaMochila:'Guardar en la mochila'},
+retos:{
+titulo:'Retos',
+lista:{reloj:['Contrarreloj','Todas las respuestas que puedas en 60 segundos'],memoria:['Memoria','Empareja dibujos y palabras'],dehet:['De o het','Una racha que termina al primer fallo'],frases:['Frases','Ordena 5 frases'],dia:['Reto del día','10 preguntas distintas cada día, con premio doble']},
+cerrados:'Los retos se abren al terminar el capítulo 1.',hechoHoy:'Ya lo has hecho hoy. Vuelve mañana',record:(n,intentos)=>`Récord: ${n}${intentos?' intentos':''}`,nuevoRecord:'¡Nuevo récord!',ganas:n=>`Ganas ${n} monedas.`,otraVez:'Inténtalo otra vez.',mas:'Más retos',
+aciertos:n=>`${n} aciertos`,racha:n=>`Racha: ${n}`,rachaDe:n=>`Racha de ${n}`,es:nl=>`Es <b lang="nl">${nl}</b>.`,era:'Era:',aLaPrimera:(n,total)=>`${n} de ${total} a la primera`,frase:(n,total)=>`Frase ${n} de ${total}`,
+intentos:n=>n+(n==1?' intento':' intentos'),carta:n=>`Carta ${n}`,resuelto:n=>`Resuelto en ${n} intentos`,superado:'¡Reto del día superado!'},
+preguntas:{
+comoSeDice:es=>`¿Cómo se dice «${es}»?`,queEs:nl=>`¿Qué es ${nl}?`,queSignifica:nl=>`¿Qué significa ${nl}?`,escucha:'Escucha y elige.',otraVez:'Escuchar otra vez',deOHet:(de,het)=>`¿${de} o ${het}?`,
+escribe:es=>`Escribe «${es}»`,ordena:'Ordena la frase:',borrar:'Borrar',comprobar:'Comprobar',casi:'Casi. Es',repasoHecho:'¡Repaso terminado!',palabraDe:(tema,n,total)=>`${tema}: palabra ${n} de ${total}`,truco:'Un truco',practicar:'Practicar'},
+personaje:{comoEres:'¿Cómo eres?',chica:'Chica',chico:'Chico',nombre:'Tu nombre',escribelo:'Escríbelo aquí',piel:'Piel',peinado:'Peinado',color:'Color del pelo',abrigo:'Abrigo',abajo:'Abajo',extra:'Accesorio',azar:'Al azar'},
+enfoque:{
+ahora:'¿En qué quieres centrarte ahora?',alDormir:'Antes de dormirte, piensas en lo que te ha traído hasta aquí. ¿Para qué quieres aprender holandés?',conseguido:'. Final conseguido',cambiable:'Puedes cambiarlo cuando quieras sin perder nada.',
+empieza7:foco=>`${foco}: empieza el capítulo 7 de este enfoque.`,elegido:foco=>`Enfoque: ${foco}.`},
+menu:{
+titulo:'Menú',alJuego:'Volver al juego',capitulo:(n,titulo)=>`Capítulo ${n}: ${titulo}`,
+registro:'Registro',palabras:(n,olvidos)=>`${n} palabras${olvidos?`. ${olvidos} a punto de olvidarse`:''}`,mochila:'Mochila',enMochila:n=>`${n} monedas, comida y recetas`,
+retos:'Pruebas cortas con premio',retosCerrados:'Al terminar el capítulo 1',viajar:'Viajar',tren:'En tren, a cualquier pueblo',trenCerrado:'En tren, desde el capítulo 4',
+enfoque:'Enfoque',ajustes:'Ajustes',deAjustes:'Voz, sonido y botones',bici:'Bicicleta',aPie:'Ahora vas a pie. Pulsa para montar',enBici:'Ahora vas en bici. Pulsa para bajar'},
+ajustes:{voz:'Voz neerlandesa',fx:'Efectos',mus:'Música',zur:'Botones a la izquierda',mov:'Viento y animaciones',nota:'La voz necesita conexión la primera vez. La partida se guarda sola.'},
+mochila:{
+monedas:'monedas',wafel:n=>`× ${n}. Un corazón`,koffie:n=>`× ${n}. Golpe doble`,paraplu:n=>`× ${n}. Para un golpe`,hint:n=>`× ${n}. Quita dos respuestas`,corazones:n=>`${n} corazones`,
+ingredientes:'Ingredientes',seCompran:'Se compran en el mercado de Klinkerdam.',verRecetas:'Ver mis recetas',seCocina:'Se cocina en tu casa de Klinkerdam.'},
+registro:{
+apartados:['El pueblo','El otro lado del canal','La casa','Comer y comprar','Moverse','Gestiones','Tiempo libre'],
+colores:(de,het)=>`Las palabras con ${de} van en azul y las de ${het}, en naranja. No hay regla fácil: apréndelas juntas.`,olvidos:n=>`<b>${n} a punto de olvidarse.</b> El repaso empieza por ellas.`,dominio:n=>`Dominio ${n} de 5`,porDescubrir:'Por descubrir',
+contar:'Contar',numero:(es,suena)=>`${es}, suena «${suena}»`,stroopwafels:'Hay 10 stroopwafels escondidos por Klinkerdam. Cada uno enseña un número.',frases:'Frases',sinFrases:'Habla con los vecinos para llenar esta parte.',trucos:'Trucos'},
+combate:{
+sinNombre:'Ha perdido su nombre',fuerza:'Fuerza del rival',corazones:(n,total)=>`${n} corazones de ${total}`,jefe:'Ha perdido su nombre y está fuera de control.',rival:'Ha perdido su nombre. Puedes calmarlo o dejarlo en paz.',luchar:'Luchar',
+teToca:'Te toca. Acierta una pregunta para debilitarlo.',conCafe:'El café hace efecto: tu próximo golpe vale doble.',queHaces:'¿Qué haces?',
+rapido:['Golpe rápido','Pregunta fácil. Quita 1, o 2 si contestas enseguida'],fuerte:['Golpe fuerte','Escribe u ordena. Quita 2'],usaAlgo:'Come o usa algo',vacia:'Está vacía',dejarlo:['Dejarlo','No pierdes nada'],loDejas:'Lo dejas para otro momento.',
+quitas:(n,rapido)=>`¡Bien! ${rapido?'¡Qué rapidez! ':''}Le quitas ${n} ${n==1?'punto':'puntos'}.`,paraguas:era=>`El paraguas para el golpe. Era ${era}.`,pierdes:era=>`Pierdes un corazón. Era ${era}.`,
+tuMochila:'Tu mochila',
+saco:{wafel:n=>`Recuperas un corazón. Tienes ${n}`,plato:n=>`Recuperas ${n} corazones`,koffie:n=>`Tu próximo golpe vale doble. Tienes ${n}`,paraplu:n=>`Para el próximo golpe. Tienes ${n}`,hint:n=>`Quita dos respuestas malas en un golpe rápido. Tienes ${n}`},
+usas:{wafel:'Lekker! Recuperas un corazón.',plato:n=>`¡Qué rico! Recuperas ${n} corazones.`,koffie:'El próximo golpe vale doble.',paraplu:'Abres el paraguas.',hint:'De Tolk te dará una pista en el próximo golpe rápido.'},
+ladron:'El ladrón cae de rodillas. Se le cae la máscara: es un hombre cansado, con un traductor igual que el tuyo. ¿Qué le dices?',pistaLadron:'Piensa en la primera palabra que te dijo Truus.',
+ganas:'¡Has ganado!',devuelves:(nl,es)=>`Le devuelves su nombre: ${nl}, ${es}. Se queda en calma.`,letra:'Encuentras una letra',seAleja:'Se aleja tan tranquilo.',
+sinCorazones:'Te quedas sin corazones',caen:n=>`${n?`Se te caen ${n} monedas. `:''}No pierdes ninguna palabra, y puedes volver a intentarlo cuando quieras.`,masTarde:'Más tarde',otraVez:'Otra vez'},
+final:{
+diploma:'Diploma de Klinkerdam',completado:n=>`Capítulo ${n} completado`,capitulo:n=>`Capítulo ${n}`,ver:'Ver el final',retos:'Se abren los retos: pruebas cortas con premio. Están en el menú y en la escuela.',tren:'El tren vuelve a circular.',
+fin:'Fin de la historia',titulo:'Las palabras han vuelto',resumen:n=>`Llegaste sin saber una palabra y ahora conoces ${n}. Willem se queda en Klinkerdam y ya nadie está solo con un idioma nuevo.`,quedan:'Te quedan la receta de Willem, los retos y los finales de los otros enfoques.',pasear:'Seguir paseando'}
+});

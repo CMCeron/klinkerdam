@@ -1,0 +1,26 @@
+// Vecinos y lo que dicen cuando no hay misión
+const N={};
+const SMALL={};
+const vecino=(k,n,nl)=>{N[k]={n};SMALL[k]=T(nl)};
+vecino('truus','Truus','Lekker weertje, hè?');
+vecino('kees','Kees','Alles rustig op het water.');
+vecino('noor','Noor','Alles is vers vandaag!');
+vecino('anna','Anna','Hoi! Lekker aan het leren?');
+vecino('els','Els','Hoi! Wil je een kopje thee?');
+vecino('daan','Daan','Zullen we voetballen?');
+vecino('henk','Opa Henk','Ah, daar ben je weer!');
+vecino('sanne','Sanne','Hoi! Nog een koffie?');
+vecino('mo','Mo','Hallo! Zeg het maar.');
+vecino('lotte','Lotte','Leuke jas heb je aan!');
+vecino('joris','Joris','Goede reis!');
+vecino('fatima','Fatima','Hé! Doet je fiets het nog?');
+vecino('wit','De heer De Wit','Goedemiddag. Kan ik u helpen?');
+vecino('vos','Dokter Vos','Hoi! Voel je je al beter?');
+vecino('bram','Bram','Heb je een verzoeknummer?');
+vecino('sofie','Sofie','Heerlijk, dat zonnetje!');
+vecino('sem','Sem','Hé, alles goed?');
+vecino('ria','Ria','En, bevalt het huis?');
+vecino('karin','Karin','Lukt het allemaal?');
+vecino('jip','Jip','Kom op, dansen!');
+vecino('kiki','Kiki','Hoi! Heb je al gezwommen?');
+vecino('willem','Willem','Fijn om hier te wonen.');

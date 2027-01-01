@@ -90,7 +90,7 @@ git push origin main develop --tags
 
 ## Pasar las pruebas
 
-Las pruebas están en `pruebas/` y esperan el juego en el puerto 8125. Guardan capturas en `/tmp`, así que en Windows lo más cómodo es usar WSL. La primera vez hay que instalar Playwright; el resto de pruebas se explica en `pruebas/README.md`.
+Las pruebas están en `pruebas/` y esperan el juego en el puerto 8125 (se cambia con la variable `PUERTO`). Guardan capturas en `/tmp`, así que en Windows lo más cómodo es usar WSL. La primera vez hay que instalar Playwright; el resto de pruebas se explica en `pruebas/README.md`.
 
 ```
 npm install --no-save playwright
@@ -98,6 +98,7 @@ npx playwright install chromium
 python3 -m http.server 8125 &
 node pruebas/llega.js
 node pruebas/anda3.js
+node pruebas/textos.js
 node pruebas/bot.js vivir .85 9
 ```
 
@@ -130,4 +131,4 @@ Publicar de nuevo la etiqueta anterior. Si la versión retirada había cambiado 
 | No suena nada al empezar | El navegador espera un toque | Tocar la pantalla; mirar el volumen y Ajustes |
 | No se ven los cambios | Caché | Ctrl + F5 |
 | «py» no se reconoce | Falta Python | Instalarlo desde [python.org](https://www.python.org/downloads/) |
-| Pantalla sin juego | Un nombre repetido entre archivos | Abrir la consola con F12 y leer el error |
+| Pantalla sin juego | Un nombre repetido entre archivos, o un archivo nuevo sin añadir a `index.html` | Abrir la consola con F12 y leer el error |
