@@ -36,7 +36,7 @@ Material para hablar del juego en redes, blogs o tiendas. El nombre es provision
 
 ## Tráiler
 
-[trailer.mp4](trailer.mp4) · 49 segundos · 1920 × 1080 · 30 FPS · con sonido del juego
+[trailer.mp4](trailer.mp4) · 48 segundos · 1920 × 1080 · 30 FPS · con música propia y voces del juego
 
 Hecho con escenas del juego real, preparadas para grabarlas. Para Google Play hay que subirlo a YouTube.
 
