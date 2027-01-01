@@ -1,7 +1,9 @@
 // Partida guardada: qué se guarda, cuándo y cómo se convierten las antiguas
-const KEY='klinkerdam1',NUEVA=()=>({v:2,known:{},ch:1,step:0,find:0,waf:[],mon:0,inv:{wafel:0,koffie:0,paraplu:0,hint:0},ing:{},plat:[],rec:{},est:{},own:[],letras:[],hecho7:{},s7:{},gr:{},rc:{},mk:{},foco:'',look:{...YO0},nom:'',fase:'crea',tolk:0,map:'micasa',x:100,y:200,bici:0,op:{voz:1,fx:1,mus:1,zur:0}});
+const KEY='klinkerdam1',NUEVA=()=>({v:2,plan:PLAN,known:{},ch:1,step:0,find:0,waf:[],mon:0,inv:{wafel:0,koffie:0,paraplu:0,hint:0},ing:{},plat:[],rec:{},est:{},own:[],letras:[],hecho7:{},s7:{},gr:{},rc:{},mk:{},foco:'',look:{...YO0},nom:'',fase:'crea',tolk:0,map:'micasa',x:100,y:200,bici:0,op:{voz:1,fx:1,mus:1,zur:0}});
 let st=NUEVA();
-function convierte(o){if(!o||typeof o!='object')return NUEVA();if(o.v==2)return{...NUEVA(),...o,inv:{...NUEVA().inv,...o.inv},op:{...NUEVA().op,...o.op}};
+// Partida guardada a mitad de un capítulo cuyos pasos han cambiado: sigue en el paso que le toca
+function muda(o){let{step=0,find=0,ch,plan=1}=o;for(let v=plan+1;v<=PLAN;v++){const L=MUDANZA[v]?.[ch];if(L){step=L[step]??L.at(-1);find=0}}return{step,find,plan:Math.max(plan,PLAN)}}
+function convierte(o){if(!o||typeof o!='object')return NUEVA();if(o.v==2)return{...NUEVA(),...o,...muda(o),inv:{...NUEVA().inv,...o.inv},op:{...NUEVA().op,...o.op}};
   const n=NUEVA();n.known=o.known||{};n.waf=o.waf||[];n.inv.wafel=n.waf.length;n.step=Math.min(o.step>9?11:o.step||0,11);n.find=o.find||0;if(n.step>0){n.tolk=1;n.vieja=1}if(o.mute)n.op={...n.op,voz:0,fx:0,mus:0};return n}
 try{st=convierte(JSON.parse(localStorage.getItem(KEY)))}catch{}
 const avance=o=>o.ch*100+o.step;let cloud=null,timer;

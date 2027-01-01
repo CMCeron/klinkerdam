@@ -21,6 +21,11 @@ const R=await p.evaluate(src=>{const out=new Map();// propia: clave aparte para 
  for(const c in MENSAJE)linea(MENSAJE[c],'mis','c'+c);
  BIENVENIDA.concat(PUERTA).forEach(l=>linea(l,'truus','comun'));
  for(const f in SEM)for(const c in SEM[f])SEM[f][c].forEach(l=>linea(l,'sem','c'+c));
+ // Capítulo 3: el café, la tienda de Mo y el escaparate
+ for(const t in TURNOS)TURNOS[t].forEach(c=>linea(c.d,c.q,'c3'));for(const[k,q]of[['gracias','els'],['falta','kees'],['otro','henk'],['cuenta','truus'],['toma','sanne'],['adios','truus'],['animo','sanne'],['contento','anna'],['leche','sanne']])linea(CAFE[k],q,'c3');
+ ['met melk','zonder melk'].forEach(x=>add(x,'tolk','c3'));for(const x of['f','m']){add(ENCARGO.si,x,'c3');add(ENCARGO.no_,x,'c3');ENCARGO.cosas.forEach(a=>add(ENCARGO.pregunta(a[1]),x,'c3'))}ENCARGO.cosas.forEach(a=>suel(a[1],'c3'));ENCARGO.lista.forEach(a=>suel(a,'c3'));
+ for(const k in ENCARGO.precios)linea(ENCARGO.precios[k],'mo','c3');for(const k of['regateo','caro','pequeno','bien'])linea(ENCARGO[k],'mo','c3');ESCENARIOS.forEach(x=>linea(x.d,'lotte','c3'));for(const k in PRENDAS)linea(PRENDAS[k],'lotte','c3');linea(ASI,'lotte','c3');
+ add('Bedien de gasten','tolk','c3');for(const c in CH)for(const x of CH[c].steps)if(x.t=='dish'&&x.d)add(`Breng de ${REC[x.r].n} naar ${N[x.n].n}`,'tolk','c'+c);
  const pasos=(P,c)=>P.forEach(p=>{for(const q of['d','early','after'])(p[q]||[]).forEach(l=>linea(l,p.n,c));if(p.l)p.l.forEach(l=>add(l[1],p.end?p.end[0]:'tolk',c));if(p.end){const e=typeof p.end[0]=='string'&&N[p.end[0]]?p.end.slice(1):[p.end];e.forEach(l=>linea(l,N[p.end[0]]?p.end[0]:'kees',c))}});
  for(const c in CH)pasos(CH[c].steps,'c'+c);for(const f in CH7)pasos(CH7[f].steps,'c7');FINAL.forEach(l=>linea(l,'willem','c7'));
  for(const k in GR)GR[k][2].forEach(f=>add(f[0],'tolk','c'+parseInt(k)));

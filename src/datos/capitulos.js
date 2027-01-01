@@ -2,7 +2,9 @@
 // Enfoques: [título, explicación]
 const FOC=TXT.enfoques;
 // Tipos de misión. n: vecino; z: zona de palabras; d: lo que te dice
-const pide=l=>l.map(([w,nl])=>[w,nl,TXT.busquedas[nl]||dic(nl)]),lee=(n,z,...d)=>({t:'lesson',n,z,d}),hab=(n,...d)=>({t:'talk',n,d}),pal=(z,k,n)=>({t:'words',z,k,n}),bus=(...l)=>({t:'find',l:pide(l)}),gra=(n,k,...d)=>({t:'gram',n,k,d}),jefe=(n,e,d,z)=>({t:'boss',n,e,d,z}),foco={t:'focus',n:'sem'},fin={t:'end'};
+const pide=l=>l.map(([w,nl])=>[w,nl,TXT.busquedas[nl]||dic(nl)]),lee=(n,z,...d)=>({t:'lesson',n,z,d}),hab=(n,...d)=>({t:'talk',n,d}),pal=(z,k,n)=>({t:'words',z,k,n}),bus=(...l)=>({t:'find',l:pide(l)}),gra=(n,k,...d)=>({t:'gram',n,k,d}),jefe=(n,e,d,z)=>({t:'boss',n,e,d,z}),foco={t:'focus',n:'sem'},
+// estas: traducir unas palabras concretas; fichas: lección sin examen, porque lo aprendido se usa justo después; turno: servir en el café
+estas=(n,en,w)=>({t:'words',n,en,w,z:String(W[w[0]][6]),k:w.length}),fichas=(n,z,...d)=>({t:'lesson',solo:1,n,z,d}),turno=(k,d,after)=>({t:'sirve',n:'sanne',turno:k,d,after}),fin={t:'end'};
 const CH={
 1:{steps:[hab('truus',...D.hola),pal(0,6,'truus'),hab('truus',...D.gracias),{t:'find',l:pide(FIND1),end:['truus',T('Heel goed! Ga nu maar naar Kees, bij de brug.')]},{t:'quiz',n:'kees',z:[0],k:8,need:0,d:[...D.puente,...D.prueba],early:[...D.puente,...D.faltan],after:D.cruza},hab('noor',...D.mercado),pal(1,8,'noor'),hab('noor',...D.pedir),{t:'find',l:pide(FIND2),end:['noor',T('Bedankt! Hier, brood en kaas voor jou.'),T('Ga je even bij Kees langs? Hij heeft honger.')],da:['brood','kaas']},{t:'dish',n:'kees',r:'tosti',end:T('Heerlijk! Ga nu maar naar juf Anna, bij de school.')},{t:'quiz',n:'anna',z:[0,1],k:12,need:1,d:D.escuela,early:[T('Hoi! Je mist nog een paar woorden aan deze kant. Kom je straks terug?')],after:[T('Geslaagd! Hier is je diploma… Hé!')]},jefe('anna','meeuw',[T('O nee, die meeuw heeft je diploma!'),T('Kom op, je kunt het!')],[0,1]),fin]},
 2:{steps:[
@@ -12,10 +14,16 @@ const CH={
  lee('henk','2b',T('Dag! Ik ben opa Henk. Kom er gezellig bij zitten.'),T('Vertel eens, waar woon jij?')),gra('daan',2,T('Hé, dit is mijn kamer!'),T('Nou ja, je mag wel even kijken.')),pal('2',16,'daan'),foco,lee('daan','2c',T('Mijn bed is klein, maar mijn kast is heel groot!')),
  jefe('els','stof',[T('Getver, wat een rommel! Er zit iets onder het bed!'),T('Help je me even?')],['2','2a','2b','2c']),fin]},
 3:{steps:[
- hab('sanne',T('Hoi! Wat wil je drinken?'),Q('Een koffie, alsjeblieft.','Een kast, alsjeblieft.'),T('Komt eraan! Kijk ondertussen maar even in de straat.')),pal('3',8,'sanne'),
- lee('sanne','3a',T('Alsjeblieft, je koffie. Wil je er iets bij eten?')),
- bus(['soep','Ik heb het koud. Doe mij maar soep.'],['jas','Brr! Ik zoek een warme jas.'],['banaan','Mag ik een banaan?'],['schoen','Hé, ik ben mijn schoen kwijt!']),
- lee('mo','3b',T('Hallo! Kom binnen, alles is lekker goedkoop!')),gra('mo',3,T('Korting? Nee joh, het is al zo goedkoop!')),pal('3',18,'lotte'),foco,lee('lotte','3c',T('Hoi! Zoek je iets speciaals?'),T('Welke kleur vind je mooi?')),
+ hab('sanne',T('Hoi! Wat wil je drinken?'),Q('Een koffie, alsjeblieft.','Een kast, alsjeblieft.'),T('Komt eraan! Kijk ondertussen maar even rond.')),estas('sanne','cafe',BARRA),
+ turno(1,[T('Poeh, wat is het druk vandaag! Kun jij me even helpen?'),Q('Ja, natuurlijk!','Nee, dank je.'),T('Fijn! Vraag maar wat ze willen.')],[T('Dat ging hartstikke goed!')]),
+ fichas('sanne','3a',T('Kom, even pauze. Alsjeblieft, een koffie voor jou.')),gra('sanne',3,T('Let op, hè? Niet iedereen wil melk in de koffie.')),
+ turno(2,[T('O, daar komen nog meer mensen! Help je nog even?')],[T('Wat een team! Zonder jou was het niet gelukt.')]),
+ {t:'dish',n:'sanne',r:'appeltaart',d:[T('O nee, de appeltaart is op! En iedereen wil taart.'),T('Ik heb hier het recept. Wil jij er eentje bakken?'),Q('Ja hoor, geen probleem!','Ja hoor, geen taart!'),T('Super! Op de markt hebben ze alles vers.')],
+  after:[T('Wat ruikt dat heerlijk! Even proeven, hoor…'),T('Mmm! De lekkerste appeltaart van Winkelbeek!'),T('Zeg, ik heb ook nieuwe spullen nodig voor het café.'),T('Hier is honderd euro en een lijstje. Ga je even naar Mo?')]},
+ estas('mo','mo',['friet','kassa','geld','tomaat','banaan','aardappel']),fichas('mo','3b',T('Hallo! Kom binnen, alles is lekker goedkoop!')),
+ {t:'recado',n:'mo',d:[T('Een lijstje van Sanne? Laat eens zien!')]},foco,
+ estas('lotte','lotte',['tas','broek','jas','schoen','shirt']),fichas('lotte','3c',T('Hoi! Zoek je iets speciaals?'),T('Welke kleur vind je mooi?')),
+ {t:'viste',n:'lotte',d:[T('Mijn etalage is nog leeg. Kun jij de pop aankleden?')],after:[T('Prachtig! Zo komt iedereen naar binnen.')]},
  jefe('mo','robot',[T('Help! De kassa is gek geworden!'),T('Hij wil steeds meer geld!')],['3','3a','3b','3c']),fin]},
 4:{steps:[
  hab('joris',T('Goedemiddag! Mag ik je kaartje even zien?'),Q('Alsjeblieft. Waar is het hotel?','Alsjeblieft. Waar is het bad?'),T('In het centrum. Loop maar een rondje door de stad!')),pal('4',7,'joris'),
@@ -42,3 +50,5 @@ trabajar:{steps:fin7('karin',[T('Goedemorgen! Jij bent vast de nieuwe collega. I
 colegas:{steps:fin7('jip',[T('Hé, daar ben je! Kom binnen! Ik ben Jip.'),Q('Hoi! Wat een tof feest!','Hoi! Wat een saai feest!'),T('Leuk, hè? Pak lekker wat te drinken!')],T('Ken je iedereen al? Kom, ik stel je voor!'),'colegas',[['microfoon','Karaoke! Wie heeft de microfoon?'],['pizza','Ik heb honger. Is er nog pizza?'],['speaker','Ik hoor niks! Zet de speaker eens harder.'],['camera','Even een foto! Waar is de camera?']],T('Je blijft toch nog wel even?'))}};
 // Título, de qué va y pista final de cada capítulo
 for(const[L,p]of[[CH,''],[CH7,'7']])for(const k in L)[L[k].name,L[k].sub,L[k].clue]=TXT.capitulos[p+k];
+// Versión de los pasos. Si cambian los de un capítulo, sube PLAN y di en MUDANZA a qué paso va cada uno de los antiguos: {versión: {capítulo: [paso nuevo de cada paso viejo]}}
+const PLAN=2,MUDANZA={2:{3:[0,1,2,4,4,4,5,10,11,14,15]}};

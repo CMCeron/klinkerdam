@@ -16,7 +16,7 @@ de:(n,total)=>`${n} de ${total}`,suena:p=>`Suena «${p}»`},
 accion:{
 monedas:'Monedas y mochila',menu:'Menú',
 hablar:'Hablar',retar:'Retar',viajar:'Viajar',entrar:'Entrar',cocina:'Cocinar',nevera:'Abrir',recetas:'Recetas',espejo:'Mirarte',retos:'Retos',
-traducir:'Traducir',esEsto:'¡Es esto!'},
+coger:'Coger',dejar:'Dejar',traducir:'Traducir',esEsto:'¡Es esto!'},
 objetivo:{
 salir:'Sal a la calle por la puerta de abajo',ganso:'Busca al ganso entre los puestos del mercado',
 terminada:'Has terminado la historia. Quedan retos, recetas y otros enfoques',bien:'¡Muy bien!',
@@ -57,6 +57,16 @@ devuelve:lugar=>`Toca algo de la ${lugar} para devolverlo.`,devuelto:que=>`Devue
 pagar:'Pagar',yaEsta:'Ya está',volver:'Seguir mirando',
 monedas:'Lleva monedas al platillo. Tócalas para recogerlas.',hasPuesto:nl=>`Has puesto <b lang="nl">${nl}</b>.`,moneda:n=>`Moneda de ${n}`,enPlatillo:n=>`Recoger la moneda de ${n}`,
 faltaDinero:'No te quedan más monedas.',gracias:'¡Cuenta justa!',llevas:'Te llevas',mochila:'Guardar en la mochila',mas:'Más cosas',teclado:'Con teclado: flechas para elegir y espacio para coger.'},
+// Servir en el café (capítulo 3)
+cafe:{
+met:'con leche',zonder:'sin leche',voy:'¡Marchando!',llena:'No te cabe nada más en la bandeja. Lleva algo o devuélvelo a la barra.',dejas:que=>`Dejas ${que}.`,propina:n=>`Propina: ${n} ${n==1?'moneda':'monedas'}.`,
+objetivo:(n,total,lleva)=>`Clientes: ${n} de ${total}. `+(lleva.length?`Llevas ${lleva.join(', ')}`:'Pregúntales qué quieren y cógelo de la barra')},
+// Encargos de Sanne y de Lotte (capítulo 3)
+recados:{
+pagaTarta:'Sanne te paga la tarta: 10 monedas.',lista:'La lista de Sanne',dinero:cuanto=>`Para todo tienes ${cuanto}.`,toca:'Toca algo para preguntar cuánto cuesta.',
+cosas:{'de nieuwe lamp':'una lámpara nueva','de oude lamp':'una lámpara vieja','de mooie stoel':'una silla bonita','de oude stoel':'una silla vieja','de grote klok':'un reloj grande','de kleine klok':'un reloj pequeño'},
+miraLista:'Vuelve a leer la lista de Sanne.',miraPrecios:'Te has pasado. Cambia algo por otra cosa más barata.',cifras:'<b lang="nl">twaalf</b> es 12, <b lang="nl">twintig</b> es 20, <b lang="nl">vijftig</b> es 50 y <b lang="nl">honderd</b> es 100.',
+elige:'Elige un color y toca la prenda.',antesColor:'Elige primero un color.',tocaPrenda:'Ahora toca la prenda.',es:(nl,es)=>`Busca «${nl}»: ${es}.`},
 mercado:{
 misiones:{carteles:'Los carteles cambiados',puesto:'Atiende el puesto',cuenta:'La cuenta',ganso:'El ganso del mercado'},
 premio:'Cada misión da 5 monedas, y un ingrediente la primera vez.',hecha:'Hecha. Se puede repetir',hechaSinPremio:'Hecha. Puedes repetirla sin premio',recibes:(n,ademas)=>`Recibes ${n} monedas${ademas?' y '+ademas:''}.`,

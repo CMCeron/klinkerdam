@@ -1,0 +1,27 @@
+// Cómo resuelve el bot lo que se juega de otra manera en cada capítulo. Se pasa a la página con p.evaluate(jugador, acierto).
+// PANELES_(el): hace algo en el panel abierto si lo conoce. PASOS_(paso): hace algo en el mapa si conoce el paso.
+module.exports=AC=>{
+  const acierta=()=>Math.random()<AC,azar=L=>L[Math.random()*L.length|0],objeto=w=>O.find(o=>o.w==w);
+  const aVecino=k=>{const d=NP.find(n=>n.npc==k);if(!d)return'SIN VECINO '+k+' en '+mk_;return B.va(d.fijo?O.find(o=>o.n==k):d)};
+  const PASOS={
+    sirve(){
+      if(mk_!='cafe')return B.sal('cafe');if(!st.sirve)return aVecino('sanne');const V=st.sirve,L=clientes();
+      const nuevo=L.find(c=>!V.e[c.q]);if(nuevo)return aVecino(nuevo.q);
+      const c=L.find(c=>V.e[c.q]==ESPERA);if(!c)return aVecino(V.b.includes('rekening')?L.find(c=>V.e[c.q]==DEBE).q:'sanne');
+      const sobra=V.b.find(x=>!c.l.includes(x)),falta=c.l.find(x=>!V.b.includes(x));
+      if(sobra&&V.b.length>=LLEVA_MAX||sobra&&acierta())return B.va(objeto(sobra.split(':')[0]));
+      if(falta)return B.va(objeto(acierta()?falta.split(':')[0]:azar(BARRA)));return aVecino(c.q)},
+    dish(p){
+      if(!p.d||!st.find||st.plat.some(a=>a[0]==p.r))return;const f=leFalta(p.r);if(!f.length){if(mk_!='micasa')return B.sal('micasa');return B.va(O.find(o=>o.uso=='cocina'))}
+      if(mk_!='klinkerdam')return B.sal('klinkerdam');const a=TIENDA.noor.l.find(a=>a[0]=='ing:'+f[0]);if(!enVenta('noor').includes(a))return'NO SE VENDE '+f[0];if(st.mon<a[1])return'SIN DINERO para '+f[0];pagar(-a[1]);da(a[0]);return''}};
+  window.PASOS_=p=>PASOS[p.t]?.(p);
+  const PANELES=[
+    ['[data-m]',el=>azar([...el.querySelectorAll('[data-m]')]).click()],
+    ['[data-c]',el=>{const E=ENCARGO,buenas=[1,3,4],si=el.querySelector('[data-si]'),mira=+el.querySelector('.mira')?.dataset.c;
+      if(si)return(acierta()==buenas.includes(mira)?si:el.querySelector('[data-no]')).click();
+      const puestas=[...el.querySelectorAll('[data-c].good')].map(b=>+b.dataset.c),falta=buenas.find(i=>!puestas.includes(i));
+      if(falta==null||!el.querySelector('[data-paga]').disabled&&!acierta())return el.querySelector('[data-paga]').click();el.querySelector(`[data-c="${acierta()?falta:azar([0,1,2,3,4,5])}"]`).click()}],
+    ['[data-t]',el=>{const r=ESCENARIOS.find(e=>el.querySelector('.say .nl')?.textContent==e.d[0])?.r;if(!r)return;for(const k in r){el.querySelector(`[data-t=${acierta()?r[k]:azar(Object.keys(TINTES))}]`).click();el.querySelector(`[data-p=${k}]`).click()}$('ok').click()}]];
+  // Devuelve qué ha hecho, o nada si el panel es de los de siempre
+  window.PANELES_=el=>{for(const[q,f]of PANELES){const b=el.querySelector(q+':not(:disabled)');if(b){f(el);return'propio'}}};
+};
