@@ -1,24 +1,68 @@
 # Klinkerdam
 
-Juego de rol en pixel art para aprender holandés desde cero, en español.
+![Klinkerdam](docs/3-lanzamiento/kit-de-prensa/logos/grafico-destacado-1024x500.png)
 
-> README provisional. El definitivo llegará con la documentación completa del juego.
+**Alguien ha robado las palabras de un pueblo holandés. Recupéralas y aprende neerlandés desde cero.**
 
-## Jugar en el ordenador
+Aventura de pixel art para el navegador, pensada para el móvil y explicada en español. Siete capítulos, cuatro pueblos, 340 palabras y tres finales. El nombre es provisional.
 
-No hay que instalar ni compilar nada, solo servir la carpeta:
+| | | |
+| --- | --- | --- |
+| ![Pueblo](docs/3-lanzamiento/kit-de-prensa/capturas/movil-03-pueblo.png) | ![Diálogo](docs/3-lanzamiento/kit-de-prensa/capturas/movil-05-dialogo.png) | ![Combate](docs/3-lanzamiento/kit-de-prensa/capturas/movil-06-combate.png) |
+
+[Ver el tráiler](docs/3-lanzamiento/kit-de-prensa/trailer.mp4) · [Manual del jugador](docs/3-lanzamiento/02-manual-del-jugador.md) · [Toda la documentación](docs/README.md)
+
+## Cómo jugar en tu ordenador
+
+No hay que instalar ni compilar nada más que Python, para servir los archivos. Desde la carpeta del juego:
 
 ```
 py -m http.server 8000
 ```
 
-(en Mac o Linux, `python3 -m http.server 8000`) y abrir <http://localhost:8000>.
+(`python3 -m http.server 8000` en macOS y Linux). Abre `http://localhost:8000`.
+
 Con doble clic en `index.html` también funciona, pero sin las voces grabadas.
 
-## Ramas (Gitflow)
+## Qué tiene
 
-- `main`: versiones publicadas, cada una con su etiqueta (`v0.9.0`…).
-- `develop`: lo último ya integrado.
-- `feature/…`: un cambio concreto; sale de `develop` y vuelve a `develop`.
-- `release/…`: preparación de una versión; acaba en `main` y en `develop`.
-- `hotfix/…`: arreglo urgente; sale de `main` y acaba en `main` y en `develop`.
+- Un traductor, De Tolk, con el que descubres el nombre de cada cosa.
+- Vecinos que solo hablan neerlandés, con la traducción debajo.
+- Combates por turnos que se ganan acertando.
+- Tiendas, un mercado, nueve recetas y cinco retos.
+- Tres enfoques: vivir allí, trabajar o hacer colegas.
+- Partida guardada en el navegador.
+
+## Cómo está hecho
+
+JavaScript, HTML y CSS sin librerías ni compilación. El mundo se dibuja en un Canvas 2D y todos los gráficos, la música y los efectos se generan por código. La voz es sintética, con modelos de dominio público.
+
+```
+index.html      Página del juego y orden de carga
+style.css       Interfaz
+*.js            Datos, dibujos, mapas y motor
+voz/            Voces grabadas, por capítulos
+pruebas/        Pruebas automáticas y grabación de voz
+CHANGELOG.md    Cambios de cada versión
+docs/           Documentación
+```
+
+Detalles en el [documento técnico](docs/2-produccion/01-tdd.md).
+
+## Cómo colaborar
+
+Se usa Gitflow: `main` es lo publicado, `develop` lo próximo, y cada cambio va en una rama `feature/…` que sale de `develop`. Los pasos están en la [guía de compilación](docs/3-lanzamiento/01-guia-de-compilacion.md#ramas-gitflow).
+
+Si cambias un texto en neerlandés hay que [regrabar su voz](docs/2-produccion/03-diseno-de-audio.md#al-cambiar-un-texto-en-neerlandés).
+
+## Estado
+
+Completo y jugable. Falta probarlo en móviles reales y que una persona nativa revise el neerlandés. Ver la [hoja de ruta](docs/3-lanzamiento/05-post-mortem-y-roadmap.md#hoja-de-ruta).
+
+## Autoría y licencias
+
+Idea y dirección de CMCeron. Desarrollado con Claude, la inteligencia artificial de Anthropic.
+
+- **Código, dibujos y textos:** licencia por decidir. Mientras no haya una, todos los derechos reservados.
+- **Letras:** Nunito y Pixelify Sans, SIL Open Font License 1.1.
+- **Voces:** modelos de Piper `nl_NL-pim`, `nl_NL-ronnie` y `nl_BE-nathalie`, CC0.

@@ -1,5 +1,9 @@
 # Cambios
 
+## Sin publicar
+
+- Documentación completa en `docs/` y README definitivo.
+
 ## 0.9.0 (2027-01-01)
 
 Primera versión en el repositorio: juego completo, pendiente de que se pruebe a fondo en un móvil real.
