@@ -37,20 +37,9 @@ Estado a 1 de enero de 2027. Ordenada según las fases de un videojuego.
 
 **Manual de explotación (LiveOps): no aplica.** Solo hace falta en juegos en línea o multijugador. Klinkerdam es de un jugador y no tiene servidor propio, eventos ni compras. Cómo publicar una versión y volver atrás está en la [guía de compilación](3-lanzamiento/01-guia-de-compilacion.md#publicar), y dónde se guarda la partida, en el [TDD](2-produccion/01-tdd.md#guardado).
 
-## Lo que falta por rellenar
+## Lo que falta
 
-Solo CMCeron puede saberlo. En los documentos aparece como **[por rellenar]** o entre corchetes.
-
-| Dato | Dónde |
-| --- | --- |
-| Gastos, horas y tarifas | [Presupuesto](1-preproduccion/05-plan-de-produccion-y-presupuesto.md#presupuesto) |
-| Fechas de los próximos hitos | [Plan](1-preproduccion/05-plan-de-produccion-y-presupuesto.md#lo-que-queda) |
-| Precio, web, contacto y fecha de lanzamiento | [Kit de prensa](3-lanzamiento/kit-de-prensa/README.md) |
-| Cita para la nota de prensa | [Nota de prensa](3-lanzamiento/kit-de-prensa/nota-de-prensa.md) |
-| Qué se pide en la presentación | [Pitch deck](3-lanzamiento/04-pitch-deck.md) |
-| Opinión personal del proceso | [Post-mortem](3-lanzamiento/05-post-mortem-y-roadmap.md) |
-| Licencia | [README](../README.md#autoría-y-licencias) |
-| Resultado en un móvil real | [QA](2-produccion/04-qa-y-playtesting.md#sesión-1-un-móvil-real) |
+El resultado en un móvil real, que se apunta en el plan de [QA](2-produccion/04-qa-y-playtesting.md#sesión-1-un-móvil-real).
 
 ## Mantenerla al día
 

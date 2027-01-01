@@ -1,5 +1,10 @@
 # Cambios
 
+## 0.9.2 (2027-01-01)
+
+- Licencia MIT.
+- Autoría, precio, gastos y fechas completados en la documentación. El juego no cambia.
+
 ## 0.9.1 (2027-01-01)
 
 - Documentación completa en `docs/` y README definitivo. El juego no cambia.
