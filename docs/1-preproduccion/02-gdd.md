@@ -96,7 +96,7 @@ Si fallas, pierdes un corazón y ves la respuesta correcta. El rival no tiene tu
 | Paraguas | Para el siguiente golpe del rival |
 | Pista | Quita dos respuestas malas en el siguiente golpe rápido |
 
-**Ganar:** +20 monedas contra un rival importante, +5 contra uno pequeño. **Perder:** −10 o −3, sin bajar de cero, y puedes repetir. Las palabras nunca se pierden.
+**Ganar:** +12 monedas contra un rival importante, +5 contra uno pequeño. **Perder:** −10 o −3, sin bajar de cero, y puedes repetir. Las palabras nunca se pierden.
 
 Al ganar, el rival recupera su nombre y se calma: no se hace daño a nadie. El combate final exige además elegir la frase «Welkom!».
 

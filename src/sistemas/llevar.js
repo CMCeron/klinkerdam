@@ -41,7 +41,7 @@ function suelta(o){
   if(E.modo=='reparte'&&!acabado_(E))muestraPedido(paso().n,pendiente(E).d,hud,TXT.comun.seguir);
 }
 function entregaCosa(E,c){const V=st.lleva;c.v.forEach(w=>crece(w,!V.mal));V.h.push(E.cosas.indexOf(c));V.c=E.modo=='reparte'&&!acabado_(E)?V.h.length:null;V.mal=0;good()}
-function terminaEncargo(){const p=paso();dialog(p.n,p.after,()=>{delete st.lleva;carga(mk_,me.x,me.y);pagar(3);sig()})}
+function terminaEncargo(){const p=paso();dialog(p.n,p.after,()=>{delete st.lleva;carga(mk_,me.x,me.y);pagar(PAGA);sig()})}
 // Hablar con quien te ha hecho el encargo
 function hablaEncargo(p){
   const E=LLEVA[p.k];if(!st.lleva)return dialog(p.n,p.d,()=>{st.lleva={c:E.modo=='reparte'?0:null,h:[],mal:0};recarga();if(E.modo!='coloca')muestraPedido(p.n,E.cosas[0].d,hud,TXT.comun.seguir)});

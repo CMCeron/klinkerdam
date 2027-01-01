@@ -30,6 +30,8 @@ function goal(){if(st.fase=='casa')return['Ga naar buiten',TXT.objetivo.salir];i
   return hab_}
 // Búsqueda contra el reloj: los segundos solo corren mientras puedes moverte
 let quedan=0;setInterval(()=>{if(started&&!busy&&quedan>0&&paso()?.reloj){quedan--;hud()}},1000);
+// Monedas por cada paso de la historia que se completa
+const PAGA=2;
 const pagar=n=>{st.mon=Math.max(0,st.mon+n);hud()};
 function sig(){st.step++;st.find=0;fallos=0;guarda();hud();setTimeout(entrada,60)}
 function entrada(){const p=paso();if(!p||busy&&p.t!='end')return;if(p.t=='words'&&yaSabe(p)>=p.k||p.solo&&zone(p.z).every(i=>st.known[i])||p.t=='dish'&&!p.d&&st.rec[p.r]==2||p.t=='compra'&&!st.find&&!puedeComprar(p).length)return sig();if(p.reloj&&!st.find)quedan=p.reloj;if(p.t=='find')say(p.l[st.find][1]);if(p.t=='end')finCapitulo()}
@@ -44,15 +46,15 @@ const recetaLista=r=>REC[r].cap==8?!!Object.keys(st.hecho7).length:st.ch>REC[r].
 function mision(p,k){
   if(p.t=='talk')return dialog(k,p.d,()=>sig());
   if(p.t=='quiz'){if(faltan(p).length)return dialog(k,p.early);const L=p.z.length>1?[...shuf(zone(0)).slice(0,p.k-7),...shuf(zone(1)).slice(0,7)]:shuf(zone(p.z[0])).slice(0,p.k);return dialog(k,p.d,()=>prueba(mezcla(shuf(L)),()=>{pagar(5);beep(196,262,330,392,523);dialog(k,p.after,()=>sig())}))}
-  if(p.t=='lesson')return dialog(k,p.d,()=>leccion(zone(p.z),()=>{pagar(3);sig()},N[k].n,p.solo));
+  if(p.t=='lesson')return dialog(k,p.d,()=>leccion(zone(p.z),()=>{pagar(PAGA);sig()},N[k].n,p.solo));
   if(p.t=='sirve')return hablaSanne(p);
-  if(p.t=='recado')return dialog(k,p.d,()=>comprasSanne(()=>{pagar(3);sig()}));
+  if(p.t=='recado')return dialog(k,p.d,()=>comprasSanne(()=>{pagar(PAGA);sig()}));
   if(p.t=='compra')return dialog(k,st.find?p.after:p.d,()=>st.find?sig():atiende(k));
   if(p.t=='lleva')return hablaEncargo(p);
-  if(p.t=='guisa')return dialog(k,p.d,()=>{guisa(p.r,()=>{st.rec[p.r]=2;dialog(k,p.after,()=>{pagar(3);sig()})})});
-  if(JUEGOS[p.t])return dialog(k,p.d,()=>JUEGOS[p.t](()=>dialog(k,p.after,()=>{pagar(3);sig()})));
-  if(p.t=='gram')return dialog(k,p.d,()=>gramatica(p.k,()=>{pagar(3);sig()}));
-  if(p.t=='focus')return dialog(k,SEM[st.foco||'vivir'][st.ch],()=>leccion(zone(st.ch+(st.foco||'vivir')),()=>{pagar(3);sig()},FOC[st.foco||'vivir'][0]));
+  if(p.t=='guisa')return dialog(k,p.d,()=>{guisa(p.r,()=>{st.rec[p.r]=2;dialog(k,p.after,()=>{pagar(PAGA);sig()})})});
+  if(JUEGOS[p.t])return dialog(k,p.d,()=>JUEGOS[p.t](()=>dialog(k,p.after,()=>{pagar(PAGA);sig()})));
+  if(p.t=='gram')return dialog(k,p.d,()=>gramatica(p.k,()=>{pagar(PAGA);sig()}));
+  if(p.t=='focus')return dialog(k,SEM[st.foco||'vivir'][st.ch],()=>leccion(zone(st.ch+(st.foco||'vivir')),()=>{pagar(PAGA);sig()},FOC[st.foco||'vivir'][0]));
   if(p.t=='dish'&&p.d)return encargoConReceta(p);
   if(p.t=='dish')return encargo(p.r,()=>{if(p.end)dialog('kees',[p.end],()=>sig());else sig()});
   if(p.t=='boss')return dialog(k,p.d,()=>combate(p.e,{jefe:1,z:p.z,gana:()=>{st.letras[st.ch-1]=1;if(p.e=='dief'){const[x,y]=junto(24),w={npc:'willem',x,y,hx:x,hy:y,dir:0,t:0,esp:99,fw:10,fh:5};NP=NP.filter(n=>n.npc!='willem').concat(w);encara(w,me);encara(me,w);return dialog('willem',FINAL,()=>sig())}sig()}}))}
