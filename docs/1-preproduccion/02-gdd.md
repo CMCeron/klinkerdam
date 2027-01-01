@@ -214,8 +214,8 @@ La lista completa está en el [anexo de vocabulario](../2-produccion/anexo-vocab
 
 | Diseño aprobado | Juego actual | Motivo |
 | --- | --- | --- |
-| La traducción de los diálogos se escondía desde el capítulo 5 | Siempre a la vista, bajo la frase | Decisión de CMCeron, 29 de diciembre |
-| Los vecinos usaban algo de español | Solo neerlandés natural | Decisión de CMCeron, 29 de diciembre |
+| La traducción de los diálogos se escondía desde el capítulo 5 | Siempre a la vista, bajo la frase | Decisión de Clementina Maria Ceron Sanchez, 29 de diciembre |
+| Los vecinos usaban algo de español | Solo neerlandés natural | Decisión de Clementina Maria Ceron Sanchez, 29 de diciembre |
 | De Tolk mejoraba por fases (oído, sin red) | Traduce cosas y diálogos desde el principio | Consecuencia de lo anterior |
 | Tecla M para el menú | No existe | Sin construir |
-| Personajes de 16 × 16 | 16 × 32 | Decisión de CMCeron, 27 de diciembre |
+| Personajes de 16 × 16 | 16 × 32 | Decisión de Clementina Maria Ceron Sanchez, 27 de diciembre |

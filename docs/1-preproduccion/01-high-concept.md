@@ -24,7 +24,7 @@ El idioma es la mecánica del juego: sirve para pagar en la tienda, seguir una r
 | **Idioma de las explicaciones** | Español |
 | **Duración** | 7 capítulos. Sin medir con jugadores reales |
 | **Jugadores** | Uno. Sin modo en línea |
-| **Modelo de negocio** | Por decidir |
+| **Modelo de negocio** | Ninguno: gratis y con licencia libre (MIT) |
 | **Estado** | Completo y jugable. Falta probarlo en móviles reales |
 
 ## Público

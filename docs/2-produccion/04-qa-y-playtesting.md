@@ -56,13 +56,13 @@ El caso lento no llega a 30 FPS en tres de los cinco mapas. Es una simulación d
 
 | N.º | Fallo | Cómo se detectó | Solución |
 | --- | --- | --- | --- |
-| R-01 | Los vecinos hablaban de forma poco natural y mezclaban español | CMCeron, 29 dic | Diálogos reescritos, solo en neerlandés, con traducción debajo |
-| R-02 | Al andar, los pies cambiaban demasiado rápido, unas 20 veces por segundo | CMCeron, 29 dic | El paso depende de la distancia recorrida |
-| R-03 | «Escuchar» no sonaba en el móvil | CMCeron, 29 dic | Voces grabadas dentro del juego |
-| R-04 | Los vecinos hablaban desde lejos | CMCeron, 29 dic | Se acercan antes de hablar |
+| R-01 | Los vecinos hablaban de forma poco natural y mezclaban español | Clementina Maria Ceron Sanchez, 29 dic | Diálogos reescritos, solo en neerlandés, con traducción debajo |
+| R-02 | Al andar, los pies cambiaban demasiado rápido, unas 20 veces por segundo | Clementina Maria Ceron Sanchez, 29 dic | El paso depende de la distancia recorrida |
+| R-03 | «Escuchar» no sonaba en el móvil | Clementina Maria Ceron Sanchez, 29 dic | Voces grabadas dentro del juego |
+| R-04 | Los vecinos hablaban desde lejos | Clementina Maria Ceron Sanchez, 29 dic | Se acercan antes de hablar |
 | R-05 | *Fiets* se leía mal con la letra pixelada | Pruebas de diseño | Nunito para las palabras en neerlandés |
-| R-06 | Muebles desproporcionados | CMCeron, 27 dic | Todo a escala del personaje |
-| R-07 | El mundo parecía muy estático | CMCeron, 1 ene | Viento, hojas, pájaros, humo y nubes |
+| R-06 | Muebles desproporcionados | Clementina Maria Ceron Sanchez, 27 dic | Todo a escala del personaje |
+| R-07 | El mundo parecía muy estático | Clementina Maria Ceron Sanchez, 1 ene | Viento, hojas, pájaros, humo y nubes |
 
 ### Abiertos
 
@@ -79,7 +79,7 @@ El caso lento no llega a 30 FPS en tres de los cinco mapas. Es una simulación d
 
 ## Opiniones de jugadores
 
-Hasta ahora solo ha jugado y opinado CMCeron. Sus comentarios del 29 de diciembre y el 1 de enero son los fallos R-01 a R-04 y R-07.
+Hasta ahora solo ha jugado y opinado Clementina Maria Ceron Sanchez. Sus comentarios del 29 de diciembre y el 1 de enero son los fallos R-01 a R-04 y R-07.
 
 **No hay ninguna sesión de playtesting con otras personas.**
 

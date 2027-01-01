@@ -1,6 +1,6 @@
 # Pitch deck
 
-La presentación está en **[Klinkerdam: pitch deck](https://claude.ai/artifact/BdB2ikoW51f3phxZauDhVr)**. Es privada hasta que CMCeron la comparta, y desde «Share» se puede exportar a PDF o PowerPoint.
+La presentación está en **[Klinkerdam: pitch deck](https://claude.ai/artifact/BdB2ikoW51f3phxZauDhVr)**. Es privada hasta que Clementina Maria Ceron Sanchez la comparta, y desde «Share» se puede exportar a PDF o PowerPoint.
 
 ## Guion
 
@@ -14,12 +14,6 @@ La presentación está en **[Klinkerdam: pitch deck](https://claude.ai/artifact/
 | 6 | El mundo | Cuatro pueblos |
 | 7 | Estado | Completo y jugable |
 | 8 | Qué falta | Probar, revisar y publicar |
-| 9 | Petición | [por rellenar] |
-
-## Qué tiene que poner CMCeron
-
-- **Qué se pide** y a quién: dinero, contacto, personas que prueben o una plaza.
-- **Contacto.**
-- **Modelo de negocio,** si lo va a haber.
+| 9 | Cierre | Gratis y con licencia libre. No se pide nada |
 
 No se incluyen tamaño de mercado, previsión de ventas ni usuarios, porque no hay datos.
