@@ -44,7 +44,7 @@ El contenido es apto para todos los públicos a juicio propio. No tiene clasific
 
 ## El juego en cifras
 
-| 4 pueblos | 13 interiores | 22 vecinos | 13 rivales | 340 palabras | 9 recetas | 5 retos | 2.024 grabaciones de voz |
+| 4 pueblos | 13 interiores | 22 vecinos | 13 rivales | 340 palabras | 9 recetas | 5 retos | 2.061 grabaciones de voz |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 
 En una partida completa se ven 258 palabras: 217 comunes y 41 del enfoque elegido.

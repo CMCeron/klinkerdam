@@ -1,5 +1,5 @@
 // Tiendas: qué se vende, qué se puede pedir y recibir lo comprado. Comprar está en escenas/comprar.js
-const yaTiene=k=>k.startsWith('rec:')?st.rec[k.slice(4)]:k=='bici'||k=='vlieger'?st.own.includes(k):k.startsWith('ab:')||k.startsWith('ex:')?st.own.includes(k):k.startsWith('col:')?st.bici==k.slice(4):0;
+const yaTiene=k=>k.startsWith('rec:')?st.rec[k.slice(4)]:k=='bici'||k=='vlieger'?st.own.includes(k):/^(ab|ex|mu):/.test(k)?st.own.includes(k):k.startsWith('col:')?st.bici==k.slice(4):0;
 // Los ingredientes se venden cuando ya hay una receta que los use
 const enVenta=k=>TIENDA[k].l.filter(a=>!(a[0].startsWith('ing:')&&!Object.values(REC).some(r=>r.cap<=st.ch&&r.ing.includes(a[0].slice(4)))));
 // Lo que se gasta se puede repetir; lo demás se compra una vez

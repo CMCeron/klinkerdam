@@ -10,7 +10,7 @@ vecino('els','Els','Hoi! Wil je een kopje thee?');
 vecino('daan','Daan','Zullen we voetballen?');
 vecino('henk','Opa Henk','Ah, daar ben je weer!');
 vecino('sanne','Sanne','Hoi! Nog een koffie?');
-vecino('mo','Mo','Hallo! Zeg het maar.');
+vecino('mo','Mo','Hallo! Zoek je iets voor je huis?');
 vecino('lotte','Lotte','Leuke jas heb je aan!');
 vecino('joris','Joris','Goede reis!');
 vecino('fatima','Fatima','Hé! Doet je fiets het nog?');

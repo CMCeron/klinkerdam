@@ -21,8 +21,8 @@ Hechas con Playwright y Chromium sobre la versión del 1 de enero de 2027.
 
 | Prueba | Qué comprueba | Resultado |
 | --- | --- | --- |
-| `bot.js` | Juega la historia entera, con un 85 % de aciertos | Los tres enfoques llegan al final. 0 errores, 258 palabras, todas practicadas, y de 125 a 130 monedas |
-| `capitulos.js` | Los juegos de los capítulos 2 a 7, sus fallos y las partidas a medias | Correcto |
+| `bot.js` | Juega la historia entera, con un 85 % de aciertos | Los tres enfoques llegan al final. 0 errores, 258 palabras, todas practicadas, y de 115 a 123 monedas |
+| `capitulos.js` | Los juegos de los capítulos, sus fallos y las partidas a medias | Correcto |
 | `llega.js` | 3.789 comprobaciones de acceso | Correcto. Solo «falla» lo que hay al otro lado del puente en el capítulo 1, que es lo previsto |
 | `anda3.js` | 150 rutas al azar | 0 puntos dentro de un obstáculo |
 | `anda.js` | Animación al andar | Entre 5,5 y 6 cambios de pie por segundo |
@@ -30,7 +30,7 @@ Hechas con Playwright y Chromium sobre la versión del 1 de enero de 2027.
 | `cocina.js` | Las nueve recetas, con puntero, ratón y teclado; salir a medias, cocinar mal y partidas sin estrellas | Correcto |
 | `vieja.js` | Convertir partidas antiguas | Correcto |
 | `suena.js` | Voz de los capítulos | Ninguna frase de los capítulos sin voz |
-| `textos.js` | 1.227 paneles y textos, con un idioma de mentira | Ningún texto fuera de `src/textos/`, ninguna frase sin usar ni sin traducir |
+| `textos.js` | 1.245 paneles y textos, con un idioma de mentira | Ningún texto fuera de `src/textos/`, ninguna frase sin usar ni sin traducir |
 | `mov.js`, `amb.js` | Viento y ajuste de movimiento | Correcto |
 | `pan.js`, `dial.js`, `ini2.js` | Paneles, diálogos y comienzo | Sin errores |
 | `chico.js`, `corto.js` | De 360 × 560 a 844 × 390 | Sin errores |

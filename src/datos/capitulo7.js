@@ -4,11 +4,11 @@ const SIGUE_=T('Gezellig! Blijf lekker.'),VETE_=T('Tot ziens! Kom goed thuis.');
 const CONTESTA={
 // Trabajar: los mensajes de la mañana
 correo:[
- {q:'wit',d:T('Wanneer begint het project?'),o:[T('Het project begint maandag.'),T('Het project is in de lift.'),T('Het project heet Karin.')],r:0,v:['project','beginnen']},
- {q:'fatima',d:T('Ik heb een vraag: hoe laat eindigt de vergadering?'),o:[T('Om half vier.'),T('Met melk, graag.'),T('Naast de printer.')],r:0,v:['eindigen','vraag']},
- {q:'sem',d:T('De klant zoekt een nieuwe naam. Heb jij een idee?'),o:[T('Ja, ik heb een goed idee!'),T('Ja, ik heb een oude muis!'),T('Nee, ik ben geen klant.')],r:0,v:['idee','klant']},
- {q:'karin',d:T('De klant wacht al drie dagen op een antwoord!'),o:[T('Sorry! Ik bel hem nu.'),T('Lekker! Met kaas, graag.'),T('Ja, drie dagen is snel.')],r:0,v:['antwoord','klant']},
- {q:'karin',d:T('Wat staat er vandaag op de planning?'),o:[T('Eerst de vergadering, dan het project.'),T('Een kop koffie en een koekje.'),T('Gisteren, om negen uur.')],r:0,v:['planning','project']}],
+ {q:'wit',d:T('Wanneer begint het project?'),o:[T('Het project begint maandag.'),T('Het project eindigt vrijdag.'),T('Het project duurt drie weken.')],r:0,v:['project','beginnen']},
+ {q:'fatima',d:T('Ik heb een vraag: hoe laat eindigt de vergadering?'),o:[T('Om half vier.'),T('Die begint om half drie.'),T('Die is op maandag.')],r:0,v:['eindigen','vraag']},
+ {q:'sem',d:T('De klant zoekt een nieuwe naam. Heb jij een idee?'),o:[T('Ja, ik heb een goed idee!'),T('Ja, ik heb een nieuwe klant!'),T('Ja, ik ken zijn naam.')],r:0,v:['idee','klant']},
+ {q:'karin',d:T('De klant wacht al drie dagen op een antwoord!'),o:[T('Sorry! Ik bel hem nu.'),T('Sorry! Ik heb geen vraag.'),T('Goed! Ik bel hem volgende week.')],r:0,v:['antwoord','klant']},
+ {q:'karin',d:T('Wat staat er vandaag op de planning?'),o:[T('Eerst de vergadering, dan het project.'),T('Gisteren was er een vergadering.'),T('Morgen begint het project.')],r:0,v:['planning','project']}],
 // Colegas: quién se queda y quién se va
 gasten:[
  {q:'sem',d:T('Ik moet morgen vroeg werken. Waar is mijn jas?'),r:1,v:['weggaan','gast']},

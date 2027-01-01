@@ -47,7 +47,7 @@ Acierto y fallo se distinguen por la dirección, subir o bajar, y no solo por el
 
 | | |
 | --- | --- |
-| **Grabaciones** | 2.024 |
+| **Grabaciones** | 2.061 |
 | **Formato** | mp3, 32 kbps, mono, 22.050 Hz |
 | **Paquetes** | `comun` y de `c1` a `c7`, unos 19 MB en total |
 | **Técnica** | Voz sintética con Piper |

@@ -28,8 +28,10 @@ module.exports=AC=>{
     if(p.u){const m=el.querySelectorAll('[data-u]');(acierta()?[...m].find(b=>b.dataset.u==p.u):azar([...m])).click()}
     (acierta()?el.querySelector(`[data-z="${p.r}"]`):azar([...el.querySelectorAll('[data-z]:not(:disabled)')])).click()};
   const PANELES=[
+    ['[data-pn]',el=>{const nl=azar([...el.querySelectorAll('[data-pn]:not(:disabled)')]).dataset.pn,es=[...el.querySelectorAll('[data-pe]:not(:disabled)')];el.querySelector(`[data-pn="${nl}"]`).click();(acierta()?es.find(b=>b.dataset.pe==nl):azar(es)).click()}],
     ['[data-z]',senalando],
     ['[data-b]',el=>{const nl=el.querySelector('.say .nl').textContent,c=clientes().find(c=>c.d[0]==nl);el.querySelectorAll('[data-b]').forEach(b=>{if(c.l.includes(st.sirve.b[b.dataset.b])==acierta())b.click()});($('ok').disabled?$('atras_')||{click:cierra}:$('ok')).click()}],
+    ['[data-s]',el=>{const k=el.querySelector('[data-tj][aria-pressed=true]:not(:disabled)')?.dataset.tj;if(!k)return el.querySelector('.go').click();(acierta()?el.querySelector(`[data-s="${k}"]`):azar([...el.querySelectorAll('[data-s]:not(:disabled)')])).click()}],
     ['[data-r]',el=>{const nl=el.querySelector('.say .nl').textContent,c=Object.values(CONTESTA).flat().find(c=>c.d[0]==nl);if(el.querySelector('[data-r].good'))return el.querySelector('.go').click();(acierta()?el.querySelector(`[data-r="${c.r}"]`):azar([...el.querySelectorAll('[data-r]:not(:disabled)')])).click()}],
     ['button[data-v]',el=>{const nl=el.querySelector('.say .nl').textContent,n=Object.values(PAGOS).find(c=>c.d[0]==nl).n,ya=+el.querySelector('.suma').textContent.match(/\d+/)[0];if(ya==n||ya&&!acierta())return $('ok').click();if(ya>n)return $('borra').click();[...el.querySelectorAll('[data-v]:not(:disabled)')].filter(b=>+b.dataset.v<=n-ya).at(-1).click()}],
     ['.papel [data-c]',el=>{const F=Object.values(FORMULARIOS).flatMap(P=>P.hojas).find(f=>f.d.some(d=>d[0]==el.querySelector('.say .nl').textContent)),o=[...el.querySelectorAll('[data-o]')];

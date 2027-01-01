@@ -55,8 +55,9 @@ Son scripts clásicos, no módulos, para que el juego se abra con doble clic. To
 | Paso | Datos | Sistema |
 | --- | --- | --- |
 | `sirve`, `recado`, `viste` | `oficios.js` | `servir.js`, `recados.js` |
+| `tekening` | `EN_TEKENING`, en `arte/escenas-cerca.js` | `tekening.js` |
 | `lleva`, en el mapa | `LLEVA`, en `encargos.js` | `llevar.js` |
-| `foto`, `mesa`, `trenes`, `cura`, `agenda` | `PISTAS`, en `escuchar.js` | `senalar.js`, con los dibujos de `arte/escenas-cerca.js` |
+| `raadsel`, `foto`, `mesa`, `trenes`, `cura`, `agenda` | `PISTAS`, en `escuchar.js` | `senalar.js`, con los dibujos de `arte/escenas-cerca.js` |
 | `form`, `contract` | `FORMULARIOS`, en `papeleo.js` | `papeleo.js` |
 | `lied`, `karaoke` | `CANCIONES`, en `playa.js` | `fiesta.js` |
 | `ayer` | `playa.js` | `fiesta.js` |
@@ -65,6 +66,10 @@ Son scripts clásicos, no módulos, para que el juego se abra con doble clic. To
 **Para añadir un juego:** sus frases en `src/datos/`, su traducción en `TXT.frases` (y en `TXT.huecos` con `___` donde la traducción daría la respuesta), su función en `JUEGOS`, el paso en `CH` y cómo lo juega el robot en `pruebas/jugador.js`.
 
 Los tres capítulos 7 (`CH7`) se crean con `fin7()` y tienen los mismos pasos en el mismo orden.
+
+**Lecciones:** `leccion()` enseña las tarjetas y después llama a `empareja()` (`parejas.js`). Con `solo` se salta las parejas, porque la práctica es el juego siguiente.
+
+**Olvido en el mapa:** `apagada(o)` dice si una cosa lleva globo, y `recuerda(i)` (`traductor.js`) hace la pregunta. Los muebles comprados llevan `si` en su mapa y `hayW()` no los cuenta, para que una misión no te mande a tu casa.
 
 **Palabras sin usar:** `crece()` marca con `p` cada palabra con la que se ha hecho algo. `sinUsar()` las pone primero en repasos y combates, y `paraLeccion()` recoge en el capítulo 7 las que queden.
 
@@ -153,6 +158,7 @@ Clave `klinkerdam1`. Se guarda tras cada acción, al cerrar la página y al camb
 | `v` | Versión del formato, ahora 2 |
 | `known` | Por palabra: nivel `s` (0 a 5) y última vez `t` |
 | `ch`, `step`, `find` | Capítulo, paso y encargo de la búsqueda |
+| `borden` | Dónde dejaste cada letrero del capítulo 1 |
 | `foco`, `hecho7`, `s7` | Enfoque, finales conseguidos y punto de cada capítulo 7 |
 | `mon`, `inv`, `ing`, `plat` | Monedas, objetos, ingredientes y platos |
 | `rec`, `own`, `letras`, `waf` | Recetas, compras, letras y stroopwafels |

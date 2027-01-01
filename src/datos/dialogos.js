@@ -3,14 +3,12 @@
 const D={
 hola:[T('Goedemorgen! Heb je goed geslapen?'),T('Kijk, dit is voor jou. Het heet De Tolk.'),{tolk:1},T('Zo. Versta je me nu?'),Q('Ja, dank je wel!','Nee, tot ziens!'),T('Mooi! Ik ben Truus. En wie ben jij?'),Q('Ik ben {n}.','Ik ben Truus.'),T('Leuk je te ontmoeten!'),T('Er is vannacht iets raars gebeurd. Alle woorden zijn weg!'),T('Kijk maar naar de borden. Ze zijn helemaal leeg.'),T('Help je ons zoeken?'),Q('Ja, natuurlijk!','Nee, dank je.'),T('Wat lief! Begin maar met de fiets, hier naast het huis.')],
 gracias:[T('Zes woorden al! Wat knap!'),Q('Dank je wel!','Goedemorgen!'),T('Eens kijken wat je nog weet. Ik vraag, jij zoekt.'),Q('Is goed!','Nee, dank je.')],
-kees:[T('Hoi! Ik ben Kees. Ik werk hier bij de brug.'),T('En wie ben jij?'),Q('Hoi Kees! Ik ben {n}.','Hoi Kees! Jij bent {n}.'),T('Aangenaam, {n}!')],
-puente:[T('Wil je naar de overkant? Dan moet je eerst de woorden kennen.')],
-faltan:[T('Je mist er nog een paar. Kom straks maar terug!')],
-prueba:[T('Zullen we het proberen?')],
+kees:[T('Hoi! Ik ben Kees. Ik werk hier bij de brug.'),T('En wie ben jij?'),Q('Hoi Kees! Ik ben {n}.','Hoi Kees! Jij bent {n}.'),T('Aangenaam, {n}!'),T('Wil je naar de overkant? Dan moet je eerst de woorden kennen.')],
+borden:[T('Ken je de woorden al? Wat fijn! Alle borden liggen hier door elkaar.'),T('Help je me ze terugzetten? Dan mag je over de brug.'),Q('Ja, natuurlijk!','Nee, dank je.')],
 cruza:[T('Goed zo! Loop maar door.'),Q('Tot ziens!','Hallo!'),T('Doei! Fijne dag nog!')],
 mercado:[T('Goedemorgen! Stukje kaas proeven?'),Q('Goedemorgen!','Welterusten!'),T('Ik ben Noor. Ik sta hier elke dag op de markt.'),T('Kijk rustig rond en kom straks even terug.')],
 pedir:[T('Zeg het maar!'),Q('Ik wil graag kaas, alsjeblieft.','Kaas! Nu!'),T('Alsjeblieft! Zeg, het is druk. Kun je me even helpen?')],
-escuela:[T('Hoi! Welkom op school. Ik ben juf Anna.'),T('Ik heb een kleine toets voor je. Je kunt het, hoor!')]};
+escuela:[T('Hoi! Welkom op school. Ik ben juf Anna.'),T('Kijk, deze tekening hangt altijd in de klas. Maar de woorden zijn weg!'),T('Hang jij ze weer op?')]};
 // Búsquedas: [palabra que hay que encontrar, cómo te la piden]
 const FIND1=[['kat','Waar is de kat?'],['fiets','Waar is de fiets?'],['boom','Waar is de boom?'],['eend','Zie jij de eend?']];
 const FIND2=[['kaas','Mag ik een stukje kaas?'],['brood','Ik wil graag een brood.'],['appel','Doe mij maar een appel.'],['vis','Heb je ook verse vis?']];

@@ -1,5 +1,5 @@
 // Partida guardada: qué se guarda, cuándo y cómo se convierten las antiguas
-const KEY='klinkerdam1',NUEVA=()=>({v:2,plan:PLAN,known:{},ch:1,step:0,find:0,waf:[],mon:0,inv:{wafel:0,koffie:0,paraplu:0,hint:0},ing:{},plat:[],rec:{},est:{},own:[],letras:[],hecho7:{},s7:{},gr:{},rc:{},mk:{},foco:'',look:{...YO0},nom:'',fase:'crea',tolk:0,map:'micasa',x:100,y:200,bici:0,op:{voz:1,fx:1,mus:1,zur:0}});
+const KEY='klinkerdam1',NUEVA=()=>({v:2,plan:PLAN,known:{},ch:1,step:0,find:0,waf:[],mon:0,inv:{wafel:0,koffie:0,paraplu:0,hint:0},ing:{},plat:[],rec:{},est:{},own:[],letras:[],hecho7:{},s7:{},gr:{},rc:{},mk:{},borden:[],foco:'',look:{...YO0},nom:'',fase:'crea',tolk:0,map:'micasa',x:100,y:200,bici:0,op:{voz:1,fx:1,mus:1,zur:0}});
 let st=NUEVA();
 // Partida guardada a mitad de un capítulo cuyos pasos han cambiado: sigue en el paso que le toca
 function muda(o){let{step=0,find=0,ch,plan=1}=o;for(let v=plan+1;v<=PLAN;v++){const L=MUDANZA[v]?.[ch];if(L){step=L[step]??L.at(-1);find=0}}

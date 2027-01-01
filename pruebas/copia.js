@@ -10,7 +10,8 @@ cambia('index.html','</body>',`<script>
 linkCloud=async()=>{};
 const deCapitulo=(c,foco)=>{st=NUEVA();Object.assign(st,{fase:null,tolk:1,foco:foco||'vivir',ch:c,step:c==1?4:0,mon:c==7?80:20,rec:{tosti:2},inv:{wafel:2,koffie:0,paraplu:0,hint:0},guiado:1,letras:Array.from({length:c-1},()=>1),map:{3:'winkelbeek',4:'klinkerdam',5:'spoordrecht',6:'spoordrecht',7:{vivir:'klinkerdam',trabajar:'spoordrecht',colegas:'duinzand'}[foco]}[c]||'klinkerdam',x:null,y:null,gr:Object.fromEntries([1,2,3,4,5,6].filter(n=>n<c).map(n=>[n,1]))});
   if(c==1)zone(0).slice(0,8).forEach(i=>st.known[i]={s:1,t:Date.now()});
-  for(const i of ids)if(capDe(i)<c&&!/vivir|trabajar|colegas/.test(W[i][6]))st.known[i]={s:2,t:Date.now()-36e5};cargaVoces();empieza()};
+  // Una de cada cuatro, vista hace días: así se ven los globos de las palabras que se olvidan
+  ids.forEach((i,n)=>{if(capDe(i)<c&&!/vivir|trabajar|colegas/.test(W[i][6]))st.known[i]={s:2,t:Date.now()-(n%4?36e5:6*864e5)}});cargaVoces();empieza()};
 {const c=document.createElement('div');c.style.cssText='display:flex;flex-wrap:wrap;gap:8px;justify-content:center';c.innerHTML=${JSON.stringify(CAPS)}.flatMap(n=>n==7?Object.keys(CH7).map(f=>[7,f]):[[n,'']]).map(([n,f])=>'<button data-cap="'+n+'" data-foco="'+f+'" style="margin:0;color:var(--ink);font-weight:800">'+TXT.menu.capitulo(n,(f?CH7[f]:CH[n]).name)+'</button>').join('');$('nueva').after(c);c.querySelectorAll('button').forEach(b=>b.onclick=()=>deCapitulo(+b.dataset.cap,b.dataset.foco));
  const o=portada;portada=()=>{o();$('nueva').hidden=true;$('start').hidden=st.fase=='crea'};portada();document.querySelector('#title p').textContent='Copia de prueba. Elige un capítulo: no toca tu partida.'}
 </script></body>`);

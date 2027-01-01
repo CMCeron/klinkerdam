@@ -1,6 +1,6 @@
 // Entender una frase y señalar en un dibujo a qué se refiere. Las frases están en datos/escuchar.js y los dibujos en arte/escenas-cerca.js.
 // manos: lo que hay que coger antes de señalar. gasta: lo ya señalado no se puede volver a usar.
-const ESCENAS={foto:{dibujo:FOTO},mesa:{dibujo:MESA_CENA,gasta:1},trenes:{dibujo:TRENES},cura:{dibujo:CUERPO,manos:['pleister','pil','thermometer']},agenda:{dibujo:AGENDA,gasta:1}};
+const ESCENAS={raadsel:{dibujo:TEKENING},foto:{dibujo:FOTO},mesa:{dibujo:MESA_CENA,gasta:1},trenes:{dibujo:TRENES},cura:{dibujo:CUERPO,manos:['pleister','pil','thermometer']},agenda:{dibujo:AGENDA,gasta:1}};
 function senala(k,fin,n=0){
   const E=ESCENAS[k],L=PISTAS[k],D=E.dibujo;if(n>=L.length)return fin();
   const p=L[n],hechas=L.slice(0,n),Z=D.zonas(p),X=TXT.senalar;let mano=null,fallo=0;

@@ -14,7 +14,7 @@ B.resuelve=()=>{ // un paso en el panel abierto; devuelve descripción
  if(go){go.click();return'go'}if(el.querySelector('#shut')){el.querySelector('#shut').click();return'shut'}return el.querySelector('.good')?'espera':'atascado: '+el.innerText.slice(0,200)};
 B.va=(o)=>{const r=route(o.x,o.y,o);const e=r.length?r[r.length-1]:[me.x,me.y];if(solid(...e)&&r.length)return'solido';me.x=e[0];me.y=e[1];const d=o.suelta?Math.hypot(o.x-me.x,o.y-me.y):dist(o,me.x,me.y);if(d>(o.suelta?26:alcance(o)))return`INALCANZABLE ${o.w||o.npc||o.door||o.uso||'tren'} en ${mk_} d=${d|0} desde ${me.x|0},${me.y|0}`;llega(o);return''};
 B.haz=()=>{const p=paso();if(st.fase=='casa'){return B.va(salidaHacia('klinkerdam'))}if(!p)return'FIN';if(p.t=='end')return'espera';const e_=window.PASOS_?.(p);if(e_!=null)return e_;
- let k,w;if(p.t=='words'||(p.t=='quiz'&&faltan(p).length)){const F=p.t=='words'?delPaso(p).filter(i=>!st.known[i]):faltan(p);w=F.find(i=>MAPA[mk_].objs.some(o=>o.w==i))||F[0];k=dondeW(w)}else if(p.t=='find'){w=p.l[st.find][0];k=dondeW(w);if(Math.random()>AC){const x=O.find(o=>o.w&&o.w!=w);if(x){const r=B.va(x);if(r)return r;return''}}}
+ let k,w;if(p.t=='words'){const F=delPaso(p).filter(i=>!st.known[i]);w=F.find(i=>MAPA[mk_].objs.some(o=>o.w==i))||F[0];k=dondeW(w)}else if(p.t=='find'){w=p.l[st.find][0];k=dondeW(w);if(Math.random()>AC){const x=O.find(o=>o.w&&o.w!=w);if(x){const r=B.va(x);if(r)return r;return''}}}
  if(w&&!k)return'SIN SITIO '+w;
  if(w){if(k!=mk_)return B.sal(k);return B.va(O.find(o=>o.w==w))}
  if(p.t=='dish'&&st.rec[p.r]==1&&!st.plat.some(a=>a[0]==p.r)){if(mk_!='micasa')return B.sal('micasa');const f=REC[p.r].ing.filter(i=>!st.ing[i]);if(f.length&&f[0]!='boter')return'FALTA '+f;return B.va(O.find(o=>o.uso==(f.length?'nevera':'cocina')))}

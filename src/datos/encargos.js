@@ -3,6 +3,15 @@
 // carga: lo que se ve en tus manos en el modo «reparte», si no es una caja.
 // w: lo que se lleva; en: encima de qué está; a: adónde va; ax: cuál, si hay varios; pon: dónde queda a la vista; v: palabras que se practican; no y si: lo que te contestan en el modo «trae».
 const LLEVA={
+// Capítulo 1: devolver cada letrero a su sitio. queda: lo que dejas se queda en el mapa para siempre
+borden:{mapa:'klinkerdam',modo:'reparte',carga:'bordje',queda:1,nl:'Ga terug naar Kees',cosas:[
+ {a:'bank',d:T('Dit bord hoort bij de bank.'),v:['bank','bord']},
+ {a:'hond',d:T('Deze hoort bij de hond. Hij is heel lief!'),v:['hond']},
+ {a:'water',d:T('Deze moet bij het water staan. Hier mag je niet zwemmen!'),v:['water']},
+ {a:'bloem',d:T('Zet deze bij een bloem. Niet plukken, alsjeblieft!'),v:['bloem']},
+ {a:'lantaarn',d:T('Nu de lantaarn. Kies er maar een!'),v:['lantaarn']},
+ {a:'huis',d:T('Deze is voor een huis. Daar kun je logeren.'),v:['huis']},
+ {a:'brug',d:T('En de laatste: die is voor de brug!'),v:['brug']}]},
 // Capítulo 2: recoger la casa antes de la cena
 orden:{mapa:'els',modo:'coloca',nl:'Ruim het huis op',cosas:[
  {w:'boek',en:'wc',dy:16,a:'kast',d:T('Het boek hoort in de kast.'),v:['boek','kast']},

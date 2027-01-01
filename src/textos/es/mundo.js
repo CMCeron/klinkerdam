@@ -48,6 +48,10 @@ bici:'Tu bicicleta: vas mucho más rápido',
 'col:#e87fa0':'La bici, en rosa',
 'ex:sol':'Gafas de sol para tu personaje',
 vlieger:'Una cometa para colgar en tu casa',
+'mu:plant':'Una planta para tu casa',
+'mu:lamp':'Una lámpara para tu casa',
+'mu:klok':'Un reloj para tu casa',
+'mu:televisie':'Un televisor para tu casa',
 'rec:kibbeling':'La receta del pescado frito'},
 // Opciones al crear el personaje
 aspecto:{

@@ -4,7 +4,7 @@
 const{chromium}=require('playwright');const[w=1919,h=870,carpeta]=process.argv.slice(2),MOVIL=[390,780];
 (async()=>{const b=await chromium.launch(),p=await(await b.newContext({viewport:{width:+w,height:+h}})).newPage(),mal=[];p.on('pageerror',e=>mal.push('ERROR '+e.message));
 await p.goto(`http://localhost:${process.env.PUERTO||8125}/index.html`);await p.waitForTimeout(1200);await p.click('#start');await p.click('#listo');await p.click('#salta');
-await p.evaluate(()=>{escena=null;guion=[];noche=0;cierra();Object.assign(st,{fase:null,tolk:1,ch:7,foco:'vivir',hecho7:{vivir:1,trabajar:1,colegas:1},own:['vlieger']});$('hud').hidden=false;hud()});await p.waitForTimeout(300);
+await p.evaluate(()=>{escena=null;guion=[];noche=0;cierra();Object.assign(st,{fase:null,tolk:1,ch:7,foco:'vivir',hecho7:{vivir:1,trabajar:1,colegas:1},own:['vlieger',...TIENDA.mo.l.map(a=>a[0]).filter(i=>i.startsWith('mu:'))]});$('hud').hidden=false;hud()});await p.waitForTimeout(300);
 const mapas=await p.evaluate(()=>Object.keys(MAPA)),revisa=(k,ancha)=>p.evaluate(([k,ancha])=>{carga(k);busy=false;camara();const m=[];if(!mapa.in)return m;
   if(ancha&&(camY>0||camX>0||mH-camY>VH+.5||mW-camX>VW+.5))m.push(`no cabe: ${mW}×${mH} en ${VW|0}×${VH|0}`);
   if(!ancha&&mapa!=MAPA[k])m.push('en el móvil no sale el plano vertical');

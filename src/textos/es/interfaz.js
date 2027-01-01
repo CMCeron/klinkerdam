@@ -16,23 +16,24 @@ de:(n,total)=>`${n} de ${total}`,suena:p=>`Suena «${p}»`},
 accion:{
 monedas:'Monedas y mochila',menu:'Menú',
 hablar:'Hablar',retar:'Retar',viajar:'Viajar',entrar:'Entrar',cocina:'Cocinar',nevera:'Abrir',recetas:'Recetas',espejo:'Mirarte',retos:'Retos',
-coger:'Coger',dejar:'Dejar',traducir:'Traducir',esEsto:'¡Es esto!'},
+coger:'Coger',dejar:'Dejar',traducir:'Traducir',recordar:'Recordar',esEsto:'¡Es esto!'},
 objetivo:{
 salir:'Sal a la calle por la puerta de abajo',ganso:'Busca al ganso entre los puestos del mercado',
 terminada:'Has terminado la historia. Quedan retos, recetas y otros enfoques',bien:'¡Muy bien!',
 habla:quien=>`Habla con ${quien}`,bici:'Acércate a la bicicleta y pulsa Traducir',
 pueblo:'Traduce cosas del pueblo',canal:'Traduce cosas de este lado del canal',nuevas:donde=>'Traduce cosas nuevas'+(donde?': '+donde:''),
-busca:que=>`Busca: ${que}`,quedan:s=>s?`Te quedan ${s} segundos.`:'Se ha hecho tarde, pero sigue.',faltan:quien=>`Traduce las que te faltan y ve a hablar con ${quien}`,
+busca:que=>`Busca: ${que}`,quedan:s=>s?`Te quedan ${s} segundos.`:'Se ha hecho tarde, pero sigue.',
 lleva:quien=>`Lleva la comida a ${quien}`,cocina:falta=>'Cocínala en tu casa'+(falta.length?'. Te falta: '+falta.join(', '):'')},
 avisos:{
-palabras:(n,quien)=>`¡${n} palabras! Sigue con ${quien}.`,todas:quien=>`Ya las conoces todas. Habla con ${quien}.`,
+seApagan:'Hay palabras que se te están olvidando. Busca el globo con la interrogación.',
+palabras:(n,quien)=>`¡${n} palabras! Sigue con ${quien}.`,
 buscaLoPedido:'Busca lo que te han pedido. Mira arriba si no te acuerdas.',
 sinTolk:'No sabes cómo se llama esto. Todavía no tienes traductor.',acercateBusca:'Acércate a lo que buscas.',acercate:'Acércate más a algo para traducirlo.',
 sinVoz:'No se ha podido cargar esta voz. Comprueba la conexión y prueba otra vez.',
 stroopwafel:(n,nl,es,suena)=>`${n} ${nl}: ${es}. Suena «${suena}». Te guardas el stroopwafel.`,
 crecido:'¡El juego ha crecido! Tus palabras siguen contigo.',yaEsDeDia:'Ya es de día. Estás list{a} para salir.'},
 tolk:{
-nueva:'¡Palabra nueva!',conocida:'Ya la conoces',oirFrase:'Oír la frase',esoEs:'¡Eso es!',noEs:(nl,es)=>`Dat is ${nl}. Eso es ${es}.`,
+nueva:'¡Palabra nueva!',olvidada:'Se te está olvidando',recordada:'¡Te acuerdas! Una moneda.',conocida:'Ya la conoces',oirFrase:'Oír la frase',esoEs:'¡Eso es!',noEs:(nl,es)=>`Dat is ${nl}. Eso es ${es}.`,
 objeto:'Objeto nuevo',explica:'«El intérprete». Traduce lo que dice la gente y las cosas que ves. Acércate a algo y pulsa «Traducir».',encender:'Encenderlo'},
 // Lo que ofrece un vecino: [título, explicación]
 vecinos:{
@@ -44,9 +45,9 @@ pueblos:{klinkerdam:'El canal, el mercado y tu casa',winkelbeek:'Las tiendas',sp
 tiendas:{
 yaTienes:'Eso ya lo tienes.',sinBici:'Primero necesitas la bici.',yaEnCesta:'Eso ya lo llevas.',unColor:'Solo puedes elegir un color.',
 tienes:n=>`Tienes ${n} ${n==1?'moneda':'monedas'}. Gana más con retos, combates y misiones.`,mejorNo:'Mejor no',cifra:(nl,n)=>`«${nl}» es ${n}.`,
-paraCocinar:es=>es+', para cocinar',cometa:'La verás colgada en tu casa.',
+paraCocinar:es=>es+', para cocinar',enCasa:'Ya está en tu casa de Klinkerdam.',
 pides:{wafel:'un stroopwafel',koffie:'un café',kaas:'un trozo de queso',brood:'un pan',boter:'un paquete de mantequilla',bloem2:'un paquete de harina',melk:'una botella de leche',ei:'un huevo',erwten:'una bolsa de guisantes',wortel:'una zanahoria',worst:'una salchicha',appel:'una manzana',suiker:'un paquete de azúcar',aardappel:'una patata',kip:'un trozo de pollo',ui:'una cebolla',vis:'un trozo de pescado',
-appeltaart:'la receta de la tarta de manzana',paraplu:'un paraguas',tolk:'una pista',stamppot:'la receta del puré con verdura','jas:#f4f0ea':'el abrigo blanco','jas:#2f3a5c':'el abrigo azul oscuro','jas:#e4702e':'el abrigo naranja','gorro:#1c4fa8':'la gorra azul','gorro:#f0d08a':'el sombrero','jas:#8a55ab':'la capa',
+appeltaart:'la receta de la tarta de manzana',paraplu:'un paraguas',tolk:'una pista',plant:'una planta',lamp:'una lámpara',klok:'un reloj',televisie:'un televisor',stamppot:'la receta del puré con verdura','jas:#f4f0ea':'el abrigo blanco','jas:#2f3a5c':'el abrigo azul oscuro','jas:#e4702e':'el abrigo naranja','gorro:#1c4fa8':'la gorra azul','gorro:#f0d08a':'el sombrero','jas:#8a55ab':'la capa',
 'bici:#e4572e':'la bici','bici:#2f74d0':'la bici azul','bici:#3fae5a':'la bici verde','bici:#e87fa0':'la bici rosa',zonnebril:'unas gafas de sol',vlieger:'una cometa',kibbeling:'la receta del pescado frito'},
 // Qué significa solo la palabra, cuando pedirla es decir algo más
 palabras:{appeltaart:'tarta de manzana',stamppot:'puré con verdura',kibbeling:'pescado frito','jas:#f4f0ea':'blanco','jas:#2f3a5c':'azul oscuro','jas:#e4702e':'naranja','gorro:#1c4fa8':'una gorra','gorro:#f0d08a':'un sombrero','jas:#8a55ab':'una capa','bici:#e4572e':'una bici','bici:#2f74d0':'azul','bici:#3fae5a':'verde','bici:#e87fa0':'rosa',bel:'un timbre',band:'un neumático'},
@@ -71,11 +72,12 @@ elige:'Elige un color y toca la prenda.',antesColor:'Elige primero un color.',to
 llevar:{
 manosLlenas:'Ya llevas algo. Déjalo primero en su sitio.',noAqui:que=>`Aquí no va: esto es ${que}. Mira arriba lo que te han dicho.`,entregado:'¡En su sitio!',vuelve:quien=>`¡Listo! Vuelve con ${quien}`,
 faltan:n=>n==1?'Queda una cosa fuera de su sitio':`Quedan ${n} cosas fuera de su sitio`,llevas:(que,quien)=>`Llevas ${que}. Habla con ${quien}`},
+tekening:{ayuda:'Elige una palabra y toca en el dibujo lo que nombra.',no:'Ahí va otra palabra.',lista:'¡El dibujo ya tiene todas sus palabras!'},
 // Entender una frase y señalar en un dibujo
 senalar:{
 sitio:n=>`Sitio ${n}`,
-ayuda:{foto:'Toca en la foto a la persona de la que habla.',mesa:'Toca la tortita que pide.',trenes:'Toca el tren de su maleta. En el reloj, la aguja roja marca la hora.',cura:'Coge lo que necesita y toca dónde le duele.',agenda:'Toca el día que le viene bien.'},
-no:{foto:'No es esa persona.',mesa:'Esa no es la que ha pedido.',trenes:'Ese no es su tren.',cura:'Ahí no le duele.',agenda:'Ese día no le viene bien.'},
+ayuda:{raadsel:'Toca en el dibujo lo que ve Anna.',foto:'Toca en la foto a la persona de la que habla.',mesa:'Toca la tortita que pide.',trenes:'Toca el tren de su maleta. En el reloj, la aguja roja marca la hora.',cura:'Coge lo que necesita y toca dónde le duele.',agenda:'Toca el día que le viene bien.'},
+no:{raadsel:'No es eso lo que ve.',foto:'No es esa persona.',mesa:'Esa no es la que ha pedido.',trenes:'Ese no es su tren.',cura:'Ahí no le duele.',agenda:'Ese día no le viene bien.'},
 pista:(nl,es)=>`Pista: <b lang="nl">${nl}</b> es ${es}.`,ayudaMano:'Ahora toca dónde le duele.',antesMano:'Primero coge algo de la bandeja.',noMano:'El sitio es ese, pero ha pedido otra cosa.'},
 papeleo:{ayuda:'Escucha todo lo que dice, toca una casilla y elige el dato.',repasa:'Repasa las casillas en rojo.',entregar:'Entregar',mas:(n,total)=>`¿Qué más? (${n} de ${total})`},
 cancion:{estrofa:(n,total)=>`Estrofa ${n} de ${total}`,oir:n=>`Oír el verso ${n}`,ayuda:'Toca un verso para oírlo y pon las palabras que faltan, en orden.',cantar:'¡A cantar!',todos:'¡Todos a cantar!',no:'Hay una palabra que no encaja. Escucha el verso otra vez.',pista:(nl,es)=>`Pista: aquí va <b lang="nl">${nl}</b>, ${es}.`},
@@ -129,6 +131,7 @@ lista:{reloj:['Contrarreloj','Todas las respuestas que puedas en 60 segundos'],m
 cerrados:'Los retos se abren al terminar el capítulo 1.',hechoHoy:'Ya lo has hecho hoy. Vuelve mañana',record:(n,intentos)=>`Récord: ${n}${intentos?' intentos':''}`,nuevoRecord:'¡Nuevo récord!',ganas:n=>`Ganas ${n} monedas.`,otraVez:'Inténtalo otra vez.',mas:'Más retos',
 aciertos:n=>`${n} aciertos`,racha:n=>`Racha: ${n}`,rachaDe:n=>`Racha de ${n}`,es:nl=>`Es <b lang="nl">${nl}</b>.`,era:'Era:',aLaPrimera:(n,total)=>`${n} de ${total} a la primera`,frase:(n,total)=>`Frase ${n} de ${total}`,
 intentos:n=>n+(n==1?' intento':' intentos'),carta:n=>`Carta ${n}`,resuelto:n=>`Resuelto en ${n} intentos`,superado:'¡Reto del día superado!'},
+parejas:{ayuda:'Une cada palabra con lo que significa.',no:(nl,es)=>`${nl} no es «${es}».`},
 preguntas:{
 queForma:'¿Qué palabra falta?',
 comoSeDice:es=>`¿Cómo se dice «${es}»?`,queEs:nl=>`¿Qué es ${nl}?`,queSignifica:nl=>`¿Qué significa ${nl}?`,escucha:'Escucha y elige.',otraVez:'Escuchar otra vez',deOHet:(de,het)=>`¿${de} o ${het}?`,
@@ -163,5 +166,5 @@ ganas:'¡Has ganado!',devuelves:(nl,es)=>`Le devuelves su nombre: ${nl}, ${es}. 
 sinCorazones:'Te quedas sin corazones',caen:n=>`${n?`Se te caen ${n} monedas. `:''}No pierdes ninguna palabra, y puedes volver a intentarlo cuando quieras.`,masTarde:'Más tarde',otraVez:'Otra vez'},
 final:{
 diploma:'Diploma de Klinkerdam',completado:n=>`Capítulo ${n} completado`,capitulo:n=>`Capítulo ${n}`,ver:'Ver el final',retos:'Se abren los retos: pruebas cortas con premio. Están en el menú y en la escuela.',tren:'El tren vuelve a circular.',
-fin:'Fin de la historia',titulo:'Las palabras han vuelto',resumen:n=>`Llegaste sin saber una palabra y ahora conoces ${n}. Willem se queda en Klinkerdam y ya nadie está solo con un idioma nuevo.`,quedan:'Te quedan la receta de Willem, los retos y los finales de los otros enfoques.',pasear:'Seguir paseando'}
+fin:'Fin de la historia',titulo:'Las palabras han vuelto',resumen:n=>`Llegaste sin saber una palabra y ahora conoces ${n}. Willem se queda en Klinkerdam y ya nadie está solo con un idioma nuevo.`,quedan:'Te quedan la receta de Willem, los retos, los muebles de Mo para tu casa y los finales de los otros enfoques.',pasear:'Seguir paseando'}
 });

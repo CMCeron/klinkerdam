@@ -7,6 +7,8 @@ function crece(i,ok){const k=st.known[i]||(st.known[i]={s:0,t:0});k.s=ok?Math.mi
 const sinUsar=i=>!st.known[i].p&&!st.known[i].s
 // Las palabras a punto de olvidarse: más tiempo sin verlas que lo que aguanta su nivel
 const olvido=i=>(Date.now()-st.known[i].t)/864e5/(2**st.known[i].s*.7),porOlvidar=()=>conocidas().filter(i=>olvido(i)>1);
+// Una cosa del mapa cuya palabra se te está olvidando: se apaga y hay que recordarla
+const apagada=o=>st.ch>1&&!!o.w&&!!st.known[o.w]&&olvido(o.w)>1;
 // Las n que más falta hace repasar: las que no se han usado nunca y las que más tiempo llevan sin verse y peor se saben
 const masOlvidadas=(L,n)=>L.map(i=>[i,olvido(i)-st.known[i].s*.01+(sinUsar(i)?1e6:0)]).sort((a,b)=>b[1]-a[1]).slice(0,n).map(a=>a[0]);
 // Capítulo en el que se aprende una palabra, y las que conoces de capítulos anteriores al actual

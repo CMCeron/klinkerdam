@@ -12,7 +12,7 @@ const DIEZ=['talk','words','lesson','find','lesson','gram','words','focus','less
 for(const c in VIEJOS){const r=await ev(([c,n])=>Array.from({length:n},(_,i)=>{const o=convierte({v:2,ch:+c,step:i,find:i==3?2:0,mon:7,known:{kat:{s:1,t:1}}});return[o.step,CH[c].steps[o.step]?.t,o.find,o.mon,o.plan,Object.keys(o.known).length]}),[c,VIEJOS[c].length]);
   r.forEach((x,i)=>{assert(x[1],`capítulo ${c}, paso viejo ${i}`);assert(i==0||x[0]>=r[i-1][0],'nunca hacia atrás');assert.deepEqual(x.slice(2),[0,7,plan_,1]);if(['focus','boss','end'].includes(VIEJOS[c][i]))assert.equal(x[1],VIEJOS[c][i])})}
 assert.deepEqual(await ev(()=>{const o=convierte({v:2,ch:3,step:5,find:1,plan:PLAN});return[o.step,o.find]}),[5,1]);
-assert.deepEqual(await ev(()=>{const o=convierte({v:2,ch:1,step:6,find:0}),s=convierte({v:2,plan:2,ch:7,step:3,foco:'vivir',s7:{colegas:5}});return[o.step,o.gr[1],convierte({v:2,ch:8,step:0}).ch,s.step,s.s7.colegas]}),[7,1,8,4,8]);console.log('partidas a medias bien');
+assert.deepEqual(await ev(()=>{const o=convierte({v:2,ch:1,step:6,find:0}),s=convierte({v:2,plan:2,ch:7,step:3,foco:'vivir',s7:{colegas:5}});return[o.step,o.gr[1],convierte({v:2,ch:8,step:0}).ch,s.step,s.s7.colegas]}),[8,1,8,4,8]);console.log('partidas a medias bien');
 
 // Capítulo 3: el café
 let r=await ev(()=>{const R={},T_=$('talk'),da_=(k,...que)=>{habla(k);T_.querySelectorAll('[data-b]').forEach(b=>que.includes(st.sirve.b[b.dataset.b])&&b.click());$('ok').click();sigue()};
@@ -61,6 +61,13 @@ assert.deepEqual(await ev(()=>['lotte','fatima','kiki'].map((k,i)=>{const c=[3,4
 r=await ev(()=>{const R=[];cap_(3,paso_(3,'compra'),'modas');st.mon=3;entrada();R.push(paso().t);cap_(3,paso_(3,'compra'),'modas');st.mon=20;entrada();R.push(paso().t);habla('lotte');sigue();venta.art=TIENDA.lotte.l[3];aLaCesta();empiezaPago();ponMoneda(5);ponMoneda(1);cobra();cierraTienda();sigue();R.push(paso().t,st.mon,st.own.length);
   for(const s of[40,0]){const i=CH[4].steps.findIndex(x=>x.reloj);cap_(4,i,'spoordrecht');entrada();st.find=3;quedan=s;responde(O.find(o=>o.w=='trein'));$('ok').click();R.push(st.mon,$('talk').querySelector('.say .nl').textContent);sigue();R.push(paso().t)}return R});
 assert.deepEqual(r,['boss','compra','boss',14,1,8,'Mooi op tijd! Stap maar in.','boss',3,'Je bent te laat, maar de trein ook. Wat een geluk!','boss']);console.log('escuchar, comprar y correr bien');
+// Capítulo 1: los letreros se quedan puestos, y el dibujo de la clase
+r=await ev(()=>{const R=[];cap_(1,CH[1].steps.findIndex(x=>x.t=='lleva'),'klinkerdam');habla('kees');for(let i=0;i<9&&!st.lleva;i++)sigue();cierra();
+  suelta(O.find(o=>o.w=='hond'));R.push(st.lleva.h.length,st.borden.length);for(const c of LLEVA.borden.cosas){suelta(O.find(o=>o.w==c.a));cierra()}
+  R.push(st.borden.length,O.filter(o=>o.img==S.bordje).length);habla('kees');for(let i=0;i<9&&paso().t=='lleva';i++)sigue();R.push(paso().t,abierto(),O.filter(o=>o.img==S.bordje).length,convierte(JSON.parse(JSON.stringify(st))).borden.length);
+  cap_(1,CH[1].steps.findIndex(x=>x.t=='tekening'),'klinkerdam');let fin=0;JUEGOS.tekening(()=>fin++);const t=$('talk'),carta=()=>t.querySelector('[data-tj][aria-pressed=true]').dataset.tj,toca=k=>t.querySelector(`[data-s="${k}"]`).click();
+  const k=carta(),otra=Object.keys(EN_TEKENING).find(x=>x!=k);toca(otra);R.push(t.querySelector('.fb').textContent==TXT.tekening.no);for(let i=0;i<8;i++)toca(carta());t.querySelector('.go').click();R.push(fin,st.known[k].s);return R});
+assert.deepEqual(r,[0,0,7,7,'talk',true,7,7,true,1,0]);console.log('capítulo 1 bien');
 // Capítulo 7: contestar (con un fallo), pagar lo justo, seguir aunque no llegue el dinero, y que la última lección recoja lo que no se ha usado
 r=await ev(()=>{const R=[],clic=q=>$('talk').querySelector(q).click(),fb=()=>$('talk').querySelector('.fb').textContent;
   const en=(f,t,m)=>{cap_(7,CH7[f].steps.findIndex(x=>x.t==t),m);st.foco=f};
@@ -69,5 +76,18 @@ r=await ev(()=>{const R=[],clic=q=>$('talk').querySelector(q).click(),fb=()=>$('
   en('vivir','paga','piso');st.mon=12;habla('ria');sigue(2);R.push(st.mon,paso().t);
   en('vivir','lesson','piso');['zee','bal','tas'].forEach(i=>st.known[i]={s:0,t:Date.now()});R.push(paraLeccion([]).sort().join());return R});
 assert.deepEqual(r,[true,1,true,1,true,60,true,true,10,'gram',12,'gram','bal,tas,zee']);console.log('capítulo 7 bien');
+// Unir parejas: todas salen una vez, y la que se falla baja de nivel
+r=await ev(()=>{const R=[],t=$('talk'),b=(l,i)=>t.querySelector(`[data-${l}="${i}"]`),L=zone('5a');cap_(5,0,'gemeente');let fin=0;L.forEach(i=>st.known[i]={s:1,t:1});R.push(tableros(L).every(x=>x.length>2&&x.length<=PAREJAS),tableros(L).flat().length==L.length);empareja(L,()=>fin++,'Prueba');
+  const unidas=[...t.querySelectorAll('[data-pn]')].map(x=>x.dataset.pn),[u,v]=unidas;b('pn',u).click();b('pe',v).click();R.push(b('pn',u).disabled);b('pe',u).click();b('pn',u).click();R.push(b('pn',u).disabled,st.known[u].s);for(const i of unidas.slice(1)){b('pn',i).click();b('pe',i).click()}R.push(st.known[v].s);t.querySelector('.go').click();R.push(fin);
+  [...t.querySelectorAll('[data-pn]')].map(x=>x.dataset.pn).forEach(i=>{b('pn',i).click();b('pe',i).click()});t.querySelector('.go').click();R.push(fin);return R});
+assert.deepEqual(r,[true,true,false,true,0,2,0,1]);
+// Palabras que se apagan: desde el capítulo 2, al recordarlas dan una moneda y se encienden; al fallar, no. Y el repaso de «zijn» vuelve en cada truco
+r=await ev(()=>{const R=[],t=$('talk'),viejo=()=>st.known.fiets={s:1,t:Date.now()-5*864e5,p:1},f=O.find(o=>o.w=='fiets')||{w:'fiets'};cap_(1,0,'klinkerdam');viejo();R.push(apagada(f));cap_(2,0,'klinkerdam');st.mon=0;viejo();R.push(apagada(f));
+  recuerda('fiets');t.querySelector('[data-k=fiets]').click();R.push(apagada(f),st.mon,st.known.fiets.s);cierra();viejo();recuerda('fiets');t.querySelector('[data-k]:not([data-k=fiets])').click();R.push(apagada(f),st.mon,st.known.fiets.s);cierra();
+  R.push(gramaticaDeAntes(1).length,[2,3,4,5,6,'7vivir','7trabajar','7colegas'].every(k=>gramaticaDeAntes(k)[0].bien),[...Object.values(GR).flatMap(g=>g[2]).map(f=>preFrase(f)),...Object.values(ZIJN).map(preVerbo)].some(q=>/[{}]/.test(q.cab)));return R});
+assert.deepEqual(r,[false,true,false,1,2,false,1,0,0,true,false]);
+// Los muebles: se compran a Mo, se ven en casa y no desvían lo que piden
+r=await ev(()=>{cap_(3,0,'micasa');const antes=O.filter(o=>o.si).length;TIENDA.mo.l.filter(a=>a[0].startsWith('mu:')).forEach(a=>da(a[0]));carga('micasa');return[antes,O.filter(o=>o.si).map(o=>o.w).sort().join(),yaTiene('mu:lamp'),dondeW('lamp')]});
+assert.deepEqual(r,[0,'klok,lamp,plant,televisie',true,'els']);console.log('parejas, olvidos y muebles bien');
 //FIN
 assert.equal(p.errs.length,0);await b.close()})().catch(e=>{console.error(e);process.exit(1)})
