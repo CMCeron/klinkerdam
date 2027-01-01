@@ -1,5 +1,9 @@
 # Cambios
 
+## 0.10.1 (2027-01-01)
+
+- Las capturas del README y del kit de prensa, que faltaban en el repositorio. El juego no cambia.
+
 ## 0.10.0 (2027-01-01)
 
 - Código repartido por capas en `src/`, y voces en `recursos/voz/`. El juego se ve y se juega igual, y las partidas guardadas siguen valiendo.
