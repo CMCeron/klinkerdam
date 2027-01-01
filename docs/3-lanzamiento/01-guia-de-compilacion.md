@@ -11,7 +11,7 @@ El juego usa funciones del navegador que limitan la versión mínima. Solo se ha
 | **Navegador** | Chrome o Edge 105, Safari 15.4, Firefox 121 | La última versión |
 | **Móvil** | Android o iPhone con uno de esos navegadores | De gama media o superior |
 | **Pantalla** | 360 × 560 | 390 × 780 o más |
-| **Espacio y descarga** | Unos 19 MB con todas las voces | |
+| **Espacio y descarga** | Unos 21 MB con todas las voces | |
 | **Conexión** | Para la primera carga de cada capítulo | |
 | **Sonido** | No hace falta | Altavoz o auriculares |
 
@@ -99,10 +99,14 @@ python3 -m http.server 8125 &
 node pruebas/llega.js
 node pruebas/anda3.js
 node pruebas/textos.js
+node pruebas/capitulos.js
+node pruebas/cocina.js
+node pruebas/tienda.js
+node pruebas/repaso.js
 node pruebas/bot.js vivir .85 9
 ```
 
-`bot.js` acepta `vivir`, `trabajar` o `colegas`, la proporción de aciertos y el capítulo hasta el que juega (9 es hasta el final). Tarda menos de dos minutos por enfoque.
+`bot.js` acepta `vivir`, `trabajar` o `colegas`, la proporción de aciertos y el capítulo hasta el que juega (9 es hasta el final). Tarda entre dos y tres minutos por enfoque.
 
 ## Publicar
 

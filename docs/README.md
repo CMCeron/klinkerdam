@@ -1,6 +1,6 @@
 # Documentación de Klinkerdam
 
-Estado a 1 de enero de 2027. Ordenada según las fases de un videojuego.
+Estado a 1 de enero de 2027, versión 0.11.0. Ordenada según las fases de un videojuego.
 
 ## 1. Preproducción y concepto
 

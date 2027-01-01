@@ -1380,6 +1380,34 @@ Capítulo 6:
 - **La cuenta.** Noor: «Ik ben niet zo goed in rekenen. Hoeveel is het samen?» (No se me da muy bien calcular. ¿Cuánto es todo junto?)
 - **El ganso del mercado.** Noor: «Hé! Die gans pikt mijn brood weer!» (¡Eh! ¡Ese ganso me está robando el pan otra vez!)
 
+## En las tiendas
+
+Lo que dice quien atiende, en las seis tiendas:
+
+- «Zeg het maar!» (¡Dime!)
+- «Anders nog iets?» (¿Algo más?)
+- «O, heb je niet genoeg?» (Ay, ¿no te llega?)
+- «Dat is te weinig.» (Eso es poco.)
+- «Dat is te veel.» (Eso es demasiado.)
+- «Precies gepast, dank je wel!» (¡Justo, muchas gracias!)
+
+Lo que dices tú: «Mag ik …, alsjeblieft?», con el nombre de lo que pides, y «Nog eentje, graag.» (Otro más, por favor.)
+
+**Si sales sin comprar** lo que pide la historia:
+
+- **Lotte:** «Geen haast, hoor. Kom gerust nog eens kijken!» (Sin prisa. ¡Vuelve a mirar cuando quieras!)
+- **Fatima:** «Ook goed! Mijn fietsen lopen niet weg.» (¡Como quieras! Mis bicis no se van a escapar.)
+- **Kiki:** «Niks gevonden? Geeft niet. Veel plezier vanavond!» (¿No te ha gustado nada? No pasa nada. ¡Que lo pases bien esta noche!)
+
+## Respuestas cortas a un encargo
+
+- «En? Is het eten al klaar?» (¿Qué? ¿Ya está la comida?)
+- «Heb je het al gevonden?» (¿Ya lo has encontrado?)
+- «Hé, wat ruikt dat lekker! Is dat voor mij?» (¡Eh, qué bien huele! ¿Es para mí?)
+- «Super, dank je wel! Dit is voor jou.» (¡Genial, muchas gracias! Esto es para ti.)
+- «Super, dank je wel!» (¡Genial, muchas gracias!)
+- «Fijn dat je er bent! Er is zoveel te doen.» (¡Qué bien que hayas venido! Hay muchísimo que hacer.)
+
 ## Frases sueltas de los vecinos
 
 - **Truus:** «Lekker weertje, hè?» (Qué buen tiempo, ¿eh?)

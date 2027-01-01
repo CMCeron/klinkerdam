@@ -1,6 +1,6 @@
 # Documento de diseño del juego (GDD)
 
-Describe el juego tal como está construido el 1 de enero de 2027. Las cifras salen del código. Donde el juego se apartó del diseño aprobado, se dice en [Cambios respecto al diseño](#cambios-respecto-al-diseño).
+Describe el juego tal como está construido el 1 de enero de 2027, en la versión 0.11.0. Las cifras salen del código. Donde el juego se apartó del diseño aprobado, se dice en [Cambios respecto al diseño](#cambios-respecto-al-diseño).
 
 ## Índice
 
@@ -152,7 +152,7 @@ Los pequeños reaparecen 90 segundos después de vencerlos. Los importantes pert
 
 **Enfoques:** vivir allí, trabajar o colegas. Cada uno añade 5 palabras por capítulo del 2 al 6 y un capítulo 7 propio. Se puede cambiar en cualquier momento sin perder nada.
 
-**Qué se desbloquea:** el puente (capítulo 1), los retos (al acabar el 1), la casa de Els (2), Winkelbeek y el aviso de palabras a punto de olvidarse (3), el tren y las bicicletas (4), el ayuntamiento y la consulta (5), Duinzand (6).
+**Qué se desbloquea:** el puente (capítulo 1), los retos (al acabar el 1), la casa de Els (2), los globos de las palabras que se olvidan (2), Winkelbeek y cuántas hay que repasar, en el menú (3), el tren y las bicicletas (4), el ayuntamiento y la consulta (5), Duinzand (6).
 
 ## Economía
 
@@ -167,6 +167,7 @@ Una sola moneda, sin dinero real.
 | Cada paso de la historia que se completa | +2 |
 | Cliente atendido en el café, sin fallos / con alguno | +2 / +1 |
 | La tarta para Sanne | +5 |
+| Recordar una palabra con globo | +1 |
 
 | Salida | Monedas |
 | --- | --- |
@@ -178,12 +179,13 @@ Una sola moneda, sin dinero real.
 | Abrigos | 8, 8 y 10 |
 | Gorra, gafas de sol, sombrero, capa | 6, 8, 9 y 14 |
 | Cometa para casa | 10 |
+| Planta, lámpara, reloj y televisor para casa | 8, 12, 15 y 20 |
 | Bicicleta, y cada color | 20, y 5 |
 | Fianza, tarta o ronda del capítulo 7 | 50 (si no te llega, se sigue sin pagar) |
 
 Comprar también enseña: el precio se oye en neerlandés y hay que pagar la cantidad correcta. En las seis tiendas se pide cada cosa con su frase y se paga moneda a moneda, mientras se oye la cuenta.
 
-**Equilibrio observado:** tres partidas automáticas, con un 85 % de aciertos, acabaron con 115 a 123 monedas después de comprar lo que pide la historia y de pagar el final. Antes eran unas 185. Comprar todo lo que se vende una sola vez cuesta 146. Falta confirmarlo con jugadores.
+**Equilibrio observado:** tres partidas automáticas, con un 85 % de aciertos, acabaron con 115 a 123 monedas después de comprar lo que pide la historia y de pagar el final. Antes eran unas 185. Comprar todo lo que se vende una sola vez cuesta 201, así que siempre queda algo en lo que gastar. Falta confirmarlo con jugadores.
 
 ## Cocina
 
@@ -241,7 +243,7 @@ No se puede perder: todo plato se termina. La media de los pasos da las estrella
 
 ![Pantallas](../img/flujo-pantallas.png)
 
-Título · creación del personaje · mapa con objetivo arriba y botones abajo · ficha de De Tolk · diálogo con retrato · pregunta · lección · combate · cocina · tienda · menú (registro, mochila, retos, viajar, bicicleta, enfoque y ajustes) · fin de capítulo.
+Título · creación del personaje · mapa con objetivo arriba y botones abajo · ficha de De Tolk · diálogo con retrato · pregunta · lección con parejas · juego del capítulo · combate · cocina · tienda · menú (registro, mochila, retos, viajar, bicicleta, enfoque y ajustes) · fin de capítulo.
 
 ## Reglas de aprendizaje
 

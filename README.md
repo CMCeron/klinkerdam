@@ -28,8 +28,10 @@ Con doble clic en `index.html` también funciona, pero sin las voces grabadas.
 
 - Un traductor, De Tolk, con el que descubres el nombre de cada cosa.
 - Vecinos que solo hablan neerlandés, con la traducción debajo.
+- Encargos distintos en cada capítulo: servir en un café, repartir cajas, rellenar formularios, cantar…
 - Combates por turnos que se ganan acertando.
-- Tiendas, un mercado, nueve recetas y cinco retos.
+- Nueve recetas que se cocinan con las manos, paso a paso.
+- Seis tiendas donde se pide y se paga en neerlandés, un mercado y cinco retos.
 - Tres enfoques: vivir allí, trabajar o hacer colegas.
 - Partida guardada en el navegador.
 
@@ -44,9 +46,9 @@ src/
   datos/        Palabras, diálogos, misiones, recetas y tiendas
   arte/         Dibujos, hechos por código
   motor/        Mapa, movimiento, sonido y partida guardada
-  sistemas/     Reglas: misiones, preguntas, tiendas, cocina, retos
+  sistemas/     Reglas: misiones, juegos de los capítulos, preguntas, tiendas, cocina, retos
   interfaz/     Menús, paneles y estilos
-  escenas/      Pueblos, interiores, combate, principio y final
+  escenas/      Pueblos, interiores, combate, cocina, compra, principio y final
 recursos/voz/   Voces grabadas, por capítulos
 pruebas/        Pruebas automáticas y grabación de voz
 CHANGELOG.md    Cambios de cada versión
