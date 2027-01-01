@@ -11,6 +11,7 @@ const R=await p.evaluate(src=>{const out=new Map();const add=(t,v,c)=>{if(!t)ret
  for(const k in MERCADO)linea([MERCADO[k][1]],'noor','comun');linea(['Fijn dat je er bent! Er is zoveel te doen.'],'noor','comun');
  for(const i of PU){for(let n=2;n<=6;n++)add(`${cap(CIF[n])} ${PLURAL[i][1]}, alsjeblieft.`,['truus','kees','anna','henk','els','daan'][PU.indexOf(i)],'comun');for(let n=1;n<=5;n++)add(`${cap(full(i))} kost ${CIF[n]}.`,'noor','comun')}
  for(const r in REC){const R=REC[r],c='comun';(R.d||[]).forEach(l=>linea(l,R.q,c));R.p.forEach(x=>add(x[0],'tolk',c));add(R.a+' '+R.n,'tolk',c);if(R.q)add(`${cap(R.n)}! Ja, zo heet het! Dank je wel!`,R.q,c)}
+ for(let i=11;i<=20;i++)add(CIF[i],'tolk','comun');for(const k in PEDIR)for(const v of['f','m'])add(pideNl(k),v,'comun');for(const k in MOSTRADOR)for(const v of k=='otro'?['f','m']:['noor'])add(MOSTRADOR[k],v,'comun');
  NOTAS.forEach(x=>add(x,'tolk','comun'));for(const r in REC){add(`Maak de ${REC[r].n}`,'tolk','comun');if(REC[r].q)add(`Breng de ${REC[r].n} naar ${N[REC[r].q].n}`,'tolk','comun')}
  for(const k in MAPA)if(!MAPA[k].in){add(`Een kaartje naar ${MAPA[k].n}, alsjeblieft.`,'f','comun');add(`Een kaartje naar ${MAPA[k].n}, alsjeblieft.`,'m','comun')}
  for(const m of src.matchAll(/\bT\('([^']{3,})'/g))if(!m[1].startsWith('Eh…'))linea([m[1]],/klanten|Super/.test(m[1])?'noor':'kees','comun');

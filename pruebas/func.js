@@ -12,7 +12,7 @@ await ev(()=>{window.B={};const o=plantea;plantea=(el,q,cb,x)=>{B.q=q;B.el=el;re
 const corre=async(max=900)=>{for(let i=0;i<max;i++){const r=await ev(()=>B.paso());if(!r)return i;await w(14);if(await ev(()=>/Más retos/.test($('talk').textContent))){await ev(()=>$('no').click());return i}}return'NO TERMINA: '+await ev(()=>($('talk').innerText||$('arena').innerText).slice(0,150))};
 const est=()=>ev(()=>JSON.stringify({mon:st.mon,inv:st.inv,own:st.own,rec:st.rec,mk:st.mk,plat:st.plat,rc:st.rc}));
 // comprar todo
-for(const t of['noor','sanne','mo','lotte','fatima','kiki'])for(const id of await ev(t=>TIENDA[t].l.map(a=>a[0]),t)){await ev(([t,id])=>{st.mon=99;tienda_(t);compra(t,TIENDA[t].l.find(a=>a[0]==id))},[t,id]);let ok=0;for(let i=0;i<8;i++){ok=await ev(()=>{const g=$('talk').querySelector('.good');if(g)return 1;$('talk').querySelector('[data-n]:not(:disabled)').click();return 0});if(ok)break}if(!ok)console.log('no se compra',id);await ev(()=>cierra())}
+for(const t of['sanne','mo','lotte','fatima','kiki'])for(const id of await ev(t=>TIENDA[t].l.map(a=>a[0]),t)){await ev(([t,id])=>{st.mon=99;tienda_(t);compra(t,TIENDA[t].l.find(a=>a[0]==id))},[t,id]);let ok=0;for(let i=0;i<8;i++){ok=await ev(()=>{const g=$('talk').querySelector('.good');if(g)return 1;$('talk').querySelector('[data-n]:not(:disabled)').click();return 0});if(ok)break}if(!ok)console.log('no se compra',id);await ev(()=>cierra())}
 console.log('tiendas',await est());
 await ev(()=>{st.mon=1;compra('mo',TIENDA.mo.l[0])});console.log('sin dinero:',await ev(()=>$('talk').innerText.replace(/\n+/g,' ')));await ev(()=>{cierra();st.mon=50});
 // recetas: encargo, cocinar y entregar

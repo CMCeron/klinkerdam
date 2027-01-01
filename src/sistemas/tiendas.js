@@ -1,6 +1,9 @@
 // Tiendas: comprar y recibir lo comprado
 const yaTiene=k=>k.startsWith('rec:')?st.rec[k.slice(4)]:k=='bici'||k=='vlieger'?st.own.includes(k):k.startsWith('ab:')||k.startsWith('ex:')?st.own.includes(k):k.startsWith('col:')?st.bici==k.slice(4):0;
-function tienda_(k){const s=TIENDA[k],L=s.l.filter(a=>!(a[0].startsWith('ing:')&&!Object.values(REC).some(r=>r.cap<=st.ch&&r.ing.includes(a[0].slice(4)))));
+// Los ingredientes se venden cuando ya hay una receta que los use
+const enVenta=k=>TIENDA[k].l.filter(a=>!(a[0].startsWith('ing:')&&!Object.values(REC).some(r=>r.cap<=st.ch&&r.ing.includes(a[0].slice(4)))));
+// Las tiendas con frase para pedir (PEDIR) se ven de cerca, en escenas/comprar.js; las demás, en una lista
+function tienda_(k){if(TIENDA[k].cerca)return atiende(k);const s=TIENDA[k],L=enVenta(k);
   const t=hoja(`${cab(s.nl,TXT.comun.salir)}<div class="top say">${cara(k)}<div><p class="who">${N[k].n}</p><p class="nl" lang="nl">Zeg het maar!</p></div><div class="bolsa">${ic('munt')}<b>${st.mon}</b></div></div>${trad(dic('Zeg het maar!'))}<div class="lista">${L.map((a,i)=>{const y=yaTiene(a[0]),b=a[0].startsWith('col:')&&!st.own.includes('bici');return`<button class="it" data-i="${i}" ${y||b?'disabled':''}>${ic(a[2])}<span><b lang="nl">${a[3]}</b><small>${y?TXT.tiendas.yaTienes:b?TXT.tiendas.sinBici:a[4]}</small></span><em lang="nl">${ic('munt')}${CIF[a[1]]}</em></button>`}).join('')}</div>`);say('Zeg het maar!');
   t.querySelectorAll('[data-i]').forEach(b=>b.onclick=()=>compra(k,L[b.dataset.i]))}
 function compra(k,a){const[id,p,img,nl,es]=a,vuelve=()=>tienda_(k);$('sheet').hidden=true;if(st.mon<p){bad();panel(`${habla_(k,`Dat is ${CIF[p]}. O, heb je niet genoeg?`,TXT.tiendas.noLlega(p))}<p class="quiet">${TXT.tiendas.tienes(st.mon)}</p><div class="row"><button class="go" id="ok">${TXT.comun.volver}</button></div>`,{cerrar:vuelve,bus:k,ex:'triste'});caras($('talk'));$('ok').onclick=vuelve;return}

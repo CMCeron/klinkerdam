@@ -46,7 +46,16 @@ yaTienes:'Ya lo tienes',sinBici:'Primero necesitas la bici',noLlega:n=>`Son ${n}
 cuantasPagas:que=>`${que}. ¿Cuántas monedas pagas?`,mejorNo:'Mejor no',cifra:(nl,n)=>`«${nl}» es ${n}.`,noEsPrecio:'Ese no es el precio. Escúchalo otra vez.',
 // Si la explicación es una frase («Recuperas…», «Quita…»), se dice el nombre neerlandés
 yaEsTuyo:(nl,es)=>`Ya es tuyo: ${/^(recuper|Tu|Para|Quita)/.test(es)||/^recuper/i.test(es)?nl:es[0].toLowerCase()+es.slice(1)}.`,
-paraCocinar:es=>es+', para cocinar',seguir:'Seguir comprando',cometa:'La verás colgada en tu casa.'},
+paraCocinar:es=>es+', para cocinar',seguir:'Seguir comprando',cometa:'La verás colgada en tu casa.',
+// De cerca
+pides:{wafel:'un stroopwafel',koffie:'un café',kaas:'un trozo de queso',brood:'un pan',boter:'un paquete de mantequilla',bloem2:'un paquete de harina',melk:'una botella de leche',ei:'un huevo',erwten:'una bolsa de guisantes',wortel:'una zanahoria',worst:'una salchicha',appel:'una manzana',suiker:'un paquete de azúcar',aardappel:'una patata',kip:'un trozo de pollo',ui:'una cebolla',vis:'un trozo de pescado'},
+meDa:que=>`¿Me das ${que}, por favor?`,sonMonedas:n=>n==1?'Es una moneda.':'Traduce el número y paga.',
+toca:'Toca lo que quieras comprar.',completa:precio=>`¿Qué palabra falta? Cuesta ${precio}.`,esOtra:(nl,es)=>`«${nl}» es ${es}.`,
+aLaCesta:que=>`Lleva ${que} a tu cesta.`,cestaLlena:'La cesta está llena. Paga antes de seguir.',mucho20:'Noor cuenta hasta veinte por compra. Paga antes de seguir.',
+devuelve:'Toca algo de la cesta para devolverlo.',devuelto:que=>`Devuelves ${que}.`,
+pagar:'Pagar',yaEsta:'Ya está',volver:'Seguir mirando',
+monedas:'Lleva monedas al platillo. Tócalas para recogerlas.',hasPuesto:nl=>`Has puesto <b lang="nl">${nl}</b>.`,moneda:n=>`Moneda de ${n}`,enPlatillo:n=>`Recoger la moneda de ${n}`,
+faltaDinero:'No te quedan más monedas.',gracias:'¡Cuenta justa!',llevas:'Te llevas',mochila:'Guardar en la mochila',mas:'Más cosas',teclado:'Con teclado: flechas para elegir y espacio para coger.'},
 mercado:{
 misiones:{carteles:'Los carteles cambiados',puesto:'Atiende el puesto',cuenta:'La cuenta',ganso:'El ganso del mercado'},
 premio:'Cada misión da 5 monedas, y un ingrediente la primera vez.',hecha:'Hecha. Se puede repetir',hechaSinPremio:'Hecha. Puedes repetirla sin premio',recibes:(n,ademas)=>`Recibes ${n} monedas${ademas?' y '+ademas:''}.`,

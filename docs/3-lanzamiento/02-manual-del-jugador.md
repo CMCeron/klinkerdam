@@ -69,7 +69,7 @@ Si fallas, pierdes un corazón. Si los pierdes todos, se te caen unas monedas y 
 
 Se ganan con misiones, combates, platos entregados y retos. Sirven para comida, ropa, recetas y una **bicicleta**, en el taller de Fatima, con la que vas casi el doble de rápido.
 
-Al comprar, escucha el precio: tienes que pagar la cantidad exacta.
+Al comprar, escucha el precio: tienes que pagar la cantidad exacta. En el puesto de Noor, toca lo que quieras, completa la frase, llévalo a la cesta y pon las monedas en el platillo.
 
 ## Cocinar
 

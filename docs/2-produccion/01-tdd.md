@@ -54,6 +54,12 @@ Una receta es una lista de pasos en `src/datos/recetas.js`: frase, lo que hay qu
 
 Cada minijuego cumple el mismo contrato, explicado al principio de `gestos-cocina.js`. Su función `mano(t)` dice por dónde va el dedo: la usan a la vez la mano de ejemplo, el teclado y las pruebas, así que un minijuego nuevo queda probado al escribirla. La pista y la traducción de cada frase están en `TXT.cocina.pasos`.
 
+## Tienda de cerca
+
+`src/escenas/comprar.js` lleva la compra por fases: mirar, pedir, llevar a la cesta y pagar. Comparte con la cocina el lienzo y las chispas (`src/escenas/mesa.js`). `plano_()` dice dónde está cada cosa según la pantalla y `zonas()`, qué se puede tocar o arrastrar; el ratón, el dedo, el teclado y las pruebas usan esas mismas zonas. Nada se gasta ni se recibe hasta pagar lo justo.
+
+Para pasar otra tienda a esta vista: `cerca:1` en `TIENDA`, sus frases en `PEDIR` (`src/datos/tiendas.js`) y en `TXT.tiendas.pides`, y su fondo en `FONDO_TIENDA` (`src/arte/tienda-cerca.js`).
+
 ## Idiomas
 
 El juego enseña siempre neerlandés. Lo que puede cambiar es el idioma de quien juega, que de momento es solo español.
