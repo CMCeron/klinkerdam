@@ -27,3 +27,5 @@ const HOJA=['#123f3d','#1a5a45','#267648','#3f974a','#6dba4d','#a9dc62','#dcf28a
 function follaje(o,cx,cy,rx,ry,n=46,R=HOJA,sd=1){o.e(cx,cy,rx-1,ry-1,R[0]);const L=[];for(let i=0;i<n;i++){const a=i*2.399,r=Math.sqrt((i+.5)/n);L.push([cx+Math.cos(a)*r*(rx-3),cy+Math.sin(a)*r*(ry-3),3.1+hsh(i,sd)*1.7])}L.sort((p,q)=>q[1]-p[1]);
   for(const[x,y,r]of L){const l=.5-((x-cx)/rx*.38+(y-cy)/ry*.62),t=Math.max(1,Math.min(4,Math.round(1+l*3.3)));o.e(x,y+1,r,r*.8,R[t-1]);o.e(x-.3,y-.3,r-.8,r*.62,R[t]);o.r(x-r*.45,y-r*.45,2,1,R[t+1]);o.r(x-r*.45+1,y-r*.45-1,2,1,R[t+1]);if(l>.62)o.r(x-r*.2,y-r*.5,1,1,R[6])}}
 const I={},S={};   // I: icono de cada palabra; S: sprites del mapa
+// Números de 3 × 5: el reloj del horno y las monedas
+const CIFRAS={'0':['111','101','101','101','111'],'1':['010','110','010','010','111'],'2':['111','001','111','100','111'],'3':['111','001','111','001','111'],'4':['101','101','111','001','001'],'5':['111','100','111','001','111'],':':['000','010','000','010','000']};

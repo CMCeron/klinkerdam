@@ -5,7 +5,7 @@ const sprite=(o,t)=>{if(o.npc){const n=o;return S['p_'+o.npc][n.dir][pisa(n.t,7)
 const caja_=o=>{if(o.w=='brug')return[214,abierto()?304:324,266,378];if(o.w=='zee')return[0,0,560,116];if(o.caja)return o.caja;if(o.area)return rect(o);if(o.door&&!o.salida)return o.borde?[o.x-12,o.y-30,o.x+12,o.y+12]:[o.x-13,o.y-40,o.x+13,o.y+4];if(o.salida)return[o.x-14,o.y-12,o.x+14,o.y+4];const s=sprite(o,0);if(!s)return[o.x-(o.fw||30)/2,o.y-30,o.x+(o.fw||30)/2,o.y+6];return[o.x-s.width/2-3,o.y-s.height,o.x+s.width/2+3,o.y+4]};
 const activa=o=>o.npc||o.riv||o.uso||o.n||o.tren||(o.door&&(abierta(o)||o.borde||o.ch));
 let last=0,bici_=null,bicol='';
-function frame(t){requestAnimationFrame(frame);const dt=Math.min(.05,(t-last)/1000||0);last=t;if(!mapa||guiso)return;if(!busy&&!tras&&plano(mk_)!=mapa)carga(mk_);still=st.op.mov==null?quieto:!st.op.mov;
+function frame(t){requestAnimationFrame(frame);const dt=Math.min(.05,(t-last)/1000||0);last=t;if(!mapa||guiso||venta)return;if(!busy&&!tras&&plano(mk_)!=mapa)carga(mk_);still=st.op.mov==null?quieto:!st.op.mov;
   if(tras){const T0=tras;T0.p+=dt*4;velo=Math.min(1,T0.p);if(T0.p>=1){tras=null;carga(T0.k,T0.x,T0.y);busy=false;guarda();hud();T0.fn?.()}}else if(velo>0)velo=Math.max(0,velo-dt*4);
   const enBici=st.bici&&!mapa.in&&st.own.includes('bici')&&st.montada!==0;
   let vx=0,vy=0;if(!busy){vx=(keys.arrowright||keys.d?1:0)-(keys.arrowleft||keys.a?1:0)+joy[0];vy=(keys.arrowdown||keys.s?1:0)-(keys.arrowup||keys.w?1:0)+joy[1];

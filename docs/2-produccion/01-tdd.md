@@ -40,7 +40,7 @@ flowchart TD
 | `src/sistemas/` | Reglas: misiones, preguntas, De Tolk, tiendas, mercado, cocina, retos | cómo se juega |
 | `src/interfaz/` | Paneles, menú, registro, creación de personaje y `estilos.css` | cómo son los menús |
 | `src/escenas/` | Mapas de pueblos e interiores, ambiente, combate, llegada, final y portada | un lugar o una escena |
-| `recursos/voz/` | Grabaciones: `comun` y de `c1` a `c7` | |
+| `recursos/voz/` | Grabaciones: `comun`, `tiendas` y de `c1` a `c7` | |
 
 Cada archivo empieza con una línea que dice qué contiene.
 
@@ -53,6 +53,14 @@ Son scripts clásicos, no módulos, para que el juego se abra con doble clic. To
 Una receta es una lista de pasos en `src/datos/recetas.js`: frase, lo que hay que coger, minijuego y sus opciones. `src/escenas/cocinar.js` lleva el orden de los pasos, el dedo y las estrellas; `src/sistemas/gestos-cocina.js` tiene los minijuegos, y `src/arte/cocina-cerca.js`, los dibujos.
 
 Cada minijuego cumple el mismo contrato, explicado al principio de `gestos-cocina.js`. Su función `mano(t)` dice por dónde va el dedo: la usan a la vez la mano de ejemplo, el teclado y las pruebas, así que un minijuego nuevo queda probado al escribirla. La pista y la traducción de cada frase están en `TXT.cocina.pasos`.
+
+## Tienda de cerca
+
+`src/escenas/comprar.js` lleva la compra por fases: mirar, pedir, llevar a la cesta y pagar. Comparte con la cocina el lienzo y las chispas (`src/escenas/mesa.js`). `plano_()` dice dónde está cada cosa según la pantalla y `zonas()`, qué se puede tocar o arrastrar; el ratón, el dedo, el teclado y las pruebas usan esas mismas zonas. Nada se gasta ni se recibe hasta pagar lo justo.
+
+Para añadir una tienda: su género en `TIENDA` y cómo se pide cada cosa en `PEDIR` (`src/datos/tiendas.js`), su significado en `TXT.tiendas.pides` y su decorado en `ESCAPARATE` (`src/arte/tienda-cerca.js`): tamaño de los huecos, cajón o peana, dónde se pone la compra, bolsa y fondo. En `PEDIR`, la palabra que hay que elegir es la última, o la que va entre asteriscos (`de *witte* jas`). `pega()` (`src/sistemas/tiendas.js`) dice por qué algo no se puede pedir.
+
+Cada tendero habla con su voz: las grabaciones están en `recursos/voz/tiendas.json`, con la clave del vecino delante (`mo|zeg het maar`). Las de Noor están en `comun.json`, sin prefijo. `say(texto, obligado, quien)` busca primero la de quien habla.
 
 ## Idiomas
 

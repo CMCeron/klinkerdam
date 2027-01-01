@@ -42,11 +42,21 @@ tren:{
 noCircula:'Los trenes no circulan todavía: los carteles están en blanco.',masAdelante:'Podrás viajar en tren a partir del capítulo 4.',adonde:'¿Adónde quieres ir?',aqui:'Estás aquí',sinDuinzand:'El tren a Duinzand no sale todavía.',
 pueblos:{klinkerdam:'El canal, el mercado y tu casa',winkelbeek:'Las tiendas',spoordrecht:'La ciudad',duinzand:'La playa'}},
 tiendas:{
-yaTienes:'Ya lo tienes',sinBici:'Primero necesitas la bici',noLlega:n=>`Son ${n}. Ay, ¿no te llega?`,tienes:n=>`Tienes ${n} ${n==1?'moneda':'monedas'}. Gana más con retos, combates y misiones.`,
-cuantasPagas:que=>`${que}. ¿Cuántas monedas pagas?`,mejorNo:'Mejor no',cifra:(nl,n)=>`«${nl}» es ${n}.`,noEsPrecio:'Ese no es el precio. Escúchalo otra vez.',
-// Si la explicación es una frase («Recuperas…», «Quita…»), se dice el nombre neerlandés
-yaEsTuyo:(nl,es)=>`Ya es tuyo: ${/^(recuper|Tu|Para|Quita)/.test(es)||/^recuper/i.test(es)?nl:es[0].toLowerCase()+es.slice(1)}.`,
-paraCocinar:es=>es+', para cocinar',seguir:'Seguir comprando',cometa:'La verás colgada en tu casa.'},
+yaTienes:'Eso ya lo tienes.',sinBici:'Primero necesitas la bici.',yaEnCesta:'Eso ya lo llevas.',unColor:'Solo puedes elegir un color.',
+tienes:n=>`Tienes ${n} ${n==1?'moneda':'monedas'}. Gana más con retos, combates y misiones.`,mejorNo:'Mejor no',cifra:(nl,n)=>`«${nl}» es ${n}.`,
+paraCocinar:es=>es+', para cocinar',cometa:'La verás colgada en tu casa.',
+pides:{wafel:'un stroopwafel',koffie:'un café',kaas:'un trozo de queso',brood:'un pan',boter:'un paquete de mantequilla',bloem2:'un paquete de harina',melk:'una botella de leche',ei:'un huevo',erwten:'una bolsa de guisantes',wortel:'una zanahoria',worst:'una salchicha',appel:'una manzana',suiker:'un paquete de azúcar',aardappel:'una patata',kip:'un trozo de pollo',ui:'una cebolla',vis:'un trozo de pescado',
+appeltaart:'la receta de la tarta de manzana',paraplu:'un paraguas',tolk:'una pista',stamppot:'la receta del puré con verdura','jas:#f4f0ea':'el abrigo blanco','jas:#2f3a5c':'el abrigo azul oscuro','jas:#e4702e':'el abrigo naranja','gorro:#1c4fa8':'la gorra azul','gorro:#f0d08a':'el sombrero','jas:#8a55ab':'la capa',
+'bici:#e4572e':'la bici','bici:#2f74d0':'la bici azul','bici:#3fae5a':'la bici verde','bici:#e87fa0':'la bici rosa',zonnebril:'unas gafas de sol',vlieger:'una cometa',kibbeling:'la receta del pescado frito'},
+// Qué significa solo la palabra, cuando pedirla es decir algo más
+palabras:{appeltaart:'tarta de manzana',stamppot:'puré con verdura',kibbeling:'pescado frito','jas:#f4f0ea':'blanco','jas:#2f3a5c':'azul oscuro','jas:#e4702e':'naranja','gorro:#1c4fa8':'una gorra','gorro:#f0d08a':'un sombrero','jas:#8a55ab':'una capa','bici:#e4572e':'una bici','bici:#2f74d0':'azul','bici:#3fae5a':'verde','bici:#e87fa0':'rosa',bel:'un timbre',band:'un neumático'},
+meDa:que=>`¿Me das ${que}, por favor?`,sonMonedas:n=>n==1?'Es una moneda.':'Traduce el número y paga.',
+toca:'Toca lo que quieras comprar.',completa:precio=>`¿Qué palabra falta? Cuesta ${precio}.`,esOtra:(nl,es)=>`«${nl}» es ${es}.`,
+aLaCesta:(que,lugar)=>`Lleva ${que} a ${lugar=='cesta'?'tu cesta':'la '+lugar}.`,cestaLlena:'No te cabe nada más. Paga antes de seguir.',mucho20:quien=>`${quien} cobra hasta veinte monedas de una vez. Paga antes de seguir.`,
+devuelve:lugar=>`Toca algo de la ${lugar} para devolverlo.`,devuelto:que=>`Devuelves ${que}.`,
+pagar:'Pagar',yaEsta:'Ya está',volver:'Seguir mirando',
+monedas:'Lleva monedas al platillo. Tócalas para recogerlas.',hasPuesto:nl=>`Has puesto <b lang="nl">${nl}</b>.`,moneda:n=>`Moneda de ${n}`,enPlatillo:n=>`Recoger la moneda de ${n}`,
+faltaDinero:'No te quedan más monedas.',gracias:'¡Cuenta justa!',llevas:'Te llevas',mochila:'Guardar en la mochila',mas:'Más cosas',teclado:'Con teclado: flechas para elegir y espacio para coger.'},
 mercado:{
 misiones:{carteles:'Los carteles cambiados',puesto:'Atiende el puesto',cuenta:'La cuenta',ganso:'El ganso del mercado'},
 premio:'Cada misión da 5 monedas, y un ingrediente la primera vez.',hecha:'Hecha. Se puede repetir',hechaSinPremio:'Hecha. Puedes repetirla sin premio',recibes:(n,ademas)=>`Recibes ${n} monedas${ademas?' y '+ademas:''}.`,

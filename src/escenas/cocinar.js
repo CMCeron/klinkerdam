@@ -54,7 +54,7 @@ function sirve(){
   carta(`<span class="${R.a}">${R.a}</span> ${R.n}`,`${TXT.cocina.devuelve(cap(R.es),c)}.`,1);$('fsal').hidden=true;
   $('fnota').innerHTML=`<div class="sello fin n${n}">${estrellas(n)}<span>${TXT.cocina.resultado[n-1]}${mejor?' '+TXT.cocina.record:''}</span></div>`;iconos($('fnota'));
   $('fogon').querySelector('footer').innerHTML=`<button class="go" id="ok">${TXT.cocina.aLaMochila}</button>`;$('ok').onclick=dejaGuiso;$('ok').focus({preventScroll:true});
-  beep(523,659,784,1047);say(R.a+' '+R.n);MESA_.chispas(90,50,['#ffc62e','#fff','#ff8a6a','#8cf0b0'],12*n);
+  beep(523,659,784,1047);say(R.a+' '+R.n);MESA_.chispas(90,50,FIESTA,12*n);
 }
 const ayuda=t=>{$('fayuda').textContent=t},avanceBarra=n=>{$('fogon').querySelector('.bar i').style.width=n*100+'%'};
 
@@ -62,16 +62,12 @@ const ayuda=t=>{$('fayuda').textContent=t},avanceBarra=n=>{$('fogon').querySelec
 // Lo que los minijuegos piden a la mesa
 let ultRoce=0;
 const MESA_={
-  chispas(x,y,colores,n){if(still||!guiso)return;for(let i=0;i<n;i++)guiso.chispas.push({x,y,vx:(Math.random()-.5)*90,vy:-30-Math.random()*70,c:uno(colores),v:.5+Math.random()*.4})},
+  chispas(x,y,colores,n){if(guiso)echaChispas(guiso,x,y,colores,n)},
   golpe(){beep(180,130)},
   roce(){const t=performance.now();if(t-ultRoce<150||!st.op.fx)return;ultRoce=t;try{audio();nota(300+Math.random()*90,ac.currentTime,.05,.018,'triangle')}catch{}}
 };
-// Píxeles enteros de pantalla por píxel de dibujo, con la mesa de 180 × 172 siempre a la vista
-function encuadra(){if(!guiso)return;const G=guiso,b=G.c.parentElement.getBoundingClientRect(),d=Math.min(3,window.devicePixelRatio||1);
-  const z=Math.max(1,Math.floor(Math.min(b.width*d/MESA.w,b.height*d/MESA.h)*100)/100),e=z>=2?Math.floor(z):z;
-  G.z=e/d;G.c.width=Math.ceil(b.width/G.z);G.c.height=Math.ceil(b.height/G.z);G.c.style.width=G.c.width*G.z+'px';G.c.style.height=G.c.height*G.z+'px';
-  G.ox=Math.round((b.width/G.z-MESA.w)/2);G.oy=Math.round((b.height/G.z-MESA.h)/2);G.fondo=null}
-const enMesa=e=>{const G=guiso,b=G.c.getBoundingClientRect();return[(e.clientX-b.left)/G.z-G.ox,(e.clientY-b.top)/G.z-G.oy]};
+function encuadra(){if(guiso)encajaLienzo(guiso,MESA.w,MESA.h)}
+const enMesa=e=>{const[x,y]=enLienzo(guiso,e);return[x-guiso.ox,y-guiso.oy]};
 function escuchaMesa(c){let id=null;const juego=()=>guiso?.fase=='juega'?guiso.juego:null;
   c.onpointerdown=e=>{if(id!=null&&e.pointerId!=id)return;id=e.pointerId;try{c.setPointerCapture(id)}catch{}try{audio()}catch{}if(!juego())return;guiso.tocado=1;juego().abajo(...enMesa(e))};
   c.onpointermove=e=>{if(e.pointerId==id)for(const p of e.getCoalescedEvents?.().length?e.getCoalescedEvents():[e])juego()?.mueve(...enMesa(p))};
@@ -97,7 +93,7 @@ function pintaGuiso(t){const G=guiso;if(!G)return;requestAnimationFrame(pintaGui
   G.fondo??=fondoCocina(G);g.setTransform(1,0,0,1,0,0);g.imageSmoothingEnabled=false;g.drawImage(G.fondo,0,0);g.translate(G.ox,G.oy);
   if(J)J.pinta(g,still?0:t);
   if(G.fase=='plato'){mantel(g,90,92);const s=platoServido(G.r);conSombra(g,s,90,84,4);humo(g,t,70,48,1);humo(g,t+600,108,48,1);asoma(G,g)}
-  for(const c of G.chispas){c.v-=dt;c.vy+=220*dt;c.x+=c.vx*dt;c.y+=c.vy*dt;g.fillStyle=c.c;g.fillRect(Math.round(c.x),Math.round(c.y),2,2)}G.chispas=G.chispas.filter(c=>c.v>0);
+  pintaChispas(G,g,dt);
   if(J&&G.fase=='juega'){if(!G.tocado&&G.t>.7){const[x,y,p]=J.mano(G.t-.7);g.drawImage(CERCA.mano,Math.round(x-9),Math.round(y-2-(p?0:6)))}
     avanceBarra(J.progreso());if(J.nota!=null)acabaPaso(J.nota)}
 }

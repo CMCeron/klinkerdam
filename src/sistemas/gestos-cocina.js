@@ -155,8 +155,6 @@ machacar(_,mesa){const T_=Array.from({length:8},(_,i)=>({x:90+Math.cos(i*2.4)*(1
 // Franja clara en la cara cortada, siguiendo la silueta
 function filo(g,s,x,px,py,color){const k='filo'+x;let c=SILUETA.get(s)?.[k];if(!c){const d=s.getContext('2d').getImageData(x,0,1,s.height).data;c=mk(3,s.height,o=>{for(let y=0;y<s.height;y++)if(d[y*4+3]>128){o.r(0,y,3,1,color);o.r(2,y,1,1,osc(color,.45))}},0);const q=siluetaDe(s);q[k]=c}g.drawImage(c,px-1,py)}
 function humo(g,t,x,y,fuerza){if(still||fuerza<.5)return;const n=Math.round(fuerza*4);for(let i=0;i<n;i++){const u=(t/1500+i/n)%1,r=2+Math.round(u*4);g.globalAlpha=(1-u)*.5;g.fillStyle=fuerza>1.5?'#4a4358':'#ffffff';g.fillRect(Math.round(x+Math.sin(u*5+i*2)*7-r/2),Math.round(y-u*34),r,r)}g.globalAlpha=1}
-// Números del reloj del horno, de 3 × 5
-const CIFRAS={'0':['111','101','101','101','111'],'1':['010','110','010','010','111'],'2':['111','001','111','100','111'],'3':['111','001','111','001','111'],'4':['101','101','111','001','001'],'5':['111','100','111','001','111'],':':['000','010','000','010','000']};
 const cifra=(g,c,x,y)=>CIFRAS[c].forEach((f,j)=>[...f].forEach((b,i)=>b=='1'&&g.fillRect(x+i,y+j,1,1)));
 // Arrastrar piezas desde la mesa hasta un sitio
 function llevar({que,veces,destino,radio,exacto,salidas,pinta,alCaer},mesa){const s=CERCA[que],[dx,dy]=destino,puestas=[],errores=[];let fuera=salidas.map(([x,y])=>({x,y,x0:x,y0:y})),coge=null,tiros=0;
