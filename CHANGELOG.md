@@ -1,0 +1,9 @@
+# Cambios
+
+## 0.9.0 (2027-01-01)
+
+Primera versión en el repositorio: juego completo, pendiente de que se pruebe a fondo en un móvil real.
+
+- Siete capítulos con tres enfoques (vivir, trabajar o colegas) y tres finales.
+- Cuatro pueblos, tiendas, mercado, nueve recetas, combates y cinco retos.
+- Voces grabadas, retratos, y ambiente con viento, hojas, pájaros y nubes.
