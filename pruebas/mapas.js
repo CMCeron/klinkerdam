@@ -1,0 +1,4 @@
+const s=require('./base.js');(async()=>{const{b,p}=await s(1000,1000);await p.click('#start');await p.click('#listo');await p.waitForTimeout(300);
+await p.evaluate(()=>{escena=null;noche=0;$('talk').hidden=true;$('salta').hidden=true;st.ch=8;st.foco='vivir';st.hecho7={vivir:1,trabajar:1,colegas:1};st.fase=null;st.tolk=1;st.own=['vlieger'];document.body.classList.add('x')});await p.addStyleTag({content:'.x #hud,.x #act,.x #tolkBtn,.x #toast,.x #talk,.x #sheet{display:none!important}'});
+for(const k of process.argv.slice(2)){const[w,h]=await p.evaluate(k=>{busy=true;carga(k);return[mW,mH]},k);const z=MA(k)?3:2;await p.setViewportSize({width:Math.round(w*z/2),height:Math.round(h*z/2)});await p.evaluate(z=>{size();Z=z;VW=cv.width/Z;VH=cv.height/Z},z);await p.waitForTimeout(250);await p.screenshot({path:`/tmp/mp_${k}.png`})}await b.close()})();
+const MA=k=>!['klinkerdam','winkelbeek','spoordrecht','duinzand'].includes(k)

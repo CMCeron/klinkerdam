@@ -1,0 +1,2 @@
+const {chromium}=require('playwright');
+module.exports=async(w=390,h=780)=>{const b=await chromium.launch();const c=await b.newContext({viewport:{width:w,height:h},deviceScaleFactor:2,hasTouch:true,isMobile:true});const p=await c.newPage();p.errs=[];p.on('pageerror',e=>{p.errs.push(e.message);console.log('ERR',e.message,(e.stack||'').split('\n')[1])});p.on('console',m=>m.type()=='error'&&!/ERR_|Failed to load/.test(m.text())&&console.log('C',m.text().slice(0,200)));await p.goto('http://localhost:8125/index.html');await p.waitForTimeout(1500);return{b,c,p}};
