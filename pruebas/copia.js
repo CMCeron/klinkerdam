@@ -13,6 +13,6 @@ const deCapitulo=c=>{st=NUEVA();Object.assign(st,{fase:null,tolk:1,foco:'vivir',
 {const c=document.createElement('div');c.style.cssText='display:flex;flex-wrap:wrap;gap:8px;justify-content:center';c.innerHTML=${JSON.stringify(CAPS)}.map(n=>'<button data-cap="'+n+'" style="margin:0;color:var(--ink);font-weight:800">'+TXT.menu.capitulo(n,CH[n].name)+'</button>').join('');$('nueva').after(c);c.querySelectorAll('button').forEach(b=>b.onclick=()=>deCapitulo(+b.dataset.cap));
  const o=portada;portada=()=>{o();$('nueva').hidden=true;$('start').hidden=st.fase=='crea'};portada();document.querySelector('#title p').textContent='Copia de prueba. Elige un capítulo: no toca tu partida.'}
 </script></body>`);
-// Todo el código en index.html, para publicar solo la página y las voces
-const pag=path.join(D,'index.html'),lee=f=>fs.readFileSync(path.join(R,f),'utf8'),KEY_="'klinkerdam-prueba'";fs.writeFileSync(pag,fs.readFileSync(pag,'utf8').replace(/<script src="(src\/[^"]+)"><\/script>/g,(_,f)=>'<script>'+lee(f).replace("'klinkerdam1'",KEY_)+'</script>').replace(/<link rel="stylesheet" href="(src\/[^"]+)">/,(_,f)=>'<style>'+lee(f)+'</style>'));
+// Cada copia guarda su partida según el nombre de la carpeta. Todo el código en index.html, para publicar solo la página y las voces
+const pag=path.join(D,'index.html'),lee=f=>fs.readFileSync(path.join(R,f),'utf8'),KEY_=`'klinkerdam-prueba-${path.basename(D)}'`;fs.writeFileSync(pag,fs.readFileSync(pag,'utf8').replace(/<script src="(src\/[^"]+)"><\/script>/g,(_,f)=>'<script>'+lee(f).replace("'klinkerdam1'",KEY_)+'</script>').replace(/<link rel="stylesheet" href="(src\/[^"]+)">/,(_,f)=>'<style>'+lee(f)+'</style>'));
 console.log('Copia en',D);
