@@ -1,0 +1,3 @@
+const s=require('./base.js');(async()=>{let n=0;for(const[w,h]of[[360,560],[360,640],[412,860],[800,360]]){const{b,p}=await s(w,h);await p.click('#start');await p.click('#listo');await p.click('#salta');
+await p.evaluate(()=>{escena=null;noche=0;st.fase=null;st.foco='vivir';st.tolk=1;st.ch=3;st.step=0;st.nom='Ana';st.gr={1:1,2:1};for(const i of ids.slice(0,90))st.known[i]={s:2,t:1};cierra();carga('winkelbeek');combate('wesp',{})});await p.waitForTimeout(400);await p.click('#ok');await p.waitForTimeout(300);await p.screenshot({path:`/tmp/c${n++}.png`});
+await p.evaluate(()=>{duelo=null;$('arena').hidden=true;cierra();fallo=0});await p.waitForTimeout(300);await p.screenshot({path:`/tmp/c${n++}.png`});await b.close()}})()
