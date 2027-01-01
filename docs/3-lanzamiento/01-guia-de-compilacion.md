@@ -86,7 +86,7 @@ git merge --no-ff release/1.0.0
 git push origin main develop --tags
 ```
 
-**Números de versión:** `MAYOR.MENOR.ARREGLO`. Sube el mayor si las partidas guardadas dejan de servir, el menor con contenido nuevo y el arreglo con correcciones. La versión actual es la 0.9.2. Propuesta: reservar la 1.0.0 para cuando se haya probado en un móvil real. Los cambios de cada versión se apuntan en `CHANGELOG.md`.
+**Números de versión:** `MAYOR.MENOR.ARREGLO`. Sube el mayor si las partidas guardadas dejan de servir, el menor con contenido nuevo y el arreglo con correcciones. La versión actual es la 0.9.3. Propuesta: reservar la 1.0.0 para cuando se haya probado en un móvil real. Los cambios de cada versión se apuntan en `CHANGELOG.md`.
 
 ## Pasar las pruebas
 

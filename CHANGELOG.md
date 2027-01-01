@@ -1,5 +1,9 @@
 # Cambios
 
+## 0.9.3 (2027-01-01)
+
+- Tráiler nuevo y guion del pitch deck actualizado. El juego no cambia.
+
 ## 0.9.2 (2027-01-01)
 
 - Licencia MIT.
