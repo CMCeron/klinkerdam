@@ -166,7 +166,25 @@ Comprar también enseña: el precio se oye en neerlandés y hay que pagar la can
 
 ![Cocina](../3-lanzamiento/kit-de-prensa/capturas/ancha-07-cocina.png)
 
-Se cocina en casa siguiendo la receta en neerlandés: «Snijd de kaas» y tocas el queso. Con más de un error, el plato cura un corazón menos. Caben tres platos en la mochila.
+Se cocina en casa, paso a paso y visto de cerca. Cada paso tiene tres partes:
+
+1. **Entender.** Se lee y se oye la frase, «Snijd de kaas», con una pista que no da la respuesta. Hay que tocar lo que pide entre cuatro dibujos. En los pasos de «bakken», «koken», «roeren» y «stampen» se elige el utensilio.
+2. **Hacer.** Sale la traducción y empieza un minijuego con el gesto del verbo. Si no se toca nada, una mano enseña cómo se hace.
+3. **Nota.** De una a tres estrellas, con «Perfect!», «Goed zo!» o «Het kan beter.». Cada error al elegir quita una.
+
+| Gesto | Cómo se juega | Qué cuenta |
+| --- | --- | --- |
+| Cortar | Recorrer la línea de puntos | No desviarse |
+| Pelar, untar, espolvorear | Frotar hasta cubrirlo todo | El tiempo |
+| Colocar, echar | Arrastrar y soltar | La puntería |
+| Verter | Mantener pulsado y soltar en la línea | La medida |
+| Romper el huevo | Tocar en la zona verde, dos veces | El momento |
+| Remover | Hacer círculos | El ritmo |
+| Voltear, dorar, hornear | Esperar al punto dorado | El momento |
+| Hervir | Mantener el fuego en la zona verde | La constancia |
+| Machacar | Tocar los trozos | El tiempo |
+
+No se puede perder: todo plato se termina. La media de los pasos da las estrellas del plato, y con una sola cura un corazón menos. El recetario guarda el mejor resultado de cada receta. Se puede salir a medias sin gastar ingredientes. Caben tres platos en la mochila.
 
 | Receta | Cómo se consigue | Cap. | Cura |
 | --- | --- | --- | --- |
