@@ -10,6 +10,7 @@
   - **6, fiesta de la playa:** traer lo que pide el tiempo, completar la canción de Bram y averiguar qué hizo ayer cada uno.
 - Las palabras, la historia, los jefes y el repaso son los de antes. Las partidas guardadas siguen valiendo, también a mitad de capítulo.
 - Se ganan menos monedas (2 por paso y 12 por jefe) y la historia pasa por las tiendas de Lotte, Fatima y Kiki.
+- Las compras de los capítulos 3, 4 y 6 ya no paran la historia: si no te llegan las monedas o sales sin comprar, se sigue adelante.
 - En pantallas pequeñas, los botones de los paneles quedan siempre a la vista.
 - Unas 215 grabaciones de voz nuevas.
 - Pruebas nuevas: `pruebas/capitulos.js`, y `pruebas/copia.js`, que hace una copia para probar capítulos sueltos. `bot.js` usa ahora `pruebas/jugador.js`, que sabe jugar todos los pasos.

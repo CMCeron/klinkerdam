@@ -49,7 +49,7 @@ function mision(p,k){
   if(p.t=='lesson')return dialog(k,p.d,()=>leccion(zone(p.z),()=>{pagar(PAGA);sig()},N[k].n,p.solo));
   if(p.t=='sirve')return hablaSanne(p);
   if(p.t=='recado')return dialog(k,p.d,()=>comprasSanne(()=>{pagar(PAGA);sig()}));
-  if(p.t=='compra')return dialog(k,st.find?p.after:p.d,()=>st.find?sig():atiende(k));
+  if(p.t=='compra')return!st.find&&puedeComprar(p).length?dialog(k,p.d,()=>atiende(k)):dialog(k,st.find?p.after:p.luego,()=>sig());
   if(p.t=='lleva')return hablaEncargo(p);
   if(p.t=='guisa')return dialog(k,p.d,()=>{guisa(p.r,()=>{st.rec[p.r]=2;dialog(k,p.after,()=>{pagar(PAGA);sig()})})});
   if(JUEGOS[p.t])return dialog(k,p.d,()=>JUEGOS[p.t](()=>dialog(k,p.after,()=>{pagar(PAGA);sig()})));
