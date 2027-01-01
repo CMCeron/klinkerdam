@@ -18,7 +18,7 @@ Las láminas de este documento se hicieron durante el diseño con el sistema de 
 | Sombra | La silueta del propio dibujo, proyectada en el suelo |
 | Textura | Ladrillo en espiga, hierba con matas, agua que cambia con la profundidad |
 | Lectura | Todo debe entenderse sin leer, porque los nombres están ocultos |
-| Letreros | En blanco al empezar cada capítulo; recuperan el texto al vencer al rival |
+| Letreros | En blanco desde el robo; el del puente (MARKT) y el de la escuela (SCHOOL) recuperan sus letras al terminar la historia |
 
 ## Paleta
 

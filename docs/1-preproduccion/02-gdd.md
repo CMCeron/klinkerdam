@@ -224,6 +224,7 @@ Título · creación del personaje · mapa con objetivo arriba y botones abajo �
 - **Tipos de pregunta:** del dibujo a la palabra, de la palabra al dibujo, significado, *de* o *het*, escuchar y elegir, ordenar letras y ordenar frases.
 - **Nivel por palabra:** de 0 a 5. Sube con cada acierto y baja con cada fallo.
 - **Olvido:** una palabra está a punto de olvidarse cuando pasan más de 0,7 × 2^nivel días sin verla. Con nivel 0 son unas 17 horas; con nivel 5, unos 22 días. El repaso empieza por esas.
+- **Repaso entre capítulos:** del 2 al 7, cada lección añade dos preguntas de capítulos anteriores, marcadas como «Repaso». En los jefes del 2 al 6, hasta la mitad de las palabras son de antes. Siempre salen primero las que más falta hace repasar.
 - En las pruebas de los vecinos, las preguntas falladas vuelven al final hasta acertarlas.
 
 La lista completa está en el [anexo de vocabulario](../2-produccion/anexo-vocabulario.md).

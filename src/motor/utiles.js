@@ -6,4 +6,4 @@ const hoy=()=>{const d=new Date;return`${d.getFullYear()}-${d.getMonth()+1}-${d.
 const iconos=r=>r.querySelectorAll('[data-ic]').forEach(c=>pinta(c,c.dataset.ic)),ic=(k,x='')=>`<canvas data-ic="${k}" ${x}></canvas>`;
 // Frases para ordenar: las de gramática ya vistas y las de las palabras que conoces
 const limpia=s=>s.replace(/[.!?,«»…]/g,'').trim();
-function frases(pool){const L=[];for(const c in GR)if(st.gr?.[c])L.push(...GR[c][2]);for(const i of pool||conocidas()){const f=limpia(W[i][4]),n=f.split(' ').length;if(n>=3&&n<=6)L.push([f,W[i][5]])}return L}
+function frases(pool){const L=[];for(const c in GR)if(st.gr?.[c])L.push(...GR[c][2]);for(const i of pool||conocidas()){const n=limpia(W[i][4]).split(' ').length;if(n>=3&&n<=6)L.push([W[i][4],W[i][5]])}return L}

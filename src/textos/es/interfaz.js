@@ -106,7 +106,7 @@ aciertos:n=>`${n} aciertos`,racha:n=>`Racha: ${n}`,rachaDe:n=>`Racha de ${n}`,es
 intentos:n=>n+(n==1?' intento':' intentos'),carta:n=>`Carta ${n}`,resuelto:n=>`Resuelto en ${n} intentos`,superado:'¡Reto del día superado!'},
 preguntas:{
 comoSeDice:es=>`¿Cómo se dice «${es}»?`,queEs:nl=>`¿Qué es ${nl}?`,queSignifica:nl=>`¿Qué significa ${nl}?`,escucha:'Escucha y elige.',otraVez:'Escuchar otra vez',deOHet:(de,het)=>`¿${de} o ${het}?`,
-escribe:es=>`Escribe «${es}»`,ordena:'Ordena la frase:',borrar:'Borrar',comprobar:'Comprobar',casi:'Casi. Es',repasoHecho:'¡Repaso terminado!',palabraDe:(tema,n,total)=>`${tema}: palabra ${n} de ${total}`,truco:'Un truco',practicar:'Practicar'},
+escribe:es=>`Escribe «${es}»`,ordena:'Ordena la frase:',borrar:'Borrar',comprobar:'Comprobar',casi:'Casi. Es',repaso:'Repaso',repasoHecho:'¡Repaso terminado!',palabraDe:(tema,n,total)=>`${tema}: palabra ${n} de ${total}`,truco:'Un truco',practicar:'Practicar'},
 personaje:{comoEres:'¿Cómo eres?',chica:'Chica',chico:'Chico',nombre:'Tu nombre',escribelo:'Escríbelo aquí',piel:'Piel',peinado:'Peinado',color:'Color del pelo',abrigo:'Abrigo',abajo:'Abajo',extra:'Accesorio',azar:'Al azar'},
 enfoque:{
 ahora:'¿En qué quieres centrarte ahora?',alDormir:'Antes de dormirte, piensas en lo que te ha traído hasta aquí. ¿Para qué quieres aprender holandés?',conseguido:'. Final conseguido',cambiable:'Puedes cambiarlo cuando quieras sin perder nada.',
@@ -128,11 +128,11 @@ combate:{
 sinNombre:'Ha perdido su nombre',fuerza:'Fuerza del rival',corazones:(n,total)=>`${n} corazones de ${total}`,jefe:'Ha perdido su nombre y está fuera de control.',rival:'Ha perdido su nombre. Puedes calmarlo o dejarlo en paz.',luchar:'Luchar',
 teToca:'Te toca. Acierta una pregunta para debilitarlo.',conCafe:'El café hace efecto: tu próximo golpe vale doble.',queHaces:'¿Qué haces?',
 rapido:['Golpe rápido','Pregunta fácil. Quita 1, o 2 si contestas enseguida'],fuerte:['Golpe fuerte','Escribe u ordena. Quita 2'],usaAlgo:'Come o usa algo',vacia:'Está vacía',dejarlo:['Dejarlo','No pierdes nada'],loDejas:'Lo dejas para otro momento.',
-quitas:(n,rapido)=>`¡Bien! ${rapido?'¡Qué rapidez! ':''}Le quitas ${n} ${n==1?'punto':'puntos'}.`,paraguas:era=>`El paraguas para el golpe. Era ${era}.`,pierdes:era=>`Pierdes un corazón. Era ${era}.`,
+quitas:(n,rapido)=>`¡Bien! ${rapido?'¡Qué rapidez! ':''}Le quitas ${n} ${n==1?'punto':'puntos'}.`,paraguas:era=>`El paraguas para el golpe. Era ${era}`,pierdes:era=>`Pierdes un corazón. Era ${era}`,
 tuMochila:'Tu mochila',
 saco:{wafel:n=>`Recuperas un corazón. Tienes ${n}`,plato:n=>`Recuperas ${n} corazones`,koffie:n=>`Tu próximo golpe vale doble. Tienes ${n}`,paraplu:n=>`Para el próximo golpe. Tienes ${n}`,hint:n=>`Quita dos respuestas malas en un golpe rápido. Tienes ${n}`},
 usas:{wafel:'Lekker! Recuperas un corazón.',plato:n=>`¡Qué rico! Recuperas ${n} corazones.`,koffie:'El próximo golpe vale doble.',paraplu:'Abres el paraguas.',hint:'De Tolk te dará una pista en el próximo golpe rápido.'},
-ladron:'El ladrón cae de rodillas. Se le cae la máscara: es un hombre cansado, con un traductor igual que el tuyo. ¿Qué le dices?',pistaLadron:'Piensa en la primera palabra que te dijo Truus.',
+ladron:'El ladrón cae de rodillas. Se le cae la máscara: es un hombre cansado, con un traductor igual que el tuyo. ¿Qué le dices?',pistaLadron:'Piensa en lo que te dijo la maestra Anna al llegar: «… op school».',
 ganas:'¡Has ganado!',devuelves:(nl,es)=>`Le devuelves su nombre: ${nl}, ${es}. Se queda en calma.`,letra:'Encuentras una letra',seAleja:'Se aleja tan tranquilo.',
 sinCorazones:'Te quedas sin corazones',caen:n=>`${n?`Se te caen ${n} monedas. `:''}No pierdes ninguna palabra, y puedes volver a intentarlo cuando quieras.`,masTarde:'Más tarde',otraVez:'Otra vez'},
 final:{

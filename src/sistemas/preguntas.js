@@ -11,7 +11,9 @@ function pregunta(i,tipo,pool){const w=W[i],otras=shuf((pool||conocidas()).filte
   if(tipo=='dehet')return{...q,bien:w[0],cab:`<div class="top">${I[i]?`<canvas class="pic" data-ic="${i}"></canvas>`:''}<p class="ask">${TXT.preguntas.deOHet('<span class="de">de</span>','<span class="het">het</span>')}<br><span class="nl" lang="nl">… ${esc(w[1])}</span></p></div>`,op:[['de','<span class="de">de</span>'],['het','<span class="het">het</span>']]};
   // ordenar letras
   return{...q,tipo:'letras',cab:`<div class="top">${I[i]?`<canvas class="pic" data-ic="${i}"></canvas>`:''}<p class="ask">${TXT.preguntas.escribe(esc(w[2]))}${w[0]?`<br><span class="${w[0]}">${w[0]}</span> …`:''}</p></div>`,orden:[...w[1]],junta:''}}
-const preFrase=([f,es])=>({tipo:'frase',cab:`<p class="ask">${TXT.preguntas.ordena}</p><p class="es">${esc(es)}</p>`,orden:f.split(' '),junta:' ',di:f,sol:`<b lang="nl">${esc(f)}</b>`});
+const preFrase=([f,es])=>({tipo:'frase',cab:`<p class="ask">${TXT.preguntas.ordena}</p><p class="es">${esc(es)}</p>`,orden:limpia(f).split(' '),junta:' ',di:f,sol:`<b lang="nl">${esc(f)}</b>`});
+// La solución como final de frase: con punto, salvo si ya trae su signo
+const solucion=q=>/[.?!]<\/b>$/.test(q.sol)?q.sol:q.sol+'.';
 // Pinta la pregunta en el y avisa con cb(acierto, milisegundos). La ayuda (hint) quita dos respuestas malas.
 function plantea(el,q,cb,{hint}={}){const t0=performance.now();let hecho=0;const fin=ok=>{if(hecho)return;hecho=1;cb(ok,performance.now()-t0)};
   if(q.orden){const bien=q.orden,n=bien.length;let fich=shuf(bien.map((c,i)=>[c,i]));if(n>1&&fich.map(a=>a[0]).join()==bien.join())fich.reverse();const puesto=[];
@@ -26,13 +28,14 @@ function plantea(el,q,cb,{hint}={}){const t0=performance.now();let hecho=0;const
   el.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{const ok=b.dataset.k==q.bien;el.querySelectorAll('[data-k]').forEach(x=>{x.disabled=true;if(x.dataset.k==q.bien)x.classList.add('good')});if(!ok)b.classList.add('bad');fin(ok)})}
 const seguir=(el,fn,txt=TXT.comun.seguir)=>{const r=document.createElement('div');r.className='row';r.innerHTML=`<button class="go">${txt}</button>`;el.append(r);const b=r.firstChild;b.focus({preventScroll:true});r.scrollIntoView({block:'nearest'});b.onclick=fn};
 // Serie de preguntas en el panel: las falladas vuelven al final
-function prueba(qs,done,{titulo=''}={}){let q=qs.map(x=>[x,1]);const tot=q.length;let n=0;const sig_=()=>{if(!q.length){cierra();return done()}const[x,prim]=q.shift();const t=panel(`${titulo?`<p class="who">${titulo}</p>`:''}<div class="bar"><i style="width:${n/tot*100}%"></i></div><div id="pq"></div>`);const el=$('pq');
-  plantea(el,x,ok=>{if(ok){good();n++}else{bad();q.push([x.i?pregunta(x.i,x.tipo):x,0])}if(prim&&x.i)crece(x.i,ok);say(x.di);guarda();el.querySelector('.fb').innerHTML=(ok?TXT.comun.bien+' ':TXT.preguntas.casi+' ')+x.sol+'.';seguir(el,sig_)})};sig_()}
+function prueba(qs,done,{titulo='',repasa}={}){let q=qs.map(x=>[x,1]);const tot=q.length;let n=0;const sig_=()=>{if(!q.length){cierra();return done()}const[x,prim]=q.shift();const deAntes=repasa&&x.i&&capDe(x.i)<st.ch,t=panel(`${titulo?`<p class="who">${deAntes?TXT.preguntas.repaso:titulo}</p>`:''}<div class="bar"><i style="width:${n/tot*100}%"></i></div><div id="pq"></div>`);const el=$('pq');
+  plantea(el,x,ok=>{if(ok){good();n++}else{bad();q.push([x.i?pregunta(x.i,x.tipo):x,0])}if(prim&&x.i)crece(x.i,ok);say(x.di);guarda();el.querySelector('.fb').innerHTML=(ok?TXT.comun.bien+' ':TXT.preguntas.casi+' ')+solucion(x);seguir(el,sig_)})};sig_()}
 const TIP=()=>['foto','palabra','dehet',...(hayVoz()?['oir']:['letras'])];
 const mezcla=L=>L.map((i,n)=>{const t=TIP();return pregunta(i,t[(n+(Math.random()*2|0))%t.length])});
-function repaso(n=8){const L=conocidas().map(i=>[i,olvido(i)-st.known[i].s*.01]).sort((a,b)=>b[1]-a[1]).slice(0,n).map(a=>a[0]);prueba(mezcla(shuf(L)),()=>{good();toast(TXT.preguntas.repasoHecho);hud()})}
-// Lección: tarjetas de palabras sin dibujo y una prueba corta
-function leccion(L,done,titulo){let n=0;const ver=()=>{if(n>=L.length)return prueba(shuf(L).map((i,k)=>pregunta(i,k%2?'signif':'texto',L.length>3?L:null)),done,{titulo});const i=L[n],w=W[i];if(!st.known[i]){st.known[i]={s:0,t:Date.now()};beep(659,880)}
+function repaso(n=8){prueba(mezcla(shuf(masOlvidadas(conocidas(),n))),()=>{good();toast(TXT.preguntas.repasoHecho);hud()})}
+// Lección: tarjetas de palabras sin dibujo y una prueba corta, con REPASO palabras de capítulos anteriores mezcladas
+const REPASO=2;
+function leccion(L,done,titulo){let n=0;const ver=()=>{if(n>=L.length)return prueba(shuf([...shuf(L).map((i,k)=>pregunta(i,k%2?'signif':'texto',L.length>3?L:null)),...mezcla(masOlvidadas(deAntes(),REPASO))]),done,{titulo,repasa:1});const i=L[n],w=W[i];if(!st.known[i]){st.known[i]={s:0,t:Date.now()};beep(659,880)}
   panel(`<p class="who">${TXT.preguntas.palabraDe(titulo,n+1,L.length)}</p><div class="bar"><i style="width:${n/L.length*100}%"></i></div><p class="nl gr" lang="nl">${art(i)}</p><p class="es">${esc(w[2])}</p><p class="pron">${TXT.comun.suena(esc(w[3]))}</p><div class="ex"><b lang="nl">${esc(w[4])}</b>${esc(w[5])}</div><div class="row">${n?`<button id="atr">${TXT.comun.anterior}</button>`:''}<button id="hear">${TXT.comun.escuchar}</button><button class="go" id="ok">${TXT.comun.siguiente}</button></div>`);
   say(full(i));$('hear').onclick=()=>{say(full(i)+'. '+w[4],1)};$('ok').onclick=()=>{n++;ver()};if(n)$('atr').onclick=()=>{n--;ver()};guarda()};ver()}
 function gramatica(k,done){const[t,e,F_]=GR[k];st.gr=st.gr||{};st.gr[k]=1;panel(`<p class="who">${TXT.preguntas.truco}</p><p class="nl">${t}</p><p class="es">${e}</p><div class="row"><button class="go" id="ok">${TXT.preguntas.practicar}</button></div>`);$('ok').onclick=()=>prueba(F_.map(preFrase),done,{titulo:t})}
