@@ -4,12 +4,11 @@
 
 **Alguien ha robado las palabras de un pueblo holandés. Recupéralas y aprende neerlandés desde cero.**
 
-Aventura de pixel art para el navegador, pensada para el móvil y explicada en español. Siete capítulos, cada uno con sus propios juegos, cuatro pueblos, 340 palabras y tres finales. El nombre es provisional.
+Aventura de pixel art para el navegador, pensada para el móvil y explicada en español. Siete capítulos, cuatro pueblos, 340 palabras y tres finales. El nombre es provisional.
 
 | | | |
 | --- | --- | --- |
 | ![Pueblo](docs/3-lanzamiento/kit-de-prensa/capturas/movil-03-pueblo.png) | ![Diálogo](docs/3-lanzamiento/kit-de-prensa/capturas/movil-05-dialogo.png) | ![Combate](docs/3-lanzamiento/kit-de-prensa/capturas/movil-06-combate.png) |
-| ![Cocina](docs/3-lanzamiento/kit-de-prensa/capturas/movil-07-cocina.png) | ![Tienda](docs/3-lanzamiento/kit-de-prensa/capturas/movil-08-tienda.png) | ![Trenes](docs/3-lanzamiento/kit-de-prensa/capturas/movil-12-trenes.png) |
 
 [Ver el tráiler](docs/3-lanzamiento/kit-de-prensa/trailer.mp4) · [Manual del jugador](docs/3-lanzamiento/02-manual-del-jugador.md) · [Toda la documentación](docs/README.md)
 
@@ -29,11 +28,10 @@ Con doble clic en `index.html` también funciona, pero sin las voces grabadas.
 
 - Un traductor, De Tolk, con el que descubres el nombre de cada cosa.
 - Vecinos que solo hablan neerlandés, con la traducción debajo.
+- Encargos distintos en cada capítulo: servir en un café, repartir cajas, rellenar formularios, cantar…
 - Combates por turnos que se ganan acertando.
-- Juegos propios en cada capítulo: poner nombres en un dibujo, servir en un café, llevar maletas a su tren, atender a pacientes…
-- Nueve recetas que se cocinan de cerca, con catorce gestos y de una a tres estrellas.
-- Seis tiendas en las que pides en neerlandés, llenas la cesta y pagas moneda a moneda.
-- Cinco retos, y avisos en el mapa cuando se te está olvidando una palabra.
+- Nueve recetas que se cocinan con las manos, paso a paso.
+- Seis tiendas donde se pide y se paga en neerlandés, un mercado y cinco retos.
 - Tres enfoques: vivir allí, trabajar o hacer colegas.
 - Partida guardada en el navegador.
 
@@ -48,9 +46,9 @@ src/
   datos/        Palabras, diálogos, misiones, recetas y tiendas
   arte/         Dibujos, hechos por código
   motor/        Mapa, movimiento, sonido y partida guardada
-  sistemas/     Reglas: misiones, preguntas, tiendas, cocina, retos
+  sistemas/     Reglas: misiones, juegos de los capítulos, preguntas, tiendas, cocina, retos
   interfaz/     Menús, paneles y estilos
-  escenas/      Pueblos, interiores, combate, principio y final
+  escenas/      Pueblos, interiores, combate, cocina, compra, principio y final
 recursos/voz/   Voces grabadas, por capítulos
 pruebas/        Pruebas automáticas y grabación de voz
 CHANGELOG.md    Cambios de cada versión

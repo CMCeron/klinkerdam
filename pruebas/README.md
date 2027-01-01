@@ -22,6 +22,8 @@ Con `PANTALLA=1919x870` delante, `bot.js`, `llega.js` y las demás que usan `bas
 
 `node pruebas/copia.js carpeta-nueva 2 3 4 5 6` hace una copia del juego en la que se elige el capítulo, para probarlos sueltos sin tocar la partida.
 
+`node pruebas/planos.js docs/img/planos` vuelve a dibujar los planos numerados del [documento de niveles](../docs/2-produccion/02-ldd.md).
+
 `jugador.js` es el robot que usan `bot.js` y otras.
 
 El resto hace capturas, que se guardan en `/tmp`.

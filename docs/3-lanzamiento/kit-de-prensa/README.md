@@ -23,17 +23,16 @@ Material para hablar del juego en redes, blogs o tiendas. El nombre es provision
 
 ## Descripción larga
 
-> Llegas a Klinkerdam la noche en que desaparecen todas las palabras. Los letreros están en blanco, los vecinos solo hablan neerlandés y una gaviota se ha llevado tu diploma. Con De Tolk, tu traductor, recorrerás cuatro pueblos, cocinarás recetas holandesas, servirás mesas, mandarás maletas a su tren, pagarás en el mercado y ganarás combates con lo que has aprendido. Siete capítulos, tres finales y un ladrón que quizá solo necesitaba que alguien le dijera una palabra.
+> Llegas a Klinkerdam la noche en que desaparecen todas las palabras. Los letreros están en blanco, los vecinos solo hablan neerlandés y una gaviota se ha llevado tu diploma. Con De Tolk, tu traductor, recorrerás cuatro pueblos, cocinarás recetas holandesas, servirás en un café, comprarás en el mercado y ganarás combates con lo que has aprendido. Siete capítulos, tres finales y un ladrón que quizá solo necesitaba que alguien le dijera una palabra.
 
 ## Características
 
 - Cuatro pueblos y trece interiores en pixel art original.
 - 340 palabras con dibujo o frase, pronunciación y voz.
 - Combates por turnos que se ganan acertando.
-- Juegos distintos en cada capítulo: un dibujo de clase, un turno en un café, trenes y relojes, una consulta médica, una canción.
-- Nueve recetas que se cocinan de cerca, con catorce gestos y de una a tres estrellas.
-- Seis tiendas en las que se pide en neerlandés y se paga con monedas.
-- 2.061 grabaciones de voz.
+- Situaciones distintas en cada capítulo: una cena familiar, un día de trabajo, un tren que se escapa, papeleo, una fiesta en la playa.
+- Nueve recetas que se cocinan con gestos: cortar, verter, remover, voltear.
+- Seis tiendas y un mercado donde se pide y se paga en neerlandés.
 - Tres enfoques: vivir, trabajar o hacer colegas.
 - Un jugador. Sin anuncios ni compras con dinero real.
 
@@ -41,7 +40,7 @@ Material para hablar del juego en redes, blogs o tiendas. El nombre es provision
 
 [trailer.mp4](trailer.mp4) · 56 segundos · 1920 × 1080 · 30 FPS · con música propia y voces del juego
 
-Hecho con escenas del juego real, preparadas para grabarlas. Para Google Play hay que subirlo a YouTube.
+Hecho con escenas del juego real, preparadas para grabarlas. Enseña la versión 0.11.0. Para Google Play hay que subirlo a YouTube.
 
 ## Logos e imagen
 
@@ -62,8 +61,10 @@ Doce en vertical, de 1080 × 1920, y doce en horizontal, de 1920 × 1080, en [`c
 | | | |
 | --- | --- | --- |
 | ![Pueblo](capturas/movil-03-pueblo.png) | ![Diálogo](capturas/movil-05-dialogo.png) | ![Combate](capturas/movil-06-combate.png) |
-| ![Tienda](capturas/movil-08-tienda.png) | ![Café](capturas/movil-11-cafe.png) | ![Trenes](capturas/movil-12-trenes.png) |
 
+![Café](capturas/ancha-11-cafe.png)
+![Tienda](capturas/ancha-08-tienda.png)
+![Trenes](capturas/ancha-12-trenes.png)
 ![Duinzand](capturas/ancha-09-duinzand.png)
 
 ## Nota de prensa

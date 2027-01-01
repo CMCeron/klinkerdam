@@ -22,6 +22,8 @@ Las fechas de lo ya hecho son reales. Lo que está por delante es una propuesta 
 | 28 dic 2026 | Juego completo publicado: 7 capítulos y tres finales |
 | 29 dic 2026 | Primeros comentarios: diálogos naturales, voz grabada, retratos y andar más lento |
 | 1 ene 2027 | Viento y hojas, copia en el ordenador, kit de prensa y esta documentación |
+| 1 ene 2027 | Código por capas, versión 0.10.0 |
+| 1 ene 2027 | Versión 0.11.0: interiores anchos, cocina con minijuegos, tiendas de cerca, capítulos con juegos propios y repaso |
 
 ## Lo que queda
 

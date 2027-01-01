@@ -26,18 +26,17 @@ Los planos muestran todo a la vez. En la partida, las puertas, vecinos y rivales
 
 | Momento | Actividad | Intensidad |
 | --- | --- | --- |
-| 1 | Conversación | Baja |
+| 1 | Conversación que plantea la situación | Baja |
 | 2 | Explorar y traducir | Media |
-| 3 | Lección | Baja |
-| 4 | Búsqueda de memoria | Media |
-| 5 | Lección y gramática | Media |
-| 6 | Explorar el resto | Media |
-| 7 | Charla con Sem | Baja |
-| 8 | Lección corta | Baja |
-| 9 | Rival importante | Alta |
-| 10 | Letra, pista y mensaje del ladrón | Calma y suspense |
+| 3 | Fichas con palabras nuevas | Baja |
+| 4 | Juego del capítulo | Media |
+| 5 | Gramática | Baja |
+| 6 | Explorar el resto y charla con Sem | Media |
+| 7 | Más fichas y otro juego | Media |
+| 8 | Rival importante | Alta |
+| 9 | Letra, pista y mensaje del ladrón | Calma y suspense |
 
-El capítulo 1 no tiene lecciones: letreros, cocina, dibujo y «veo, veo». El 7 es más corto: nueve actividades y el final.
+Es el esquema, no una plantilla: cada capítulo cambia el orden y el número de juegos según su situación. Tienen entre 14 y 18 pasos, menos el 7, que es más corto: nueve actividades y el final. El capítulo 1 no tiene lecciones.
 
 La duración por capítulo no se ha medido con personas.
 
@@ -61,7 +60,7 @@ Winkelbeek se abre en el capítulo 3 y se llega andando. El tren une todos los p
 
 **Capítulos 1 y 2, mercado y final** · 480 × 704 píxeles
 
-El tutorial. El canal parte el mapa en dos: abajo, lo que necesitas para aprender a traducir; arriba, el mercado y la escuela. El puente levantado es la primera puerta del juego y se abre al superar la prueba de Kees.
+El tutorial. El canal parte el mapa en dos: abajo, lo que necesitas para aprender a traducir; arriba, el mercado y la escuela. El puente levantado es la primera puerta del juego y se abre al devolver los letreros para Kees.
 
 ![Plano de Klinkerdam](../img/planos/klinkerdam.png)
 
@@ -69,9 +68,10 @@ El tutorial. El canal parte el mapa en dos: abajo, lo que necesitas para aprende
 
 1. Te levantas en tu casa, sales y Truus te espera a pocos pasos
 2. La bicicleta, primera palabra, está junto a la puerta
-3. Seis palabras, búsqueda y prueba de Kees en el lado sur
+3. Seis palabras, búsqueda, «ik ben, jij bent» con Kees y siete letreros que devolver a su sitio, en el lado sur
 4. Se abre el puente: mercado, encargo de la tosti, vuelta a casa a cocinar
-5. Examen de Anna en la escuela y combate con la gaviota
+5. El dibujo de la clase y el «veo, veo» con Anna, y combate con la gaviota
+6. Capítulo 2: casi todo dentro de la casa de Els, que prepara la cena de la familia
 
 | Rival pequeño | Posición (x, y) | Aparición |
 | --- | --- | --- |
@@ -89,10 +89,11 @@ Una calle comercial con tres puertas seguidas. Se pasa casi todo el capítulo de
 
 **Recorrido**
 
-1. Café de Sanne: pedir una bebida
-2. Tienda de Mo: precios y «geen»
-3. Tienda de Lotte: ropa y colores
-4. Vuelta a la tienda de Mo: combate con el robot
+1. Café de Sanne: dos turnos sirviendo mesas y «geen»
+2. La tarta: ingredientes en el mercado de Klinkerdam y horno en tu casa
+3. Tienda de Mo: pasarle cosas y comprar la lista de Sanne con cien euros
+4. Tienda de Lotte: ropa, colores, el maniquí del escaparate y algo para ti
+5. Vuelta a la tienda de Mo: combate con el robot
 
 | Rival pequeño | Posición (x, y) | Aparición |
 | --- | --- | --- |
@@ -110,9 +111,10 @@ El mapa más ancho. La calle con tráfico organiza el espacio: estación a la iz
 
 1. Joris pide el billete junto a la estación
 2. Palabras de ciudad por la calle
-3. Lecciones con Fatima y Joris: direcciones y la hora
-4. Combate con la nube, que devuelve los trenes
-5. Capítulo 5: ayuntamiento, consulta y dragón de papel
+3. Cinco cajas de Fatima por toda la ciudad, siguiendo indicaciones
+4. Maletas y trenes con Joris, según la hora, y búsqueda contra el reloj
+5. Combate con la nube, que devuelve los trenes
+6. Capítulo 5: formularios y agenda en el ayuntamiento, pacientes en la consulta y dragón de papel
 
 | Rival pequeño | Posición (x, y) | Aparición |
 | --- | --- | --- |
@@ -130,9 +132,10 @@ Espacio abierto, sin calles que guíen. Los objetos están repartidos por la are
 **Recorrido**
 
 1. Sofie te lleva a la playa
-2. Palabras por la arena
-3. Bram, la hoguera y el pasado
-4. Combate con el cangrejo y última letra
+2. Palabras por la arena y lo que hace falta según el tiempo
+3. Tienda de Kiki, y la canción de Bram
+4. El pasado: quién hizo qué ayer, para encontrar la tarta
+5. Combate con el cangrejo y última letra
 
 | Rival pequeño | Posición (x, y) | Aparición |
 | --- | --- | --- |
@@ -144,7 +147,7 @@ Cada interior tiene dos planos con los mismos muebles, palabras y vecinos. El ve
 
 ### Tu casa
 
-Cocina, nevera, libro de recetas y espejo. Es el refugio: aquí no hay palabras que traducir ni rivales.
+Cocina, nevera, libro de recetas y espejo. Es el refugio: no hay rivales. Las únicas palabras son los muebles que le compres a Mo: planta, lámpara, reloj y televisor.
 
 200 × 250 píxeles
 
@@ -168,7 +171,7 @@ Una habitación por cada grupo de palabras: cocina arriba, salón en el centro, 
 
 ### El café de Sanne
 
-Bebidas y comidas a la vista. Compra de stroopwafels, café y una receta.
+Bebidas en la barra, comida en la encimera y dos mesas para los clientes de los turnos. Compra de stroopwafels, café y una receta.
 
 210 × 260 píxeles · Dentro: Sanne
 
@@ -176,7 +179,7 @@ Bebidas y comidas a la vista. Compra de stroopwafels, café y una receta.
 
 ### La tienda de Lotte
 
-Ropa expuesta alrededor del mostrador.
+Ropa expuesta alrededor del mostrador, y el maniquí del escaparate.
 
 210 × 250 píxeles · Dentro: Lotte
 
@@ -184,7 +187,7 @@ Ropa expuesta alrededor del mostrador.
 
 ### La tienda de Mo
 
-Alimentos y caja. Escenario de la historia del robot.
+Alimentos, caja y muebles para tu casa. Escenario de la historia del robot.
 
 210 × 250 píxeles · Dentro: Mo
 
@@ -253,4 +256,4 @@ Capítulo 7, enfoque colegas. Música, comida y luces.
 3. Poner una puerta en cada sentido.
 4. Si es un interior, añadir su plano apaisado en `interiores-anchos.js`, moviendo los muebles por grupos, y pasar `ancha.js`.
 5. Pasar `llega.js` y `anda3.js` para comprobar que se llega a todo.
-6. Regenerar el plano con `mapas.js`.
+6. Regenerar su plano con `node pruebas/planos.js docs/img/planos nombre-del-mapa`.
