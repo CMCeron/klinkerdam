@@ -9,13 +9,15 @@
   - **5, papeleo:** rellenar formularios de oído, atender a los pacientes de la doctora y apuntar las citas en la agenda.
   - **6, fiesta de la playa:** traer lo que pide el tiempo, completar la canción de Bram y averiguar qué hizo ayer cada uno.
   - **7, el final:** mudarte (contrato, arreglos y fianza), tu primer día (mensajes, papeles y tarta) o la fiesta (quién se queda, karaoke y una ronda), según el enfoque.
+- El capítulo 1 cambia sus dos exámenes por tres cosas que se hacen: devolver los letreros del pueblo a su sitio, poner las palabras en el dibujo de la clase y jugar al «veo, veo».
+- Los mensajes de la oficina tienen respuestas falsas creíbles: hay que entender lo que preguntan.
 - El capítulo 1 explica «ik ben, jij bent», con Kees.
 - Ninguna palabra se queda sin practicar: las que aún no se han usado salen primero en repasos y combates, y el capítulo 7 recoge las que queden.
 - Las palabras, la historia, los jefes y el repaso son los de antes. Las partidas guardadas siguen valiendo, también a mitad de capítulo.
 - Se ganan menos monedas (2 por paso y 10 por jefe), el final cuesta 50 y la historia pasa por las tiendas de Lotte, Fatima y Kiki.
 - Las compras de los capítulos 3, 4 y 6 ya no paran la historia: si no te llegan las monedas o sales sin comprar, se sigue adelante.
 - En pantallas pequeñas, los botones de los paneles quedan siempre a la vista.
-- Unas 316 grabaciones de voz nuevas.
+- Unas 335 grabaciones de voz nuevas.
 - Pruebas nuevas: `pruebas/capitulos.js`, y `pruebas/copia.js`, que hace una copia para probar capítulos sueltos. `bot.js` usa ahora `pruebas/jugador.js`, que sabe jugar todos los pasos.
 - Repaso entre capítulos: del 2 al 7, cada lección añade dos preguntas de capítulos anteriores, marcadas como «Repaso», y los jefes del 2 al 6 mezclan palabras de antes.
 - La primera búsqueda ya no enseña la respuesta en español: lleva un hueco, como las demás.

@@ -27,7 +27,7 @@ Klinkerdam, Winkelbeek, Spoordrecht y Duinzand son cuatro pueblos holandeses inv
 
 | Cap. | Qué pasa | Pista | Mensaje del desconocido |
 | --- | --- | --- | --- |
-| 1 | Truus te recibe y te da De Tolk. Kees abre el puente y Anna te examina, pero una gaviota se lleva tu diploma | La pista lleva a casa de Els | ¿Quién eres? |
+| 1 | Truus te recibe y te da De Tolk. Devuelves los letreros del pueblo para que Kees te deje cruzar y las palabras al dibujo de la clase de Anna, pero una gaviota se lleva tu diploma | La pista lleva a casa de Els | ¿Quién eres? |
 | 2 | Ayudas a preparar la cena de la familia de Els y vences a un monstruo de polvo bajo la cama | Un recibo del café de Sanne | Deja de buscar. Ya. |
 | 3 | Trabajas un día en Winkelbeek: el café de Sanne, la tienda de Mo y la de Lotte. Al final, la caja de la tienda de Mo se vuelve loca | Un billete de tren | Sé dónde estás. |
 | 4 | Repartes cajas y maletas por Spoordrecht, pero una nube impide que circulen los trenes | Un sobre del ayuntamiento | Llevo años hablando solo con este aparato. |

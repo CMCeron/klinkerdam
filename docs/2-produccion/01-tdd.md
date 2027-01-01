@@ -55,8 +55,9 @@ Son scripts clásicos, no módulos, para que el juego se abra con doble clic. To
 | Paso | Datos | Sistema |
 | --- | --- | --- |
 | `sirve`, `recado`, `viste` | `oficios.js` | `servir.js`, `recados.js` |
+| `tekening` | `EN_TEKENING`, en `arte/escenas-cerca.js` | `tekening.js` |
 | `lleva`, en el mapa | `LLEVA`, en `encargos.js` | `llevar.js` |
-| `foto`, `mesa`, `trenes`, `cura`, `agenda` | `PISTAS`, en `escuchar.js` | `senalar.js`, con los dibujos de `arte/escenas-cerca.js` |
+| `raadsel`, `foto`, `mesa`, `trenes`, `cura`, `agenda` | `PISTAS`, en `escuchar.js` | `senalar.js`, con los dibujos de `arte/escenas-cerca.js` |
 | `form`, `contract` | `FORMULARIOS`, en `papeleo.js` | `papeleo.js` |
 | `lied`, `karaoke` | `CANCIONES`, en `playa.js` | `fiesta.js` |
 | `ayer` | `playa.js` | `fiesta.js` |
@@ -153,6 +154,7 @@ Clave `klinkerdam1`. Se guarda tras cada acción, al cerrar la página y al camb
 | `v` | Versión del formato, ahora 2 |
 | `known` | Por palabra: nivel `s` (0 a 5) y última vez `t` |
 | `ch`, `step`, `find` | Capítulo, paso y encargo de la búsqueda |
+| `borden` | Dónde dejaste cada letrero del capítulo 1 |
 | `foco`, `hecho7`, `s7` | Enfoque, finales conseguidos y punto de cada capítulo 7 |
 | `mon`, `inv`, `ing`, `plat` | Monedas, objetos, ingredientes y platos |
 | `rec`, `own`, `letras`, `waf` | Recetas, compras, letras y stroopwafels |

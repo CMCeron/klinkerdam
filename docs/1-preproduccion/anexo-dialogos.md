@@ -76,6 +76,7 @@ Al terminar:
   - ✓ «Hoi Kees! Ik ben {n}.» (¡Hola, Kees! Soy {n}.)
   - ✗ «Hoi Kees! Jij bent {n}.» (¡Hola, Kees! Eres {n}.) Aviso: «Jij bent» es «tú eres». Para hablar de ti se dice «ik ben».
 - **Kees:** «Aangenaam, {n}!» (¡Mucho gusto, {n}!)
+- **Kees:** «Wil je naar de overkant? Dan moet je eerst de woorden kennen.» (¿Quieres ir al otro lado? Entonces primero tienes que saber las palabras.)
 
 **Ik ben, jij bent.** El verbo «zijn» es ser y también estar: *ik ben*, *jij bent*, *hij is*, *zij is*, *wij zijn*, *zij zijn*. Hay que decir siempre quién.
 
@@ -85,19 +86,27 @@ Al terminar:
 - Zij is de juf. (Ella es la maestra)
 - Wij zijn vrienden. (Somos amigos)
 
-### 6. Prueba con Kees
+### 6. Traducir palabras con Kees
 
-Si aún faltan palabras:
+Traducir las 12 palabras de este lado del canal.
 
-- **Kees:** «Wil je naar de overkant? Dan moet je eerst de woorden kennen.» (¿Quieres ir al otro lado? Entonces primero tienes que saber las palabras.)
-- **Kees:** «Je mist er nog een paar. Kom straks maar terug!» (Todavía te faltan algunas. ¡Vuelve luego!)
+### 7. Encargo en el mapa, con Kees
 
-Cuando ya las sabes:
+- **Kees:** «Ken je de woorden al? Wat fijn! Alle borden liggen hier door elkaar.» (¿Ya te sabes las palabras? ¡Qué bien! Aquí están todos los letreros revueltos.)
+- **Kees:** «Help je me ze terugzetten? Dan mag je over de brug.» (¿Me ayudas a ponerlos en su sitio? Entonces podrás cruzar el puente.)
+- **Eliges.** Acepta:
+  - ✓ «Ja, natuurlijk!» (¡Sí, claro!)
+  - ✗ «Nee, dank je.» (No, gracias.) Aviso: Así le dices que no.
 
-- **Kees:** «Wil je naar de overkant? Dan moet je eerst de woorden kennen.» (¿Quieres ir al otro lado? Entonces primero tienes que saber las palabras.)
-- **Kees:** «Zullen we het proberen?» (¿Lo intentamos?)
+Llevas cada letrero adonde te dicen, y allí se queda.
 
-Al terminar:
+- **Kees:** «Dit bord hoort bij de bank.» (Este letrero va junto al banco.)
+- **Kees:** «Deze hoort bij de hond. Hij is heel lief!» (Este va con el perro. ¡Es muy bueno!)
+- **Kees:** «Deze moet bij het water staan. Hier mag je niet zwemmen!» (Este tiene que estar junto al agua. ¡Aquí no se puede nadar!)
+- **Kees:** «Zet deze bij een bloem. Niet plukken, alsjeblieft!» (Pon este junto a una flor. ¡No las cojas, por favor!)
+- **Kees:** «Nu de lantaarn. Kies er maar een!» (Ahora, la farola. ¡Elige la que quieras!)
+- **Kees:** «Deze is voor een huis. Daar kun je logeren.» (Este es para una casa. Allí te puedes alojar.)
+- **Kees:** «En de laatste: die is voor de brug!» (Y el último: ¡es para el puente!)
 
 - **Kees:** «Goed zo! Loop maar door.» (¡Muy bien! Pasa, pasa.)
 - **Eliges.** Despídete:
@@ -105,7 +114,7 @@ Al terminar:
   - ✗ «Hallo!» (¡Hola!) Aviso: Eso es para saludar.
 - **Kees:** «Doei! Fijne dag nog!» (¡Adiós! ¡Que tengas un buen día!)
 
-### 7. Conversación con Noor
+### 8. Conversación con Noor
 
 - **Noor:** «Goedemorgen! Stukje kaas proeven?» (¡Buenos días! ¿Quieres probar un trocito de queso?)
 - **Eliges.** Salúdala:
@@ -114,11 +123,11 @@ Al terminar:
 - **Noor:** «Ik ben Noor. Ik sta hier elke dag op de markt.» (Soy Noor. Estoy aquí en el mercado todos los días.)
 - **Noor:** «Kijk rustig rond en kom straks even terug.» (Mira con calma y vuelve luego un momento.)
 
-### 8. Traducir palabras con Noor
+### 9. Traducir palabras con Noor
 
 Traducir hasta tener 8 palabras de la zona.
 
-### 9. Conversación con Noor
+### 10. Conversación con Noor
 
 - **Noor:** «Zeg het maar!» (¡Dime! ¿Qué te pongo?)
 - **Eliges.** Pide queso con educación:
@@ -126,7 +135,7 @@ Traducir hasta tener 8 palabras de la zona.
   - ✗ «Kaas! Nu!» (¡Queso! ¡Ya!) Aviso: Se entiende, pero suena muy mal.
 - **Noor:** «Alsjeblieft! Zeg, het is druk. Kun je me even helpen?» (¡Aquí tienes! Oye, hay mucha gente. ¿Me ayudas un momento?)
 
-### 10. Búsqueda de memoria
+### 11. Búsqueda de memoria
 
 - «Mag ik een stukje kaas?» (¿Me pones un trozo de ___?) Respuesta: **kaas**
 - «Ik wil graag een brood.» (Quisiera un ___.) Respuesta: **brood**
@@ -138,7 +147,7 @@ Al terminar:
 - **Noor:** «Bedankt! Hier, brood en kaas voor jou.» (¡Gracias! Toma, pan y queso para ti.)
 - **Noor:** «Ga je even bij Kees langs? Hij heeft honger.» (¿Te pasas un momento a ver a Kees? Tiene hambre.)
 
-### 11. Cocinar para un vecino con Kees
+### 12. Cocinar para un vecino con Kees
 
 - **Kees:** «Ik heb zo’n honger! Maar ik weet het woord niet meer…» (¡Tengo un hambre! Pero ya no me acuerdo de la palabra…)
 - **Kees:** «Het is warm, met brood en gesmolten kaas.» (Está caliente, y lleva pan y queso fundido.)
@@ -147,28 +156,42 @@ Al terminar:
 
 - **Kees:** «Heerlijk! Ga nu maar naar juf Anna, bij de school.» (¡Riquísimo! Ahora ve con la maestra Anna, junto a la escuela.)
 
-### 12. Prueba con Anna
+### 13. Traducir palabras con Anna
 
-Si aún faltan palabras:
+Traducir las 12 palabras del otro lado del canal.
 
-- **Anna:** «Hoi! Je mist nog een paar woorden aan deze kant. Kom je straks terug?» (¡Hola! Te faltan todavía algunas palabras de este lado. ¿Vuelves luego?)
-
-Cuando ya las sabes:
+### 14. El dibujo de la clase, con Anna
 
 - **Anna:** «Hoi! Welkom op school. Ik ben juf Anna.» (¡Hola! Te doy la bienvenida a la escuela. Soy la maestra Anna.)
-- **Anna:** «Ik heb een kleine toets voor je. Je kunt het, hoor!» (Tengo un pequeño examen para ti. ¡Seguro que puedes!)
+- **Anna:** «Kijk, deze tekening hangt altijd in de klas. Maar de woorden zijn weg!» (Mira, este dibujo siempre está colgado en la clase. ¡Pero las palabras han desaparecido!)
+- **Anna:** «Hang jij ze weer op?» (¿Las vuelves a colgar tú?)
 
-Al terminar:
+Cada tarjeta se oye y se pone sobre lo que nombra: *molen*, *school*, *koe*, *schaap*, *boot*, *tulp*, *melk* y *ei*.
 
-- **Anna:** «Geslaagd! Hier is je diploma… Hé!» (¡Has aprobado! Aquí tienes tu diploma… ¡Eh!)
+- **Anna:** «Prachtig! Alle woorden hangen weer op hun plek.» (¡Precioso! Todas las palabras vuelven a estar en su sitio.)
 
-### 13. Combate con Anna
+### 15. Veo, veo, con Anna
+
+- **Anna:** «Nu een spelletje: ik zie, ik zie wat jij niet ziet!» (Ahora, un juego: ¡veo, veo!)
+
+Anna dice lo que ve y lo señalas en el mismo dibujo.
+
+- **Anna:** «Ik zie een dier. Het geeft melk.» (Veo un animal. Da leche.)
+- **Anna:** «Ik zie iets op het water, maar het is geen eend.» (Veo algo en el agua, pero no es un pato.)
+- **Anna:** «Ik zie een dier, maar het is geen koe.» (Veo un animal, pero no es una vaca.)
+- **Anna:** «Ik zie iets geels. Het is een bloem!» (Veo algo amarillo. ¡Es una flor!)
+- **Anna:** «Ik zie iets heel groots, maar het is geen school.» (Veo algo muy grande, pero no es una escuela.)
+- **Anna:** «Ik zie iets kleins, naast de melk.» (Veo algo pequeño, al lado de la leche.)
+
+- **Anna:** «Wat goed! Hier is je diploma… Hé!» (¡Muy bien! Aquí tienes tu diploma… ¡Eh!)
+
+### 16. Combate con Anna
 
 - **Anna:** «O nee, die meeuw heeft je diploma!» (¡Ay, no! ¡Esa gaviota tiene tu diploma!)
 - **Anna:** «Kom op, je kunt het!» (¡Vamos, tú puedes!)
 - **de meeuw** (la gaviota, 7 de vida): «Dat is van mij!» (¡Eso es mío!)
 
-### 14. Fin del capítulo
+### 17. Fin del capítulo
 
 Alguien está robando las palabras del pueblo. La pista lleva a casa de Els.
 
@@ -980,24 +1003,24 @@ Lees cada mensaje y eliges la respuesta que encaja.
 
 - **De heer De Wit:** «Wanneer begint het project?» (¿Cuándo empieza el proyecto?)
   - ✓ «Het project begint maandag.» (El proyecto empieza el lunes.)
-  - ✗ «Het project is in de lift.» (El proyecto está en el ascensor.)
-  - ✗ «Het project heet Karin.» (El proyecto se llama Karin.)
+  - ✗ «Het project eindigt vrijdag.» (El proyecto termina el viernes.)
+  - ✗ «Het project duurt drie weken.» (El proyecto dura tres semanas.)
 - **Fatima:** «Ik heb een vraag: hoe laat eindigt de vergadering?» (Tengo una pregunta: ¿a qué hora termina la reunión?)
   - ✓ «Om half vier.» (A las tres y media.)
-  - ✗ «Met melk, graag.» (Con leche, por favor.)
-  - ✗ «Naast de printer.» (Al lado de la impresora.)
+  - ✗ «Die begint om half drie.» (Empieza a las dos y media.)
+  - ✗ «Die is op maandag.» (Es el lunes.)
 - **Sem:** «De klant zoekt een nieuwe naam. Heb jij een idee?» (El cliente busca un nombre nuevo. ¿Tienes alguna idea?)
   - ✓ «Ja, ik heb een goed idee!» (¡Sí, tengo una buena idea!)
-  - ✗ «Ja, ik heb een oude muis!» (¡Sí, tengo un ratón viejo!)
-  - ✗ «Nee, ik ben geen klant.» (No, yo no soy cliente.)
+  - ✗ «Ja, ik heb een nieuwe klant!» (¡Sí, tengo un cliente nuevo!)
+  - ✗ «Ja, ik ken zijn naam.» (Sí, sé cómo se llama.)
 - **Karin:** «De klant wacht al drie dagen op een antwoord!» (¡El cliente lleva tres días esperando una respuesta!)
   - ✓ «Sorry! Ik bel hem nu.» (¡Perdón! Lo llamo ahora mismo.)
-  - ✗ «Lekker! Met kaas, graag.» (¡Qué rico! Con queso, por favor.)
-  - ✗ «Ja, drie dagen is snel.» (Sí, tres días es rápido.)
+  - ✗ «Sorry! Ik heb geen vraag.» (¡Perdón! No tengo ninguna pregunta.)
+  - ✗ «Goed! Ik bel hem volgende week.» (¡Bien! Lo llamo la semana que viene.)
 - **Karin:** «Wat staat er vandaag op de planning?» (¿Qué hay hoy en la planificación?)
   - ✓ «Eerst de vergadering, dan het project.» (Primero la reunión y luego el proyecto.)
-  - ✗ «Een kop koffie en een koekje.» (Una taza de café y una galleta.)
-  - ✗ «Gisteren, om negen uur.» (Ayer, a las nueve.)
+  - ✗ «Gisteren was er een vergadering.» (Ayer hubo una reunión.)
+  - ✗ «Morgen begint het project.» (Mañana empieza el proyecto.)
 
 - **Karin:** «Snel en duidelijk. Zo zie ik het graag!» (Rápido y claro. ¡Así me gusta!)
 

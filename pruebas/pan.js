@@ -10,5 +10,5 @@ await ev(()=>{duelo=null;combate('dief',{jefe:1})});await p.click('#ok');await p
 await ev(()=>{duelo=null;$('arena').hidden=true;cierra();carga('els');combate('stof',{jefe:1})});await sh();await ev(()=>{duelo=null;$('arena').hidden=true;cierra();dialog('sanne',CH[3].steps[0].d)});await sh();
 await ev(()=>{cierra();st.ch=4;carga('duinzand');combate('krab',{})});await sh();await ev(()=>{duelo=null;$('arena').hidden=true;cierra();carga('spoordrecht',300,230);combate('duif',{})});await sh();
 await ev(()=>{duelo=null;$('arena').hidden=true;cierra();carga('cafe')});await sh();await ev(()=>{carga('spoordrecht',300,230);st.own=['bici'];st.bici='#2f74d0';me.dir=2;st.step=3;busy=false;hud()});await sh();
-await ev(()=>{st.ch=1;st.step=13;finCapitulo()});await sh();
+await ev(()=>{st.ch=1;st.step=16;finCapitulo()});await sh();
 await b.close()})()

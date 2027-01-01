@@ -1,7 +1,7 @@
 // Mapa actual: qué hay, por dónde se pasa y cómo se llega
 let mapa=null,mk_='',O=[],NP=[],RV=[],fondo=null,mW=480,mH=704,camX=0,camY=0;const FON={};
 const me={x:100,y:200,dir:0,t:0};let path=null,want=null,nW=null,nA=null,started=false,busy=true,fallos=0,scan=null;
-const abierto=()=>st.ch>1||st.step>=6,entre=(a,b)=>st.ch>=(a||0)&&st.ch<=(b||99);
+const abierto=()=>st.ch>1||st.step>=7,entre=(a,b)=>st.ch>=(a||0)&&st.ch<=(b||99);
 const abierta=d=>{if(d.salida)return 1;if(d.door=='winkelbeek'&&st.ch<3)return 0;if(d.ch&&st.ch<d.ch)return 0;if(d.foco&&d.foco!=st.foco&&!st.hecho7[d.foco])return 0;return 1};
 // Los interiores tienen dos planos: el vertical y, si la pantalla es ancha, el apaisado
 const plano=k=>apaisada()&&MAPA[k].ancho||MAPA[k];
@@ -12,7 +12,7 @@ function carga(k,x,y){guion=[];mapa=plano(k);mk_=k;if(started)st.map=k;path=want
   NP=Object.entries(mapa.npc||{}).filter(([,a])=>entre(a[2],a[3])).map(([n,a])=>({npc:n,x:a[0],y:a[1],hx:a[0],hy:a[1],fijo:a[4],dir:0,t:0,esp:2+Math.random()*4,fw:10,fh:5}));
   RV=Object.entries(mapa.riv||{}).filter(([e,a])=>rivalActivo(e,a)).map(([e,a])=>({riv:e,x:a[0],y:a[1],hx:a[0],hy:a[1],dir:1,t:0,esp:1,fw:12,fh:5}));
   sientaClientes();colocaEncargo();me.x=x??mapa.x;me.y=y??mapa.y;if(solid(me.x,me.y)){me.x=mapa.x;me.y=mapa.y}camara();musica(mapa.musica)}
-const rivalActivo=(e,a)=>{if((st.rv?.[e]||0)>Date.now()-9e4&&!(e=='gans'&&st.ganso))return 0;if(e=='gans')return st.ch>1||st.step>=10;if(e=='spin')return st.ch>=2;return entre(a[2],a[3])};
+const rivalActivo=(e,a)=>{if((st.rv?.[e]||0)>Date.now()-9e4&&!(e=='gans'&&st.ganso))return 0;if(e=='gans')return st.ch>1||st.step>=11;if(e=='spin')return st.ch>=2;return entre(a[2],a[3])};
 const rect=o=>[o.x-o.fw/2,(o.sobre||o.y)-o.fh,o.x+o.fw/2,o.sobre||o.y];
 function solid(x,y){for(const dx of[-4,4])for(const dy of[-3,0]){const X=x+dx,Y=y+dy;
     if(mapa.in){if(X<7||X>mW-7||Y<65||Y>mH-1)return 1;continue}

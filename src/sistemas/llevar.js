@@ -7,7 +7,7 @@ const dibujoCarga=w=>w=='caja'?S.doos:M[w]||S[w];   // en el mapa, la comida de 
 
 // Se llama al cargar cualquier mapa: pone cada cosa donde está ahora
 function colocaEncargo(){
-  invitados();const E=encargoDe();if(!E||mk_!=E.mapa)return;const V=st.lleva;
+  invitados();if(mk_=='klinkerdam')st.borden.forEach(([x,y])=>O.push({w:'',img:S.bordje,x,y,fw:0,fh:0}));const E=encargoDe();if(!E||mk_!=E.mapa)return;const V=st.lleva;
   if(E.modo=='trae'){const s=NP.find(n=>n.npc==paso().n);O=O.filter(o=>o.w!=V.c&&!V.h.some(i=>E.cosas[i].w==o.w));if(!s.fijo)V.h.forEach((i,j)=>O.push({w:'',img:dibujoCarga(E.cosas[i].w),x:s.hx-44+j*22,y:s.hy-16,fw:0,fh:0}));return}
   if(E.modo!='coloca')return;O=O.filter(o=>!E.cosas.some(c=>c.w==o.w));
   const sitio=w=>O.find(o=>o.w==w&&o.cosa==null);
@@ -36,6 +36,7 @@ function recoge(o){
 function suelta(o){
   const E=encargoDe(),V=st.lleva,c=pendiente(E);path=want=null;
   if(o.w!=c.a||c.ax&&Math.abs(o.x-c.ax)>20){V.mal++;bad();say('Dat is '+full(o.w));toast(TXT.llevar.noAqui(W[o.w][2]));return hud()}
+  if(E.queda)st.borden.push([Math.round(me.x),Math.round(me.y)-2]);
   entregaCosa(E,c);recarga();toast(acabado_(E)&&E.modo=='reparte'?TXT.llevar.vuelve(N[paso().n].n):TXT.llevar.entregado);
   if(E.modo=='coloca'&&acabado_(E))return terminaEncargo();
   if(E.modo=='reparte'&&!acabado_(E))muestraPedido(paso().n,pendiente(E).d,hud,TXT.comun.seguir);

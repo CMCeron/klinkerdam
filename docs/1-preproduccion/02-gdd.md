@@ -63,12 +63,13 @@ Un vecino pide algo, por ejemplo «Waar is de kat?», y lo señalas en el mapa. 
 
 Solo la del capítulo 4 va contra el reloj: 75 segundos para llegar al tren. Si se acaban no se pierde nada; cambia lo que te dicen.
 
-### Juegos de los capítulos 2 a 7
+### Juegos de los capítulos
 
 Las palabras se enseñan con fichas y se practican haciendo algo con ellas, en vez de con un examen. Todo se entiende escuchando: la traducción deja en blanco justo lo que hay que descubrir.
 
 | Cap. | Situación | Qué se hace |
 | --- | --- | --- |
+| 1 | El pueblo sin palabras | Devolver los letreros a su sitio, poner las palabras en el dibujo de la clase y jugar al «veo, veo» |
 | 2 | Cena familiar | Señalar en la foto, poner cada cosa en su sitio, cocinar con Daan y repartir las tortitas |
 | 3 | Día de trabajo | Servir en el café en dos turnos, hornear la tarta, pasarle cosas a Mo, comprar sin pasarse de cien euros y vestir un maniquí |
 | 4 | Llegar a tiempo | Repartir cajas con indicaciones, poner maletas en su tren según la hora y correr al andén |
@@ -162,7 +163,7 @@ Una sola moneda, sin dinero real.
 | Rival importante / pequeño | +10 / +5 |
 | Plato entregado a quien lo pidió | +10 |
 | Reto del día | +10 |
-| Prueba de un vecino, reto o misión del mercado | +5 |
+| Reto o misión del mercado | +5 |
 | Cada paso de la historia que se completa | +2 |
 | Cliente atendido en el café, sin fallos / con alguno | +2 / +1 |
 | La tarta para Sanne | +5 |
@@ -182,7 +183,7 @@ Una sola moneda, sin dinero real.
 
 Comprar también enseña: el precio se oye en neerlandés y hay que pagar la cantidad correcta. En las seis tiendas se pide cada cosa con su frase y se paga moneda a moneda, mientras se oye la cuenta.
 
-**Equilibrio observado:** tres partidas automáticas, con un 85 % de aciertos, acabaron con 125 a 130 monedas después de comprar lo que pide la historia y de pagar el final. Antes eran unas 185. Comprar todo lo que se vende una sola vez cuesta 146. Falta confirmarlo con jugadores.
+**Equilibrio observado:** tres partidas automáticas, con un 85 % de aciertos, acabaron con 115 a 123 monedas después de comprar lo que pide la historia y de pagar el final. Antes eran unas 185. Comprar todo lo que se vende una sola vez cuesta 146. Falta confirmarlo con jugadores.
 
 ## Cocina
 
@@ -247,7 +248,7 @@ Título · creación del personaje · mapa con objetivo arriba y botones abajo �
 - **Nivel por palabra:** de 0 a 5. Sube con cada acierto y baja con cada fallo.
 - **Olvido:** una palabra está a punto de olvidarse cuando pasan más de 0,7 × 2^nivel días sin verla. Con nivel 0 son unas 17 horas; con nivel 5, unos 22 días. El repaso empieza por esas.
 - **Repaso entre capítulos:** del 2 al 7, cada lección añade dos preguntas de capítulos anteriores, marcadas como «Repaso». En los jefes del 2 al 6, hasta la mitad de las palabras son de antes. Siempre salen primero las que aún no se han usado y las que más falta hace repasar. El capítulo 7 recoge todas las que queden sin usar: las 258 palabras de una partida se practican al menos una vez.
-- En las pruebas de los vecinos, las preguntas falladas vuelven al final hasta acertarlas.
+- En las lecciones, las preguntas falladas vuelven al final hasta acertarlas.
 
 La lista completa está en el [anexo de vocabulario](../2-produccion/anexo-vocabulario.md).
 

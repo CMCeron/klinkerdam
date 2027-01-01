@@ -5,6 +5,16 @@ const imagen=(o,s,x,y,w=s.width,h=s.height)=>{o.g.imageSmoothingEnabled=false;o.
 // Letras de verdad, no de píxeles: se leen igual en cualquier tamaño
 const letrero_=(o,t,x,y,k=INK,tam=12)=>{o.g.fillStyle=k;o.g.font=`800 ${tam}px Nunito, sans-serif`;o.g.textAlign='center';o.g.fillText(t,x,y)};
 
+// ---------- El dibujo de la clase ----------
+// Cada cosa: zona que se toca y, dentro, dónde va el dibujo [x, y, ancho, alto]
+const EN_TEKENING={molen:[[6,2,88,92],[10,2,80,91]],school:[[126,4,108,92],[130,8,100,87]],koe:[[84,94,56,42],[88,96,48,36]],schaap:[[142,98,56,38],[152,102,36,28]],boot:[[10,134,84,50],[18,134,66,44]],tulp:[[98,138,40,46],[106,140,24,36]],melk:[[146,136,42,48],[156,138,20,30]],ei:[[190,136,42,48],[200,144,20,24]]};
+const TEKENING={w:240,h:190,zonas:()=>Object.fromEntries(Object.entries(EN_TEKENING).map(([k,a])=>[k,a[0]])),
+ pinta(o){o.r(0,0,240,190,'#cdeaf6');for(const[x,y]of[[104,16],[112,34],[222,10]]){o.e(x,y,10,4,'#ffffff');o.e(x+7,y-3,7,4,'#ffffff')}
+  o.r(0,82,240,108,'#8fd06a');for(let i=0;i<70;i++)o.r(hsh(i,3)*240,84+hsh(i,8)*104,2,1,i%2?'#77bb54':'#a8e082');
+  o.e(44,174,64,26,'#8a5433');o.e(44,175,62,25,'#57b4de');for(let i=0;i<9;i++)o.r(6+hsh(i,5)*80,162+hsh(i,6)*24,8,1,'#9ad8f0');
+  o.r(144,166,90,6,'#b2733f');o.r(144,166,90,2,'#d99a5c');o.r(150,172,5,18,'#8a5433');o.r(223,172,5,18,'#8a5433');
+  for(const k in EN_TEKENING)imagen(o,I[k],...EN_TEKENING[k][1])}};
+
 // ---------- La foto de la familia ----------
 const EN_FOTO=['piet','truus','henk','els','daan','lisa'];
 const FOTO={w:240,h:184,zonas:()=>celdas(EN_FOTO,3,12,10,72,82),

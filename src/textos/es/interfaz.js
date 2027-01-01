@@ -22,10 +22,10 @@ salir:'Sal a la calle por la puerta de abajo',ganso:'Busca al ganso entre los pu
 terminada:'Has terminado la historia. Quedan retos, recetas y otros enfoques',bien:'¡Muy bien!',
 habla:quien=>`Habla con ${quien}`,bici:'Acércate a la bicicleta y pulsa Traducir',
 pueblo:'Traduce cosas del pueblo',canal:'Traduce cosas de este lado del canal',nuevas:donde=>'Traduce cosas nuevas'+(donde?': '+donde:''),
-busca:que=>`Busca: ${que}`,quedan:s=>s?`Te quedan ${s} segundos.`:'Se ha hecho tarde, pero sigue.',faltan:quien=>`Traduce las que te faltan y ve a hablar con ${quien}`,
+busca:que=>`Busca: ${que}`,quedan:s=>s?`Te quedan ${s} segundos.`:'Se ha hecho tarde, pero sigue.',
 lleva:quien=>`Lleva la comida a ${quien}`,cocina:falta=>'Cocínala en tu casa'+(falta.length?'. Te falta: '+falta.join(', '):'')},
 avisos:{
-palabras:(n,quien)=>`¡${n} palabras! Sigue con ${quien}.`,todas:quien=>`Ya las conoces todas. Habla con ${quien}.`,
+palabras:(n,quien)=>`¡${n} palabras! Sigue con ${quien}.`,
 buscaLoPedido:'Busca lo que te han pedido. Mira arriba si no te acuerdas.',
 sinTolk:'No sabes cómo se llama esto. Todavía no tienes traductor.',acercateBusca:'Acércate a lo que buscas.',acercate:'Acércate más a algo para traducirlo.',
 sinVoz:'No se ha podido cargar esta voz. Comprueba la conexión y prueba otra vez.',
@@ -71,11 +71,12 @@ elige:'Elige un color y toca la prenda.',antesColor:'Elige primero un color.',to
 llevar:{
 manosLlenas:'Ya llevas algo. Déjalo primero en su sitio.',noAqui:que=>`Aquí no va: esto es ${que}. Mira arriba lo que te han dicho.`,entregado:'¡En su sitio!',vuelve:quien=>`¡Listo! Vuelve con ${quien}`,
 faltan:n=>n==1?'Queda una cosa fuera de su sitio':`Quedan ${n} cosas fuera de su sitio`,llevas:(que,quien)=>`Llevas ${que}. Habla con ${quien}`},
+tekening:{ayuda:'Elige una palabra y toca en el dibujo lo que nombra.',no:'Ahí va otra palabra.',lista:'¡El dibujo ya tiene todas sus palabras!'},
 // Entender una frase y señalar en un dibujo
 senalar:{
 sitio:n=>`Sitio ${n}`,
-ayuda:{foto:'Toca en la foto a la persona de la que habla.',mesa:'Toca la tortita que pide.',trenes:'Toca el tren de su maleta. En el reloj, la aguja roja marca la hora.',cura:'Coge lo que necesita y toca dónde le duele.',agenda:'Toca el día que le viene bien.'},
-no:{foto:'No es esa persona.',mesa:'Esa no es la que ha pedido.',trenes:'Ese no es su tren.',cura:'Ahí no le duele.',agenda:'Ese día no le viene bien.'},
+ayuda:{raadsel:'Toca en el dibujo lo que ve Anna.',foto:'Toca en la foto a la persona de la que habla.',mesa:'Toca la tortita que pide.',trenes:'Toca el tren de su maleta. En el reloj, la aguja roja marca la hora.',cura:'Coge lo que necesita y toca dónde le duele.',agenda:'Toca el día que le viene bien.'},
+no:{raadsel:'No es eso lo que ve.',foto:'No es esa persona.',mesa:'Esa no es la que ha pedido.',trenes:'Ese no es su tren.',cura:'Ahí no le duele.',agenda:'Ese día no le viene bien.'},
 pista:(nl,es)=>`Pista: <b lang="nl">${nl}</b> es ${es}.`,ayudaMano:'Ahora toca dónde le duele.',antesMano:'Primero coge algo de la bandeja.',noMano:'El sitio es ese, pero ha pedido otra cosa.'},
 papeleo:{ayuda:'Escucha todo lo que dice, toca una casilla y elige el dato.',repasa:'Repasa las casillas en rojo.',entregar:'Entregar',mas:(n,total)=>`¿Qué más? (${n} de ${total})`},
 cancion:{estrofa:(n,total)=>`Estrofa ${n} de ${total}`,oir:n=>`Oír el verso ${n}`,ayuda:'Toca un verso para oírlo y pon las palabras que faltan, en orden.',cantar:'¡A cantar!',todos:'¡Todos a cantar!',no:'Hay una palabra que no encaja. Escucha el verso otra vez.',pista:(nl,es)=>`Pista: aquí va <b lang="nl">${nl}</b>, ${es}.`},

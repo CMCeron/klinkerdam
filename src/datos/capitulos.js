@@ -9,7 +9,14 @@ estas=(n,en,w)=>({t:'words',n,en,w,z:String(W[w[0]][6]),k:w.length}),fichas=(n,z
 // lleva: encargo en el mapa (datos/encargos.js); juega: un juego de JUEGOS, en un panel
 compra=(n,ids,d,after,luego)=>({t:'compra',n,ids,d,after,luego}),lleva=(n,k,d,after)=>({t:'lleva',n,k,d,after}),juega=(t,n,d,after)=>({t,n,d,after}),fin={t:'end'};
 const CH={
-1:{steps:[hab('truus',...D.hola),pal(0,6,'truus'),hab('truus',...D.gracias),{t:'find',l:pide(FIND1),end:['truus',T('Heel goed! Ga nu maar naar Kees, bij de brug.')]},gra('kees',1,...D.kees),{t:'quiz',n:'kees',z:[0],k:8,need:0,d:[...D.puente,...D.prueba],early:[...D.puente,...D.faltan],after:D.cruza},hab('noor',...D.mercado),pal(1,8,'noor'),hab('noor',...D.pedir),{t:'find',l:pide(FIND2),end:['noor',T('Bedankt! Hier, brood en kaas voor jou.'),T('Ga je even bij Kees langs? Hij heeft honger.')],da:['brood','kaas']},{t:'dish',n:'kees',r:'tosti',end:T('Heerlijk! Ga nu maar naar juf Anna, bij de school.')},{t:'quiz',n:'anna',z:[0,1],k:12,need:1,d:D.escuela,early:[T('Hoi! Je mist nog een paar woorden aan deze kant. Kom je straks terug?')],after:[T('Geslaagd! Hier is je diploma… Hé!')]},jefe('anna','meeuw',[T('O nee, die meeuw heeft je diploma!'),T('Kom op, je kunt het!')],[0,1]),fin]},
+1:{steps:[
+ hab('truus',...D.hola),pal(0,6,'truus'),hab('truus',...D.gracias),{t:'find',l:pide(FIND1),end:['truus',T('Heel goed! Ga nu maar naar Kees, bij de brug.')]},
+ gra('kees',1,...D.kees),pal(0,12,'kees'),lleva('kees','borden',D.borden,D.cruza),
+ hab('noor',...D.mercado),pal(1,8,'noor'),hab('noor',...D.pedir),{t:'find',l:pide(FIND2),end:['noor',T('Bedankt! Hier, brood en kaas voor jou.'),T('Ga je even bij Kees langs? Hij heeft honger.')],da:['brood','kaas']},
+ {t:'dish',n:'kees',r:'tosti',end:T('Heerlijk! Ga nu maar naar juf Anna, bij de school.')},
+ pal(1,12,'anna'),juega('tekening','anna',D.escuela,[T('Prachtig! Alle woorden hangen weer op hun plek.')]),
+ juega('raadsel','anna',[T('Nu een spelletje: ik zie, ik zie wat jij niet ziet!')],[T('Wat goed! Hier is je diploma… Hé!')]),
+ jefe('anna','meeuw',[T('O nee, die meeuw heeft je diploma!'),T('Kom op, je kunt het!')],[0,1]),fin]},
 2:{steps:[
  hab('els',T('Hoi, kom binnen! Ik ben Els, de dochter van Truus.'),Q('Wat een mooi huis!','Wat een klein huis!'),T('Dank je! Kijk maar rond. Doe of je thuis bent.'),T('Vanavond komt de hele familie eten. Blijf je ook?')),pal('2',8,'els'),
  fichas('els','2a',T('Kijk, een foto van mijn familie. Zal ik ze even voorstellen?')),
@@ -92,4 +99,4 @@ colegas:{steps:fin7('jip','colegas',[T('Hé, daar ben je! Kom binnen! Ik ben Jip
 // Título, de qué va y pista final de cada capítulo
 for(const[L,p]of[[CH,''],[CH7,'7']])for(const k in L)[L[k].name,L[k].sub,L[k].clue]=TXT.capitulos[p+k];
 // Versión de los pasos. Si cambian los de un capítulo, sube PLAN y di en MUDANZA a qué paso va cada uno de los antiguos: {versión: {capítulo: [paso nuevo de cada paso viejo]}}
-const PLAN=3,MUDANZA={3:{1:[0,1,2,3,4,6,7,8,9,10,11,12,13],7:[0,1,3,4,7,8,9]},2:{2:[0,1,2,3,5,6,7,8,9,12,13],3:[0,1,2,4,4,4,5,11,12,16,17],4:[0,1,2,3,5,7,8,9,10,12,13],5:[0,1,2,3,4,7,9,10,11,13,14],6:[0,1,2,3,5,7,8,9,10,12,13]}};
+const PLAN=4,MUDANZA={4:{1:[0,1,2,3,4,5,7,8,9,10,11,12,15,16]},3:{1:[0,1,2,3,4,6,7,8,9,10,11,12,13],7:[0,1,3,4,7,8,9]},2:{2:[0,1,2,3,5,6,7,8,9,12,13],3:[0,1,2,4,4,4,5,11,12,16,17],4:[0,1,2,3,5,7,8,9,10,12,13],5:[0,1,2,3,4,7,9,10,11,13,14],6:[0,1,2,3,5,7,8,9,10,12,13]}};

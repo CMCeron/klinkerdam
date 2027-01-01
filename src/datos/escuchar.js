@@ -1,6 +1,14 @@
 // Frases que hay que entender para señalar algo en un dibujo. Las juega sistemas/senalar.js.
 // q: quién habla; d: lo que dice; r: lo que hay que señalar; u: lo que hay que coger antes; v: palabras que se practican.
 const PISTAS={
+// Capítulo 1: «veo, veo» con el dibujo de la clase. La primera palabra de v es la que da la pista
+raadsel:[
+ {q:'anna',d:T('Ik zie een dier. Het geeft melk.'),r:'koe',v:['melk','koe']},
+ {q:'anna',d:T('Ik zie iets op het water, maar het is geen eend.'),r:'boot',v:['water','boot']},
+ {q:'anna',d:T('Ik zie een dier, maar het is geen koe.'),r:'schaap',v:['koe','schaap']},
+ {q:'anna',d:T('Ik zie iets geels. Het is een bloem!'),r:'tulp',v:['bloem','tulp']},
+ {q:'anna',d:T('Ik zie iets heel groots, maar het is geen school.'),r:'molen',v:['school','molen']},
+ {q:'anna',d:T('Ik zie iets kleins, naast de melk.'),r:'ei',v:['melk','ei']}],
 // Capítulo 2: la foto de la familia. Primero habla Els y después Daan: la misma persona cambia de nombre
 foto:[
  {q:'els',d:T('Mijn moeder kookt heel goed.'),r:'truus',v:['moeder']},
