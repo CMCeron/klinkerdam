@@ -12,7 +12,7 @@ Llegas a un pueblo holandés la noche en que alguien roba todas sus palabras, y 
 
 Recorres cuatro pueblos sin saber ni una palabra de neerlandés. Nada lleva el nombre puesto: te acercas a las cosas y las traduces con De Tolk, un aparato que te dan al empezar. Los vecinos te hablan solo en neerlandés, los combates se ganan acertando preguntas y cada palabra recuperada te acerca al ladrón.
 
-El idioma es la mecánica del juego: sirve para pagar en la tienda, seguir una receta, preguntar por el gato y vencer a una gaviota.
+El idioma es la mecánica del juego: sirve para atender un café, pagar en la tienda, seguir una receta, coger el tren a tiempo y vencer a una gaviota.
 
 ## Ficha
 
@@ -36,7 +36,7 @@ El contenido es apto para todos los públicos a juicio propio. No tiene clasific
 
 ## Por qué destaca
 
-1. **El idioma es el juego.** No hay ejercicios entre partidas: explorar, comprar, cocinar y combatir ya son practicar.
+1. **El idioma es el juego.** No hay ejercicios entre partidas: explorar, ayudar a los vecinos, comprar, cocinar y combatir ya son practicar.
 2. **Nadie te habla en español.** Los vecinos solo hablan neerlandés natural. La traducción la pone un aparato que forma parte de la historia.
 3. **Hecho para hispanohablantes.** Pronunciación escrita al estilo español, gramática explicada en español y *de* y *het* con color propio en todo el juego.
 4. **Tres motivos, tres finales.** Eliges vivir allí, trabajar o hacer colegas, y cambian las palabras, las charlas y el último capítulo.
@@ -44,7 +44,7 @@ El contenido es apto para todos los públicos a juicio propio. No tiene clasific
 
 ## El juego en cifras
 
-| 4 pueblos | 13 interiores | 22 vecinos | 13 rivales | 340 palabras | 9 recetas | 5 retos | 1.553 grabaciones de voz |
+| 4 pueblos | 13 interiores | 22 vecinos | 13 rivales | 340 palabras | 9 recetas | 5 retos | 2.061 grabaciones de voz |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 
 En una partida completa se ven 258 palabras: 217 comunes y 41 del enfoque elegido.

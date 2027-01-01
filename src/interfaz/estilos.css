@@ -149,3 +149,59 @@ button:disabled:not(.good):not(.bad){opacity:.5}
 .hueco_{display:inline-block;width:3.2em;border-bottom:3px solid #1f8f8a;height:.8em}.gesto{margin:12px 0 0;font-size:17px;font-style:italic;color:#5a4a63}.nl.med{font-size:22px;margin-top:8px}.fb .trad{margin:0}.gl:empty{display:none}
 .top.say+.ask,.trad+.ask{margin-top:12px}#sheetIn .trad .es{margin:2px 0 0}.trad+.es,.trad+.opts,.trad+.lista{margin-top:12px}
 #busto{position:fixed;z-index:5;image-rendering:pixelated;pointer-events:none}#busto[hidden]{display:none}.conbusto .say .pic{display:none}
+/* cocina */
+#fogon{position:fixed;inset:0;z-index:4;background:#f4f8fb;display:flex;flex-direction:column}
+#fogon header{display:flex;align-items:center;gap:12px;padding:10px 12px 0;width:min(640px,100%);margin:0 auto}#fogon .pasos{flex:1;margin:0;gap:6px}#fogon header button{font-weight:800}
+#fcarta{display:flex;align-items:center;gap:12px;padding:10px 14px 12px;width:min(640px,100%);margin:0 auto}#fcarta>div{flex:1}#fcarta .nl{font-size:27px;text-wrap:balance}#fcarta .es{min-height:24px}#fcarta .si{color:#14665f;font-weight:800}
+#hear canvas{width:36px;height:30px;image-rendering:pixelated;display:block}#fcarta #hear{flex:none;padding:6px 10px;min-height:52px}
+#fmesa{position:relative;flex:1;overflow:hidden;border-block:4px solid var(--ink)}#fmesa>canvas{display:block;image-rendering:pixelated;touch-action:none;outline:0;cursor:grab}#fmesa>canvas:active{cursor:grabbing}
+#fops{position:absolute;inset:0;margin:auto;width:min(360px,calc(100% - 32px));height:fit-content;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+#fops button{height:min(136px,20vh);padding:10px;background:#fffaf0;border-radius:12px;box-shadow:0 6px 0 var(--ink)}#fops button:active{box-shadow:0 2px 0 var(--ink)}#fops canvas{width:100%;height:100%;object-fit:contain;image-rendering:pixelated;display:block}#fops button:disabled{background:#ffd0c4;opacity:.6}
+#fnota{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none}
+.sello{background:#fff;border:4px solid var(--ink);border-radius:14px;box-shadow:0 6px 0 var(--ink);padding:12px 22px 14px;text-align:center;animation:sello .3s}.sello b{display:block;font:800 32px/1.1 var(--w);color:var(--de)}.sello>span{display:block;font-weight:800}.sello.n3{background:#fff3c4}
+.sello .estr{margin-top:6px}.estr canvas{width:42px;height:40px;image-rendering:pixelated;margin:0 2px;vertical-align:middle}.it .estr canvas{width:21px;height:20px;margin:0}
+.sello.fin{align-self:start;margin-top:14px;font-size:18px}.sello.fin .estr{margin:0 0 4px}
+#fogon footer{padding:10px 14px 16px;width:min(640px,100%);margin:0 auto}#fayuda{margin:0 0 8px;min-height:46px;font-weight:800;text-align:center;display:grid;place-content:center}#fogon footer .bar{margin:0}#fogon footer .go{width:100%;min-height:54px}
+@keyframes sello{0%{transform:scale(1.5) rotate(-5deg);opacity:0}}
+@media(max-height:640px){#fcarta{padding-block:6px}#fcarta .nl{font-size:22px}#fayuda{min-height:24px;margin-bottom:5px}#fogon footer{padding-block:6px 10px}}
+@media(prefers-reduced-motion:reduce){.sello{animation:none}}
+@media(max-height:480px){.sello.fin{align-self:center;justify-self:end;margin:0 14px 0 0;max-width:calc(50% - 110px)}}
+/* tienda de cerca: usa la mesa de la cocina */
+.tienda header{justify-content:space-between}.tienda h2{flex:1;margin:0;font:700 clamp(19px,2.4vw,26px)/1.05 var(--px)}.tienda .bolsa canvas{width:24px;height:24px;image-rendering:pixelated}
+.tienda #fcarta{min-height:100px;padding-top:6px}.tienda #fcarta .nl{font-size:25px}.tienda .hueco_{width:3em}
+.tienda #fmesa>canvas,.tienda #fmesa>canvas:active{cursor:default}
+.tienda #fops{inset:auto 0 14px;width:min(440px,calc(100% - 20px));grid-template-columns:repeat(3,auto);gap:10px}
+.tienda #fops button{height:auto;min-height:64px;min-width:84px;padding:8px 6px;font:800 18px/1.1 var(--w)}
+.tienda #fayuda{display:block;min-height:24px;margin-bottom:10px}.tienda footer .row{margin:0;flex-wrap:nowrap}.tienda footer .row button{min-height:54px;font-weight:800}
+.recibo ul{list-style:none;margin:4px 0 0;padding:0;font:800 21px/1.3 var(--w)}.tienda #fnota{align-items:end;padding-bottom:16px}
+@media(max-height:640px){.tienda #fcarta{min-height:88px}.tienda #fcarta .nl{font-size:21px}.tienda footer .row button{min-height:46px}}
+@media(max-width:600px){.tienda #fcarta{min-height:146px}.tienda #fcarta .es{font-size:16px;line-height:1.3}}
+@media(max-width:600px) and (max-height:640px){.tienda #fcarta{min-height:112px}}
+@media(min-width:900px){.tienda #fnota{place-items:center;padding:0 0 0 38vw}}
+/* ---------- Encargos del capítulo 3 ---------- */
+.nl.med{font-size:22px;margin-top:12px}
+.lista_s{background:#fff6d8;border:3px solid var(--ink);border-radius:4px;padding:8px 12px}.lista_s [lang=nl]{margin:0;font:800 19px/1.35 var(--w)}.lista_s p>span{display:block}.lista_s .es b{font-weight:800}
+.genero button{padding:6px 4px;min-height:0;font-size:15px}.genero span{display:block;margin-top:4px}.genero .mira{background:#bff3d8}.genero .good{background:#bfeecb;outline:3px solid var(--ok)}.opts.tres.genero canvas{height:56px}
+.genero .chico{transform:scale(.55)}.genero .viejo{filter:sepia(.75) brightness(.78)}.genero .bonito{filter:hue-rotate(150deg) saturate(1.5) brightness(1.1)}.genero .nuevo{filter:brightness(1.12) saturate(1.5) drop-shadow(0 0 3px #ffc62e)}
+.escaparate{display:flex;gap:18px;align-items:center;justify-content:center;background:#f4c4cc;border-radius:8px;box-shadow:inset 0 -26px #c98645;padding:8px 12px;margin-top:12px}
+#pop{width:112px;height:210px;image-rendering:pixelated;cursor:pointer;touch-action:manipulation}
+.prendas{display:grid;gap:10px;flex:0 1 190px}.prendas button{display:flex;align-items:center;gap:10px;font:800 18px/1.1 var(--w);text-align:left}.prendas i{flex:none;width:22px;height:22px;border:3px solid var(--ink);border-radius:50%}.prendas i.no{background:#fff;border-style:dashed}
+.tintes{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:14px}.tintes button{width:46px;min-height:46px;padding:0;background:var(--c)}.tintes [aria-pressed=true]{outline:4px solid var(--ink);outline-offset:3px}
+@media(max-height:700px){#pop{width:85px;height:160px}}
+/* ---------- Unir parejas ---------- */
+.parejas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px 12px;margin-top:10px}.parejas button{font:700 17px/1.15 var(--w);padding:5px 8px;min-height:46px;overflow-wrap:anywhere}.parejas b{font:800 19px/1.15 var(--w)}.parejas [aria-pressed=true]{background:#fff0bd;outline:3px solid var(--go)}.parejas .good{background:#bfeecb;opacity:.75}
+/* ---------- Juegos de los capítulos 2, 4, 5 y 6 ---------- */
+.escena{position:relative;width:min(100%,400px);margin:12px auto 0;border:3px solid var(--ink);border-radius:6px;overflow:hidden;line-height:0}.escena canvas{width:100%;image-rendering:pixelated}
+.escena button{position:absolute;min-height:0;padding:0;background:none;border:0;border-radius:6px;box-shadow:none}.escena button:active{transform:none;background:#ffc62e55}.escena button:disabled{opacity:1}.escena .bien{outline:4px solid var(--ok);outline-offset:-4px}
+.letreros button:disabled:not(.good):not(.bad){opacity:1}.letreros button{display:flex;align-items:flex-end;justify-content:center}.letreros button>span{flex:none;font-size:13px;line-height:1.3;font-weight:800;color:var(--ink);white-space:nowrap;background:#fffaf0;border:2px solid var(--ink);border-radius:4px;padding:0 4px}.fichas [aria-pressed=true]{background:#ffe08a}
+.escena :focus-visible{outline:3px solid #fff;outline-offset:-3px;box-shadow:inset 0 0 0 6px var(--ink)}
+.manos{display:flex;gap:12px;justify-content:center;margin-top:12px}.manos button{width:84px;padding:6px}.manos canvas{width:100%;height:36px;object-fit:contain;image-rendering:pixelated;display:block}.manos [aria-pressed=true]{background:var(--go);outline:3px solid var(--ink);outline-offset:2px}
+.papel{margin-top:14px;padding:10px 12px 12px;background:#fffaf0;border:3px solid var(--ink);border-radius:4px;display:grid;gap:8px}.papel>button{display:flex;justify-content:space-between;gap:12px;align-items:center;border-width:2px;box-shadow:none;text-align:left}.papel>button span{font-weight:800}.papel [aria-pressed=true]{background:#e1f8ee}.papel .bad{background:#ffd0c4}
+.datos{display:flex;flex-wrap:wrap;gap:8px}.datos button{flex:1 1 130px;font-weight:800;background:var(--go)}
+.cancion{display:grid;gap:8px}.cancion button{display:block;text-align:left;padding:7px 12px;border-width:2px;box-shadow:none;background:var(--soft)}.cancion button:disabled{opacity:1}.cancion b{display:block;font:800 19px/1.45 var(--w)}.cancion .es{display:block;margin:0;font-size:15px}.cancion .caja{display:inline-block;min-width:4.2em;padding:0 6px;text-align:center;background:#fff;border-bottom:3px solid var(--ink);border-radius:4px}.cancion .suena{background:var(--go)}
+.caras{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:12px}.caras button{padding:5px 2px;font-size:14px;font-weight:800}.caras button span{display:block}.caras .pic{width:44px;height:44px;padding:2px}.caras [data-ic]{height:32px;max-width:100%;object-fit:contain;image-rendering:pixelated}.caras i{display:block;height:32px;font:800 22px/32px var(--w);color:#8a7f94}.caras [aria-pressed=true]{background:#bff3d8}.caras .bad{background:#ffd0c4}
+.opts.cinco{grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}.opts.cinco button{padding:6px 4px;min-height:0}.opts.cinco canvas{height:44px}
+@media(max-height:700px){.escena{width:min(100%,320px)}}
+/* En pantallas bajas, los botones de los juegos se quedan siempre a la vista */
+@media(max-height:700px){.juego{padding-top:10px}.juego>.row:last-child{position:sticky;bottom:-16px;background:var(--paper);padding:8px 0 14px;margin:6px 0 -16px;z-index:1}.juego .pic{width:56px;height:56px}.juego .caras .pic{width:36px;height:36px}.datos button{flex-basis:80px;padding:6px 4px;font-size:14px}.juego .say .nl{font-size:20px}.juego .trad{margin-top:8px}.juego .fb{margin-top:8px}#pop{width:69px;height:130px}.escaparate{margin-top:8px}.tintes{margin-top:10px;gap:8px}.tintes button{width:44px;min-height:44px}.opts.tres.genero canvas{height:40px}.escena{width:min(100%,290px)}.escena.baja{width:min(100%,205px)}.juego .manos{margin-top:8px}.juego .manos button{min-height:0;padding:3px}.juego .manos canvas{height:28px}.cancion{gap:5px}.cancion button{padding:3px 10px;min-height:0}.cancion b{font-size:16px}.cancion .es{font-size:14px;line-height:1.2}.cancion+.fichas{gap:7px}.cancion+.fichas button{font-size:18px;padding:4px 8px}.papel{gap:5px;padding:6px 10px;margin-top:8px}.papel button{min-height:40px;padding:3px 10px}}
+.opts [aria-pressed=true]{background:#bfeecb;outline:3px solid var(--ok)}

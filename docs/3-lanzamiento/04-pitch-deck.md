@@ -24,4 +24,6 @@ También está en archivo:
 
 El diseño imita las pantallas del juego: pixel art, personajes animados, bocadillos y monedas que cuentan el avance.
 
+Las cifras son las de la versión 0.11.0. El tráiler se grabó antes: la cocina y la tienda salen con su aspecto anterior.
+
 No se incluyen tamaño de mercado, previsión de ventas ni usuarios, porque no hay datos.

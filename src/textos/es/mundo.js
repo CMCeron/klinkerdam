@@ -22,20 +22,12 @@ llegada:[
 // Interiores
 lugares:{micasa:'Tu casa', els:'La casa de Els', aula:'La escuela', cafe:'El café de Sanne', modas:'La tienda de Lotte', momo:'La tienda de Mo', taller:'El taller de bicis', gemeente:'El ayuntamiento', consulta:'La consulta', playa:'La tienda de la playa', piso:'Tu piso nuevo', kantoor:'La oficina', feest:'La fiesta'},
 // Dónde están las palabras de cada zona
-pistas:{2:'en casa de Els', 3:'en la calle y en las tiendas de Winkelbeek', 4:'por las calles de Spoordrecht', 5:'en el ayuntamiento y la consulta', 6:'en la playa', '7vivir':'en tu piso', '7trabajar':'en la oficina', '7colegas':'en la fiesta'},
+pistas:{2:'en casa de Els', 3:'en la calle y en las tiendas de Winkelbeek', cafe:'en el café de Sanne', mo:'en la calle y en la tienda de Mo', lotte:'en la tienda de Lotte', gemeente:'en el ayuntamiento', consulta:'en la consulta de la doctora Vos', 4:'por las calles de Spoordrecht', 5:'en el ayuntamiento y la consulta', 6:'en la playa', '7vivir':'en tu piso', '7trabajar':'en la oficina', '7colegas':'en la fiesta'},
 rivales:{gans:'el ganso', meeuw:'la gaviota', spin:'la araña', stof:'el monstruo de polvo', wesp:'la avispa', robot:'el robot', duif:'la paloma', wolk:'la nube de tormenta', mug:'el mosquito', draak:'el dragón de papel', kwal:'la medusa', krab:'el cangrejo', dief:'el ladrón de palabras'},
 ingredientes:{kaas:'el queso', brood:'el pan', boter:'la mantequilla', bloem2:'la harina', melk:'la leche', ei:'el huevo', erwten:'los guisantes', wortel:'la zanahoria', worst:'la salchicha', appel:'la manzana', suiker:'el azúcar', aardappel:'la patata', kip:'el pollo', ui:'la cebolla', vis:'el pescado'},
 // Recetas: [traducción, pista de cada paso]
 recetas:{
-tosti:['el sándwich caliente de queso',['Corta… ¿qué hay que cortar?','Ahora corta… ¿el qué?','Coge…','¿Qué hay que hacer con la tosti?']],
-pannenkoek:['la tortita grande',['Coge… (en la cocina, «bloem» no es una flor: es harina)','Coge…','Coge…','¿Qué toca ahora?','¿Y para terminar?']],
-erwtensoep:['la sopa de guisantes',['Corta…','¿Qué hay que hacer con los guisantes?','Coge…','¿Qué toca ahora?']],
-appeltaart:['la tarta de manzana',['Corta…','Coge…','Coge…','¿Qué hay que hacer con la harina?','¿Y para terminar?']],
-stamppot:['el puré con verdura',['Corta…','Corta…','¿Qué toca ahora?','Coge…','¿Y para terminar?']],
-poffertjes:['las tortitas pequeñas',['Coge…','Coge…','Coge…','¿Qué toca ahora?','¿Y ahora?','Para terminar, coge…']],
-kippensoep:['la sopa de pollo',['Corta…','Corta…','¿Qué hay que hacer con el pollo?','¿Y para terminar?']],
-kibbeling:['el pescado frito',['Corta…','Coge…','Coge…','¿Y para terminar?']],
-oliebol:['el buñuelo',['Coge…','Coge…','¿Qué toca ahora?','¿Y ahora?','Para terminar, coge…']]},
+tosti:'el sándwich caliente de queso',pannenkoek:'la tortita grande',erwtensoep:'la sopa de guisantes',appeltaart:'la tarta de manzana',stamppot:'el puré con verdura',poffertjes:'las tortitas pequeñas',kippensoep:'la sopa de pollo',kibbeling:'el pescado frito',oliebol:'el buñuelo'},
 // Artículos de las tiendas
 articulos:{
 wafel:'Recuperas un corazón en un combate',
@@ -56,6 +48,10 @@ bici:'Tu bicicleta: vas mucho más rápido',
 'col:#e87fa0':'La bici, en rosa',
 'ex:sol':'Gafas de sol para tu personaje',
 vlieger:'Una cometa para colgar en tu casa',
+'mu:plant':'Una planta para tu casa',
+'mu:lamp':'Una lámpara para tu casa',
+'mu:klok':'Un reloj para tu casa',
+'mu:televisie':'Un televisor para tu casa',
 'rec:kibbeling':'La receta del pescado frito'},
 // Opciones al crear el personaje
 aspecto:{
@@ -64,6 +60,7 @@ abajo:{vaquero:'Vaquero', negro:'Negro', falda:'Falda', corto:'Corto'},
 extra:{nada:'Nada', gafas:'Gafas', gorro:'Gorro', cascos:'Cascos', mochila:'Mochila', flor:'Flor', gorra:'Gorra azul', sombrero:'Sombrero', capa:'Capa', sol:'Gafas de sol'}},
 // Gramática: [título, explicación]
 gramatica:{
+1:['Ik ben, jij bent','El verbo «zijn» es <b>ser</b> y también <b>estar</b>:<br><b lang="nl">ik ben</b>: yo soy, yo estoy<br><b lang="nl">jij bent</b>: tú eres, tú estás<br><b lang="nl">hij is, zij is</b>: él es, ella es<br><b lang="nl">wij zijn, zij zijn</b>: nosotros somos, ellos son<br>A diferencia del español, hay que decir siempre quién: «soy Kees» es <b lang="nl">ik ben Kees</b>.'],
 2:['Mi, tu y los plurales','«Mijn» es mi y «jouw» es tu; no cambian nunca. Para el plural se añade casi siempre <b>-en</b> (boek, boeken) y a veces <b>-s</b> (tafel, tafels). En plural el artículo es siempre <b>de</b>: het boek, de boeken.'],
 3:['Niet y geen','«Geen» niega cosas sin artículo o con «een»: ik wil <b>geen</b> soep. «Niet» niega lo demás: ik drink <b>niet</b>, het is <b>niet</b> duur. Para preguntar, el verbo va delante: <b>Wil je</b> koffie?'],
 4:['El verbo va segundo y la hora','En una frase normal el verbo ocupa siempre el segundo sitio: <b>Vandaag ga</b> ik naar Utrecht. Y ojo con la hora: «half drie» no son las tres y media, son <b>las dos y media</b>, media hora antes de las tres.'],

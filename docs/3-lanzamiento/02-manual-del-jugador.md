@@ -36,13 +36,24 @@ Bienvenida, bienvenido a Klinkerdam. Alguien ha robado las palabras del pueblo y
 
 Acércate a algo y pulsa **Traducir**. Verás la palabra, cómo suena y una frase. Las palabras con **de** van en azul y las de **het**, en naranja: apréndelas juntas.
 
-Los nombres no se quedan en el mapa. Si olvidas uno, tradúcelo otra vez o míralo en el Registro.
+Los nombres no se quedan en el mapa. Si olvidas uno, tradúcelo otra vez o míralo en el Registro. Cuando llevas un tiempo sin ver una palabra, la cosa sale con un globo «?»: acércate, recuerda cómo se llama y ganas una moneda.
 
 ## Hablar
 
 ![Diálogo](kit-de-prensa/capturas/ancha-05-dialogo.png)
 
 Los vecinos hablan en neerlandés y la traducción sale debajo. Pulsa **Escuchar** para oírlo otra vez. Desde el capítulo 2 puedes tocar palabras sueltas para ver qué significan.
+
+## Ayudar a los vecinos
+
+![Café](kit-de-prensa/capturas/ancha-11-cafe.png)
+
+Cada capítulo tiene sus propios encargos: devolver letreros, servir en un café, repartir cajas, rellenar formularios…
+
+- **Escucha primero.** La traducción deja en blanco lo que tienes que entender.
+- **Para llevar algo,** acércate y pulsa el botón amarillo. Lo verás sobre tu cabeza. Púlsalo otra vez donde haya que dejarlo.
+- **Si fallas, no pasa nada:** te lo dicen y lo intentas otra vez.
+- **¿No recuerdas qué te han pedido?** Vuelve a hablar con esa persona.
 
 ## Combatir
 
@@ -65,11 +76,13 @@ Si fallas, pierdes un corazón. Si los pierdes todos, se te caen unas monedas y 
 | Paraguas | Para un golpe | Mo |
 | Pista | Quita dos respuestas malas | Mo |
 
-## Monedas
+## Monedas y tiendas
 
-Se ganan con misiones, combates, platos entregados y retos. Sirven para comida, ropa, recetas y una **bicicleta**, en el taller de Fatima, con la que vas casi el doble de rápido.
+![Tienda](kit-de-prensa/capturas/ancha-08-tienda.png)
 
-Al comprar, escucha el precio: tienes que pagar la cantidad exacta.
+Se ganan con misiones, combates, platos entregados y retos. Sirven para comida, ropa, recetas, muebles para tu casa, en la tienda de Mo, y una **bicicleta**, en el taller de Fatima, con la que vas casi el doble de rápido.
+
+Al comprar, escucha el precio: tienes que pagar la cantidad exacta. Toca lo que quieras, completa la frase para pedirlo, llévalo a la cesta y pon las monedas en el platillo. Puedes llevar hasta seis cosas de una vez. Si sales sin pagar, no gastas nada.
 
 ## Cocinar
 
@@ -77,9 +90,10 @@ Al comprar, escucha el precio: tienes que pagar la cantidad exacta.
 
 1. Consigue una receta: ayudando a un vecino que no recuerda su comida favorita, o comprándola.
 2. Compra los ingredientes a Noor.
-3. Cocina en tu casa siguiendo los pasos en neerlandés.
+3. Cocina en tu casa. En cada paso, lee la frase en neerlandés y toca lo que pide.
+4. Haz el gesto: cortar, pelar, remover, darle la vuelta… Si esperas un momento, una mano te enseña cómo. Con teclado, mantén pulsado espacio.
 
-Puedes llevar tres platos. Si te equivocas más de una vez, el plato cura menos.
+Cada paso da de una a tres estrellas, y el plato también. Con una sola estrella, el plato cura un corazón menos. Si sales a medias, no gastas nada. Puedes llevar tres platos.
 
 ## Menú
 
@@ -96,7 +110,7 @@ Puedes llevar tres platos. Si te equivocas más de una vez, el plato cura menos.
 
 1. **Traduce todo,** aunque no te lo pidan: saldrá en los combates.
 2. **Repite en voz alta** lo que dice De Tolk.
-3. **Repasa primero lo que se te olvida.** Desde el capítulo 3, el juego te avisa.
+3. **Repasa primero lo que se te olvida.** Los globos «?» del mapa te dicen cuáles son. Desde el capítulo 3, el menú te dice cuántas hay.
 4. **Lleva comida** antes de un rival importante.
 5. **Haz el reto del día:** son diez preguntas y diez monedas.
 6. **Busca los diez stroopwafels** de Klinkerdam. Cada uno enseña un número.

@@ -1,9 +1,15 @@
-// Tiendas: comprar y recibir lo comprado
-const yaTiene=k=>k.startsWith('rec:')?st.rec[k.slice(4)]:k=='bici'||k=='vlieger'?st.own.includes(k):k.startsWith('ab:')||k.startsWith('ex:')?st.own.includes(k):k.startsWith('col:')?st.bici==k.slice(4):0;
-function tienda_(k){const s=TIENDA[k],L=s.l.filter(a=>!(a[0].startsWith('ing:')&&!Object.values(REC).some(r=>r.cap<=st.ch&&r.ing.includes(a[0].slice(4)))));
-  const t=hoja(`${cab(s.nl,TXT.comun.salir)}<div class="top say">${cara(k)}<div><p class="who">${N[k].n}</p><p class="nl" lang="nl">Zeg het maar!</p></div><div class="bolsa">${ic('munt')}<b>${st.mon}</b></div></div>${trad(dic('Zeg het maar!'))}<div class="lista">${L.map((a,i)=>{const y=yaTiene(a[0]),b=a[0].startsWith('col:')&&!st.own.includes('bici');return`<button class="it" data-i="${i}" ${y||b?'disabled':''}>${ic(a[2])}<span><b lang="nl">${a[3]}</b><small>${y?TXT.tiendas.yaTienes:b?TXT.tiendas.sinBici:a[4]}</small></span><em lang="nl">${ic('munt')}${CIF[a[1]]}</em></button>`}).join('')}</div>`);say('Zeg het maar!');
-  t.querySelectorAll('[data-i]').forEach(b=>b.onclick=()=>compra(k,L[b.dataset.i]))}
-function compra(k,a){const[id,p,img,nl,es]=a,vuelve=()=>tienda_(k);$('sheet').hidden=true;if(st.mon<p){bad();panel(`${habla_(k,`Dat is ${CIF[p]}. O, heb je niet genoeg?`,TXT.tiendas.noLlega(p))}<p class="quiet">${TXT.tiendas.tienes(st.mon)}</p><div class="row"><button class="go" id="ok">${TXT.comun.volver}</button></div>`,{cerrar:vuelve,bus:k,ex:'triste'});caras($('talk'));$('ok').onclick=vuelve;return}
-  const fr=`Dat is dan ${CIF[p]} ${p==1?'munt':'munten'}.`,o=new Set([p]);while(o.size<4){const x=Math.max(1,Math.min(20,p+(Math.random()*9|0)-4));o.add(x)}let f=0;const t=panel(`${habla_(k,fr,'')}<p class="ask">${TXT.tiendas.cuantasPagas(cap(nl))}</p><div class="opts cuatro">${[...o].sort((x,y)=>x-y).map(n=>`<button data-n="${n}">${n}</button>`).join('')}</div><p class="fb es" role="status"></p><div class="row"><button id="hear">${TXT.comun.escuchar}</button><button id="no">${TXT.tiendas.mejorNo}</button></div>`,{cerrar:vuelve,bus:k,ex:'normal'});caras(t);say(fr);$('hear').onclick=()=>say(fr,1);$('no').onclick=vuelve;
-  t.querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>{if(+b.dataset.n!=p){bad();b.disabled=true;f++;t.querySelector('.fb').textContent=f>1?TXT.tiendas.cifra(CIF[p],p):TXT.tiendas.noEsPrecio;return}good();pagar(-p);b.classList.add('good');da(id);guarda();t.querySelectorAll('button').forEach(x=>x.disabled=true);t.querySelector('.fb').innerHTML=`<b lang="nl">Dank je wel!</b> ${TXT.tiendas.yaEsTuyo(nl,es)}`;seguir(t,vuelve,TXT.tiendas.seguir)})}
-function da(id){const[t,k]=id.split(/:(.+)/);if(id in st.inv)st.inv[id]++;else if(t=='ing')st.ing[k]=(st.ing[k]||0)+1;else if(t=='rec')st.rec[k]=2;else if(t=='col')st.bici=k;else{st.own.push(id);if(id=='bici'){st.bici='#e4572e';st.montada=1}if(t=='ab')st.look.abrigo=+k;if(t=='ex')st.look.extra=k;vestir(st.look);if(id=='vlieger')toast(TXT.tiendas.cometa)}}
+// Tiendas: qué se vende, qué se puede pedir y recibir lo comprado. Comprar está en escenas/comprar.js
+const yaTiene=k=>k.startsWith('rec:')?st.rec[k.slice(4)]:k=='bici'||k=='vlieger'?st.own.includes(k):/^(ab|ex|mu):/.test(k)?st.own.includes(k):k.startsWith('col:')?st.bici==k.slice(4):0;
+// Los ingredientes se venden cuando ya hay una receta que los use
+const enVenta=k=>TIENDA[k].l.filter(a=>!(a[0].startsWith('ing:')&&!Object.values(REC).some(r=>r.cap<=st.ch&&r.ing.includes(a[0].slice(4)))));
+// Lo que se gasta se puede repetir; lo demás se compra una vez
+const seRepite=id=>id in st.inv||id.startsWith('ing:');
+// Por qué no se puede pedir algo, o '' si se puede. cesta: lo que ya llevas
+function pega(a,cesta){const T_=TXT.tiendas,color=x=>x[0].startsWith('col:');
+  if(yaTiene(a[0]))return T_.yaTienes;if(color(a)&&!st.own.includes('bici'))return T_.sinBici;
+  if(!seRepite(a[0])&&cesta.includes(a))return T_.yaEnCesta;if(color(a)&&cesta.some(color))return T_.unColor;return''}
+function da(id){const[t,k]=id.split(/:(.+)/);if(id in st.inv)st.inv[id]++;else if(t=='ing')st.ing[k]=(st.ing[k]||0)+1;else if(t=='rec')st.rec[k]=2;else if(t=='col')st.bici=k;else{st.own.push(id);if(id=='bici'){st.bici='#e4572e';st.montada=1}if(t=='ab')st.look.abrigo=+k;if(t=='ex')st.look.extra=k;vestir(st.look)}}
+// Paso «compra»: gastar lo ganado en algo para ti. Si ya lo tienes todo o no te llega, no se abre la tienda
+const puedeComprar=p=>TIENDA[p.n].l.filter(a=>p.ids.includes(a[0])&&!yaTiene(a[0])&&a[1]<=st.mon);
+// Al salir de la tienda se sigue con la historia, se haya comprado algo o no
+const trasCompra=k=>{const p=paso();if(p?.t!='compra'||p.n!=k)return;dialog(k,st.find?p.after:p.luego,()=>sig())};

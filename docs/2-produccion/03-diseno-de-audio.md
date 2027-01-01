@@ -47,9 +47,9 @@ Acierto y fallo se distinguen por la dirección, subir o bajar, y no solo por el
 
 | | |
 | --- | --- |
-| **Grabaciones** | 1.553 |
+| **Grabaciones** | 2.061 |
 | **Formato** | mp3, 32 kbps, mono, 22.050 Hz |
-| **Paquetes** | `comun` y de `c1` a `c7`, unos 15 MB en total |
+| **Paquetes** | `comun`, `tiendas` y de `c1` a `c7`, unos 21 MB en total |
 | **Técnica** | Voz sintética con Piper |
 | **Licencia de los modelos** | CC0 (dominio público) |
 
@@ -69,6 +69,8 @@ Cada vecino lleva su propio tono y velocidad para que no suenen iguales.
 2. `pruebas/voz/graba.py` las graba.
 3. `pruebas/voz/repite.py` las transcribe con Whisper, detecta las flojas y las repite.
 4. `pruebas/suena.js` avisa de las que no tienen voz.
+
+Si solo hay unas pocas frases nuevas, `pruebas/voz/nuevas.py` sustituye a los pasos 2 y 3: graba las que faltan, las revisa y quita las que ya no se usan, sin tocar las demás.
 
 Los scripts trabajan en `/tmp/voz` y dejan el resultado en `recursos/voz/`. Piper (`piper-tts`, GPL-3.0) se instala aparte y no va en el repositorio; el juego solo lleva las grabaciones.
 

@@ -18,7 +18,7 @@ Las láminas de este documento se hicieron durante el diseño con el sistema de 
 | Sombra | La silueta del propio dibujo, proyectada en el suelo |
 | Textura | Ladrillo en espiga, hierba con matas, agua que cambia con la profundidad |
 | Lectura | Todo debe entenderse sin leer, porque los nombres están ocultos |
-| Letreros | En blanco al empezar cada capítulo; recuperan el texto al vencer al rival |
+| Letreros | En blanco desde el robo; el del puente (MARKT) y el de la escuela (SCHOOL) recuperan sus letras al terminar la historia |
 
 ## Paleta
 
@@ -103,6 +103,13 @@ Ocho dibujos en bucle por rival, y dieciséis para el ladrón, con las letras gi
 ![Tienda y mercado](../img/tienda-y-mercado.png)
 
 Cada interior se ve de frente, con la pared del fondo a la vista. Los muebles que se usan (cocina, nevera, espejo) están separados para poder llegar a ellos.
+
+### Vistas de cerca
+
+La cocina y las seis tiendas se ven de cerca: la comida, las manos y los objetos crecen, pero siguen siendo pixel art con la misma luz y el mismo contorno. Cada tienda tiene su color, su decorado y su tendero detrás del mostrador.
+
+![Cocina de cerca](../3-lanzamiento/kit-de-prensa/capturas/ancha-07-cocina.png)
+![Tienda de cerca](../3-lanzamiento/kit-de-prensa/capturas/ancha-08-tienda.png)
 
 **Ambiente:** viento, hojas, pájaros, humo y nubes. Se apaga en Ajustes o si el sistema pide menos movimiento.
 

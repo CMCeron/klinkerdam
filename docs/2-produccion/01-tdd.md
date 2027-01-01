@@ -1,6 +1,6 @@
 # Documento de diseño técnico (TDD)
 
-Estado del código el 1 de enero de 2027.
+Estado del código el 1 de enero de 2027, versión 0.11.0.
 
 ## Resumen
 
@@ -9,7 +9,7 @@ Estado del código el 1 de enero de 2027.
 | **Motor** | Propio, sobre Canvas 2D. Sin librerías ni motor comercial |
 | **Lenguajes** | JavaScript sin transpilar, HTML y CSS |
 | **Compilación** | Ninguna: los archivos del repositorio son los que se ejecutan |
-| **Tamaño** | Código, 320 KB. Voz, unos 15 MB que se cargan por capítulos |
+| **Tamaño** | Código, unos 590 KB. Voz, unos 21 MB que se cargan por capítulos |
 | **Servidor** | Ninguno propio. Basta con alojar archivos |
 | **Guardado** | `localStorage` |
 | **Dependencias externas** | Google Fonts (con alternativa si falla) |
@@ -37,16 +37,57 @@ flowchart TD
 | `src/datos/` | Lo neerlandés y las listas: vocabulario, diálogos, capítulos, gramática, recetas, tiendas | una frase, un precio, una misión |
 | `src/arte/` | Dibujos hechos por código: personas, suelo, edificios, objetos, comida, rivales, retratos | cómo se ve algo |
 | `src/motor/` | Pantalla, mapa, movimiento, controles, sonido, voz, partida guardada y bucle | cómo se mueve o se guarda |
-| `src/sistemas/` | Reglas: misiones, preguntas, De Tolk, tiendas, mercado, cocina, retos | cómo se juega |
+| `src/sistemas/` | Reglas: misiones, juegos de los capítulos, preguntas, De Tolk, tiendas, mercado, cocina, retos | cómo se juega |
 | `src/interfaz/` | Paneles, menú, registro, creación de personaje y `estilos.css` | cómo son los menús |
-| `src/escenas/` | Mapas de pueblos e interiores, ambiente, combate, llegada, final y portada | un lugar o una escena |
-| `recursos/voz/` | Grabaciones: `comun` y de `c1` a `c7` | |
+| `src/escenas/` | Mapas de pueblos e interiores, ambiente, combate, cocina, compra, llegada, final y portada | un lugar o una escena |
+| `recursos/voz/` | Grabaciones: `comun`, `tiendas` y de `c1` a `c7` | |
 
 Cada archivo empieza con una línea que dice qué contiene.
 
 Son scripts clásicos, no módulos, para que el juego se abra con doble clic. Todos comparten un ámbito global, y de ahí salen dos reglas: **respetar el orden de carga** de `index.html` y **no repetir nombres** de constantes o funciones. El reparto en capas es, por tanto, un acuerdo: el navegador no impide saltárselo. Dentro de una función sí se usan nombres de capas posteriores, por ejemplo cuando el bucle del motor dibuja una escena; al cargar el archivo, no.
 
 `portada.js` se carga el último porque arranca el juego.
+
+## Capítulos y sus juegos
+
+`src/datos/capitulos.js` tiene la lista de pasos de cada capítulo. Cada juego propio es una función de `JUEGOS` (`src/sistemas/misiones.js`) con el tipo de paso como nombre: recibe `fin` y la llama al terminar. `mision()` pone el diálogo de antes, el de después y las monedas.
+
+| Paso | Datos | Sistema |
+| --- | --- | --- |
+| `sirve`, `recado`, `viste` | `oficios.js` | `servir.js`, `recados.js` |
+| `tekening` | `EN_TEKENING`, en `arte/escenas-cerca.js` | `tekening.js` |
+| `lleva`, en el mapa | `LLEVA`, en `encargos.js` | `llevar.js` |
+| `raadsel`, `foto`, `mesa`, `trenes`, `cura`, `agenda` | `PISTAS`, en `escuchar.js` | `senalar.js`, con los dibujos de `arte/escenas-cerca.js` |
+| `form`, `contract` | `FORMULARIOS`, en `papeleo.js` | `papeleo.js` |
+| `lied`, `karaoke` | `CANCIONES`, en `playa.js` | `fiesta.js` |
+| `ayer` | `playa.js` | `fiesta.js` |
+| `correo`, `gasten`, `paga` | `CONTESTA` y `PAGOS`, en `capitulo7.js` | `contestar.js` |
+
+**Para añadir un juego:** sus frases en `src/datos/`, su traducción en `TXT.frases` (y en `TXT.huecos` con `___` donde la traducción daría la respuesta), su función en `JUEGOS`, el paso en `CH` y cómo lo juega el robot en `pruebas/jugador.js`.
+
+Los tres capítulos 7 (`CH7`) se crean con `fin7()` y tienen los mismos pasos en el mismo orden.
+
+**Lecciones:** `leccion()` enseña las tarjetas y después llama a `empareja()` (`parejas.js`). Con `solo` se salta las parejas, porque la práctica es el juego siguiente.
+
+**Olvido en el mapa:** `apagada(o)` dice si una cosa lleva globo, y `recuerda(i)` (`traductor.js`) hace la pregunta. Los muebles comprados llevan `si` en su mapa y `hayW()` no los cuenta, para que una misión no te mande a tu casa.
+
+**Palabras sin usar:** `crece()` marca con `p` cada palabra con la que se ha hecho algo. `sinUsar()` las pone primero en repasos y combates, y `paraLeccion()` recoge en el capítulo 7 las que queden.
+
+**Si cambian los pasos de un capítulo,** sube `PLAN` y añade a `MUDANZA` a qué paso nuevo va cada uno de los viejos. Así una partida a medias sigue donde estaba.
+
+## Cocina
+
+Una receta es una lista de pasos en `src/datos/recetas.js`: frase, lo que hay que coger, minijuego y sus opciones. `src/escenas/cocinar.js` lleva el orden de los pasos, el dedo y las estrellas; `src/sistemas/gestos-cocina.js` tiene los minijuegos, y `src/arte/cocina-cerca.js`, los dibujos.
+
+Cada minijuego cumple el mismo contrato, explicado al principio de `gestos-cocina.js`. Su función `mano(t)` dice por dónde va el dedo: la usan a la vez la mano de ejemplo, el teclado y las pruebas, así que un minijuego nuevo queda probado al escribirla. La pista y la traducción de cada frase están en `TXT.cocina.pasos`.
+
+## Tienda de cerca
+
+`src/escenas/comprar.js` lleva la compra por fases: mirar, pedir, llevar a la cesta y pagar. Comparte con la cocina el lienzo y las chispas (`src/escenas/mesa.js`). `plano_()` dice dónde está cada cosa según la pantalla y `zonas()`, qué se puede tocar o arrastrar; el ratón, el dedo, el teclado y las pruebas usan esas mismas zonas. Nada se gasta ni se recibe hasta pagar lo justo.
+
+Para añadir una tienda: su género en `TIENDA` y cómo se pide cada cosa en `PEDIR` (`src/datos/tiendas.js`), su significado en `TXT.tiendas.pides` y su decorado en `ESCAPARATE` (`src/arte/tienda-cerca.js`): tamaño de los huecos, cajón o peana, dónde se pone la compra, bolsa y fondo. En `PEDIR`, la palabra que hay que elegir es la última, o la que va entre asteriscos (`de *witte* jas`). `pega()` (`src/sistemas/tiendas.js`) dice por qué algo no se puede pedir.
+
+Cada tendero habla con su voz: las grabaciones están en `recursos/voz/tiendas.json`, con la clave del vecino delante (`mo|zeg het maar`). Las de Noor están en `comun.json`, sin prefijo. `say(texto, obligado, quien)` busca primero la de quien habla.
 
 ## Idiomas
 
@@ -71,10 +112,10 @@ Falta un botón en Ajustes para elegirlo: se hará con el segundo idioma.
 
 1. Calcula el tiempo transcurrido, con un máximo de 50 ms para que una pausa no haga saltar al personaje.
 2. Mueve al jugador, las escenas, los vecinos y los rivales.
-3. Coloca la cámara.
+3. Coloca la cámara. Dentro de una casa, `plano()` elige antes el plano vertical o el apaisado según la pantalla; si cambia, se vuelve a la entrada.
 4. Dibuja el suelo ya preparado, los objetos ordenados por profundidad, el ambiente y los indicadores.
 
-La misión actual es `pasos()[st.step]`. Cada paso tiene un tipo (`talk`, `words`, `lesson`, `find`, `quiz`, `gram`, `focus`, `dish`, `boss`, `end`), y `sig()` pasa al siguiente y guarda.
+La misión actual es `pasos()[st.step]`. Cada paso tiene un tipo (`talk`, `words`, `lesson`, `find`, `quiz`, `gram`, `focus`, `dish`, `compra`, `guisa`, `boss`, `end`, y los de `JUEGOS`), y `sig()` pasa al siguiente y guarda.
 
 ## Físicas y movimiento
 
@@ -117,9 +158,11 @@ Clave `klinkerdam1`. Se guarda tras cada acción, al cerrar la página y al camb
 | `v` | Versión del formato, ahora 2 |
 | `known` | Por palabra: nivel `s` (0 a 5) y última vez `t` |
 | `ch`, `step`, `find` | Capítulo, paso y encargo de la búsqueda |
+| `borden` | Dónde dejaste cada letrero del capítulo 1 |
 | `foco`, `hecho7`, `s7` | Enfoque, finales conseguidos y punto de cada capítulo 7 |
 | `mon`, `inv`, `ing`, `plat` | Monedas, objetos, ingredientes y platos |
 | `rec`, `own`, `letras`, `waf` | Recetas, compras, letras y stroopwafels |
+| `est` | Mejor resultado de cada receta, de 1 a 3 estrellas |
 | `rc`, `mk`, `gr` | Récords, misiones del mercado y gramática vista |
 | `look`, `nom` | Aspecto y nombre |
 | `map`, `x`, `y`, `fase` | Dónde estás y parte del comienzo |
