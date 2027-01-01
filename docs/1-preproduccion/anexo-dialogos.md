@@ -1,6 +1,6 @@
 # Anexo: todos los diálogos
 
-> Contiene el final de la historia. Sacado directamente del código del juego (`datos.js`, `datos2.js` y `datos3.js`) el 1 de enero de 2027. Si se cambia un texto en el juego, hay que actualizarlo también aquí.
+> Contiene el final de la historia. Sacado directamente del código del juego (`src/datos/` y `src/textos/es/`) el 1 de enero de 2027. Si se cambia un texto en el juego, hay que actualizarlo también aquí.
 
 Cada frase va en neerlandés, con la traducción que muestra De Tolk entre paréntesis. En cursiva, lo que se cuenta mientras aún no tienes el traductor. `{n}` es el nombre del personaje jugador y `{a}` se cambia por «a» u «o» según el aspecto elegido.
 

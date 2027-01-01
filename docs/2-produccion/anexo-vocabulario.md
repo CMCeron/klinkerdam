@@ -1,6 +1,6 @@
 # Anexo: vocabulario completo
 
-> Sacado del código (`datos.js` y `datos2.js`) el 1 de enero de 2027. Son 340 palabras: 152 con *de*, 54 con *het* y 134 sin artículo (verbos, adjetivos y expresiones).
+> Sacado del código (`src/datos/vocabulario.js` y `src/textos/es/palabras.js`) el 1 de enero de 2027. Son 340 palabras: 152 con *de*, 54 con *het* y 134 sin artículo (verbos, adjetivos y expresiones).
 
 En una partida salen 258: las 217 comunes, 25 del enfoque elegido y 16 de su capítulo 7. La pronunciación es una guía aproximada para quien habla español.
 

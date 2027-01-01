@@ -1,0 +1,9 @@
+// Tiendas. Cada artículo: [identificador, precio, dibujo, nombre]. Al final se le añade qué es, en el idioma de quien juega.
+const TIENDA={
+noor:{nl:'De kraam van Noor',l:[['wafel',3,'wafel','de stroopwafel'],['koffie',5,'koffie','de koffie'],...Object.entries(ING).map(([k,v])=>['ing:'+k,v[3],k,v[0]+' '+v[1]])]},
+sanne:{nl:'Het café van Sanne',l:[['wafel',3,'wafel','de stroopwafel'],['koffie',5,'koffie','de koffie'],['rec:appeltaart',12,'appeltaart','het recept: appeltaart']]},
+mo:{nl:'De winkel van Mo',l:[['paraplu',6,'paraplu','de paraplu'],['hint',4,'tolk','de hint'],['rec:stamppot',12,'stamppot','het recept: stamppot']]},
+lotte:{nl:'De winkel van Lotte',l:[['ab:8',8,'jas:#f4f0ea','de witte jas'],['ab:9',8,'jas:#2f3a5c','de donkerblauwe jas'],['ab:10',10,'jas:#e4702e','de oranje jas'],['ex:gorra',6,'gorro:#1c4fa8','de blauwe pet'],['ex:sombrero',9,'gorro:#f0d08a','de hoed'],['ex:capa',14,'jas:#8a55ab','de cape']]},
+fatima:{nl:'De fietsenmaker',l:[['bici',20,'bici:#e4572e','de fiets'],['col:#2f74d0',5,'bici:#2f74d0','de blauwe fiets'],['col:#3fae5a',5,'bici:#3fae5a','de groene fiets'],['col:#e87fa0',5,'bici:#e87fa0','de roze fiets']]},
+kiki:{nl:'De strandwinkel',l:[['ex:sol',8,'zonnebril','de zonnebril'],['vlieger',10,'vlieger','de vlieger'],['rec:kibbeling',14,'kibbeling','het recept: kibbeling']]}};
+for(const k in TIENDA)for(const a of TIENDA[k].l)a.push(a[0].startsWith('ing:')?TXT.tiendas.paraCocinar(ING[a[2]][2]):TXT.articulos[a[0]]);

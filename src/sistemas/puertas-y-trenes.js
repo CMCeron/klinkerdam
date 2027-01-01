@@ -1,0 +1,8 @@
+// Usar puertas, trenes y muebles
+function usa_(o){path=want=null;if(o.npc)return habla(o.npc);if(o.n)return habla(o.n);if(o.riv)return retar(o);if(o.tren)return estacion();if(o.door)return cruza(o);if(o.uso)return({cocina:cocina,nevera:nevera,recetas:recetario,espejo:()=>crear(()=>{cierra()},1),retos:retos})[o.uso]()}
+function cruza(o){if(!abierta(o)){toast(o.door=='winkelbeek'?TXT.puertas.winkelbeek:o.foco?TXT.puertas.enfoque:TXT.puertas.cerrada);return}
+  if(o.borde||o.salida||o.door)beep(330,262);irA(o.door,o.px,o.py,()=>{if(st.fase=='casa'&&mk_=='klinkerdam'){st.fase=null;guarda();hud();if(!st.tolk&&st.ch==1)return viene('truus',()=>habla('truus'))}if(!mapa.in&&st.visto?.[mk_]!=1){st.visto={...st.visto,[mk_]:1};toast(mapa.n)}entrada()})}
+function estacion(){if(st.ch<4)return toast(TXT.tren.noCircula);viajar()}
+function viajar(){const L=PUEBLOS.filter(visible);if(st.ch<4){toast(TXT.tren.masAdelante);return}
+  const t=panel(`<p class="nl" lang="nl">Een kaartje, alsjeblieft.</p>${trad(dic('Een kaartje, alsjeblieft.'))}<p class="ask">${TXT.tren.adonde}</p><div class="lista">${L.map(k=>opcion(k,'Naar '+MAPA[k].n,k==mk_?TXT.tren.aqui:TXT.tren.pueblos[k])).join('')}</div>${st.ch<6?`<p class="quiet">${TXT.tren.sinDuinzand}</p>`:''}<div class="row"><button id="no">${TXT.comun.cancelar}</button></div>`,{cerrar:cierra});$('no').onclick=cierra;
+  t.querySelectorAll('[data-o]').forEach(b=>b.onclick=()=>{const k=b.dataset.o;if(k==mk_)return cierra();say(`Een kaartje naar ${MAPA[k].n}, alsjeblieft.`);cierra();toast(`Een kaartje naar ${MAPA[k].n}, alsjeblieft.`);const a={klinkerdam:[62,512],winkelbeek:[462,228],spoordrecht:[100,214],duinzand:[40,450]}[k];irA(k,...a,()=>entrada())})}

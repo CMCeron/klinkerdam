@@ -10,7 +10,7 @@ Todo el sonido es propio: la música y los efectos los genera el navegador mient
 
 ## Música
 
-Ocho melodías cortas en bucle, con una voz principal de onda triangular y un bajo suave. Las notas están en `MUS`, en `juego.js`.
+Ocho melodías cortas en bucle, con una voz principal de onda triangular y un bajo suave. Las notas están en `MUS`, en `src/motor/sonido.js`.
 
 | N.º | Dónde suena | Tono | Pulsos por minuto | Carácter |
 | --- | --- | --- | --- | --- |
@@ -70,7 +70,7 @@ Cada vecino lleva su propio tono y velocidad para que no suenen iguales.
 3. `pruebas/voz/repite.py` las transcribe con Whisper, detecta las flojas y las repite.
 4. `pruebas/suena.js` avisa de las que no tienen voz.
 
-Los scripts trabajan en `/tmp/voz` y `/tmp/g`. Piper (`piper-tts`, GPL-3.0) se instala aparte y no va en el repositorio; el juego solo lleva las grabaciones.
+Los scripts trabajan en `/tmp/voz` y dejan el resultado en `recursos/voz/`. Piper (`piper-tts`, GPL-3.0) se instala aparte y no va en el repositorio; el juego solo lleva las grabaciones.
 
 ### Calidad conocida
 
