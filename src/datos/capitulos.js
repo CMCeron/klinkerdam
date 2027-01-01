@@ -5,8 +5,9 @@ const FOC=TXT.enfoques;
 const pide=l=>l.map(([w,nl])=>[w,nl,TXT.busquedas[nl]||dic(nl)]),lee=(n,z,...d)=>({t:'lesson',n,z,d}),hab=(n,...d)=>({t:'talk',n,d}),pal=(z,k,n)=>({t:'words',z,k,n}),bus=(...l)=>({t:'find',l:pide(l)}),gra=(n,k,...d)=>({t:'gram',n,k,d}),jefe=(n,e,d,z)=>({t:'boss',n,e,d,z}),foco={t:'focus',n:'sem'},
 // estas: traducir unas palabras concretas; fichas: lección sin examen, porque lo aprendido se usa justo después; turno: servir en el café
 estas=(n,en,w)=>({t:'words',n,en,w,z:String(W[w[0]][6]),k:w.length}),fichas=(n,z,...d)=>({t:'lesson',solo:1,n,z,d}),turno=(k,d,after)=>({t:'sirve',n:'sanne',turno:k,d,after}),
+// compra: después de pasar por la tienda. after: si has comprado algo; luego: si no. Nunca corta la historia
 // lleva: encargo en el mapa (datos/encargos.js); juega: un juego de JUEGOS, en un panel
-compra=(n,ids,d,after)=>({t:'compra',n,ids,d,after}),lleva=(n,k,d,after)=>({t:'lleva',n,k,d,after}),juega=(t,n,d,after)=>({t,n,d,after}),fin={t:'end'};
+compra=(n,ids,d,after,luego)=>({t:'compra',n,ids,d,after,luego}),lleva=(n,k,d,after)=>({t:'lleva',n,k,d,after}),juega=(t,n,d,after)=>({t,n,d,after}),fin={t:'end'};
 const CH={
 1:{steps:[hab('truus',...D.hola),pal(0,6,'truus'),hab('truus',...D.gracias),{t:'find',l:pide(FIND1),end:['truus',T('Heel goed! Ga nu maar naar Kees, bij de brug.')]},{t:'quiz',n:'kees',z:[0],k:8,need:0,d:[...D.puente,...D.prueba],early:[...D.puente,...D.faltan],after:D.cruza},hab('noor',...D.mercado),pal(1,8,'noor'),hab('noor',...D.pedir),{t:'find',l:pide(FIND2),end:['noor',T('Bedankt! Hier, brood en kaas voor jou.'),T('Ga je even bij Kees langs? Hij heeft honger.')],da:['brood','kaas']},{t:'dish',n:'kees',r:'tosti',end:T('Heerlijk! Ga nu maar naar juf Anna, bij de school.')},{t:'quiz',n:'anna',z:[0,1],k:12,need:1,d:D.escuela,early:[T('Hoi! Je mist nog een paar woorden aan deze kant. Kom je straks terug?')],after:[T('Geslaagd! Hier is je diploma… Hé!')]},jefe('anna','meeuw',[T('O nee, die meeuw heeft je diploma!'),T('Kom op, je kunt het!')],[0,1]),fin]},
 2:{steps:[
@@ -31,12 +32,12 @@ const CH={
  {t:'recado',n:'mo',d:[T('Een lijstje van Sanne? Laat eens zien!')]},foco,
  estas('lotte','lotte',['tas','broek','jas','schoen','shirt']),fichas('lotte','3c',T('Hoi! Zoek je iets speciaals?'),T('Welke kleur vind je mooi?')),
  {t:'viste',n:'lotte',d:[T('Mijn etalage is nog leeg. Kun jij de pop aankleden?')],after:[T('Prachtig! Zo komt iedereen naar binnen.')]},
- compra('lotte',['ab:8','ab:9','ab:10','ex:gorra','ex:sombrero','ex:capa'],[T('Je hebt hard gewerkt vandaag. Zoek eens iets moois uit voor jezelf!')],[T('Wauw, dat staat je goed!')]),
+ compra('lotte',['ab:8','ab:9','ab:10','ex:gorra','ex:sombrero','ex:capa'],[T('Je hebt hard gewerkt vandaag. Zoek eens iets moois uit voor jezelf!')],[T('Wauw, dat staat je goed!')],[T('Geen haast, hoor. Kom gerust nog eens kijken!')]),
  jefe('mo','robot',[T('Help! De kassa is gek geworden!'),T('Hij wil steeds meer geld!')],['3','3a','3b','3c']),fin]},
 4:{steps:[
  hab('joris',T('Goedemiddag! Mag ik je kaartje even zien?'),Q('Alsjeblieft. Waar is het hotel?','Alsjeblieft. Waar is het bad?'),T('In het centrum. Loop maar een rondje door de stad!')),estas('fatima','4',['station','halte','kerk','museum','hotel','bus','winkel']),
  fichas('fatima','4a',T('Hoi! Ben je de weg kwijt?'),T('Geen probleem, ik leg het even uit.')),
- compra('fatima',['bici'],[T('Met een fiets ben je overal veel sneller. Wil je er eentje?')],[T('Veel plezier met je fiets! Rijd je wel voorzichtig?')]),
+ compra('fatima',['bici'],[T('Met een fiets ben je overal veel sneller. Wil je er eentje?')],[T('Veel plezier met je fiets! Rijd je wel voorzichtig?')],[T('Ook goed! Mijn fietsen lopen niet weg.')]),
  lleva('fatima','cajas',[T('Zeg, ik moet vijf dozen naar de stad brengen, maar ik heb geen tijd.'),Q('Ik breng ze wel!','Ik eet ze wel!'),T('Super! Ik vertel je steeds waar je heen moet.')],[T('Alles bezorgd? Wat ben jij snel!')]),
  fichas('joris','4b',T('Weet je hoe laat het is? De trein wacht niet!')),
  juega('trenes','joris',[T('Kijk, al die koffers! Welke koffer moet in welke trein?')],[T('Perfect! Alle koffers zijn op tijd.')]),
@@ -56,7 +57,7 @@ const CH={
  hab('sofie',T('Hé, hoi! Lekker weertje, hè?'),Q('Ja, heerlijk!','Ja, jammer!'),T('Kom, we gaan lekker naar het strand!'),T('Vanavond is er een feestje. Help je mee?')),estas('sofie','6',['parasol','paraplu','ijs','vlieger','zonnebril','bal','schelp']),
  fichas('sofie','6a',T('Zie je die wolken? Straks gaat het regenen.')),
  lleva('sofie','tiempo',[T('Het weer verandert hier steeds. Kun je halen wat we nodig hebben?')],[T('Nu kan er niets meer misgaan!')]),
- compra('kiki',['ex:sol','vlieger','rec:kibbeling'],[T('Ga je naar het feest? Ik heb nog leuke dingen voor op het strand!')],[T('Alsjeblieft! En veel plezier vanavond.')]),
+ compra('kiki',['ex:sol','vlieger','rec:kibbeling'],[T('Ga je naar het feest? Ik heb nog leuke dingen voor op het strand!')],[T('Alsjeblieft! En veel plezier vanavond.')],[T('Niks gevonden? Geeft niet. Veel plezier vanavond!')]),
  fichas('bram','6b',T('Ken je dit liedje? Zing maar mee!')),
  juega('lied','bram',[T('Ik ben de helft van mijn liedje kwijt. Help je me zoeken?')],[T('Dat wordt dé hit van de zomer!')]),
  gra('bram',6,T('Wat heb je gisteren gedaan?')),pal('6',14,'sofie'),foco,fichas('bram','6c',T('Ik heb de hele dag gitaar gespeeld. En jij?')),

@@ -17,7 +17,7 @@ function atiende(k){
   venta.c.setAttribute('aria-label',`${TC.toca} ${TC.teclado}`);
   cargaVoz('comun').then(()=>cargaVoz('tiendas'));escuchaMostrador(venta.c);miraPuesto(MOSTRADOR.hola);encajaTienda();new ResizeObserver(encajaTienda).observe($('fmesa'));venta.c.focus({preventScroll:true});requestAnimationFrame(pintaTienda);
 }
-function cierraTienda(){venta=null;calla();const f=$('fogon');f.hidden=true;f.innerHTML='';f.className='';cierra();compraHecha()}
+function cierraTienda(){const{k}=venta;venta=null;calla();const f=$('fogon');f.hidden=true;f.innerHTML='';f.className='';cierra();trasCompra(k)}
 function encajaTienda(){if(venta)encajaLienzo(venta,MOSTRADOR_.w,MOSTRADOR_.h)}
 
 // ---------- La conversación ----------

@@ -55,7 +55,9 @@ r=await ev(()=>{const R=[];for(const k in PISTAS){const u=new Set();for(const p 
 // Un fallo no avanza, y con dos manos vale cualquiera
 r=await ev(()=>{const R=[],q=s=>$('talk').querySelector(s);cap_(5,paso_(5,'cura'),'consulta');senala('cura',()=>R.push('fin'),2);q('[data-z=hand2]').click();R.push(!!q('.bien'));q('[data-u=pil]').click();q('[data-z=hand2]').click();R.push(!!q('.bien'));q('[data-u=pleister]').click();q('[data-z=hand2]').click();R.push(!!q('.bien'));
   cap_(4,paso_(4,'trenes'),'spoordrecht');senala('trenes',()=>{},1);q('[data-z="3:30"]').click();R.push(!!q('.bien'));q('[data-z="2:30"]').click();R.push(!!q('.bien'));return R});assert.deepEqual(r,[false,false,true,false,true]);
-// La compra: solo si se puede pagar, y el paso acaba al comprar. La carrera: llegar tarde no castiga
+// La compra: llegar sin monedas, quedarse sin ellas en la tienda o salir sin comprar no corta la historia
+assert.deepEqual(await ev(()=>['lotte','fatima','kiki'].map((k,i)=>{const c=[3,4,6][i],m=donde(k),R=[];for(const caso of['sin monedas','sale sin comprar']){cap_(c,paso_(c,'compra'),m);st.mon=caso=='sin monedas'?0:20;habla(k);sigue();if(venta)cierraTienda();if(caso!='sin monedas')sigue();R.push(paso().t!='compra')}return R.join()})),['true,true','true,true','true,true']);
+// Si se compra, el paso acaba igual. La carrera: llegar tarde no castiga
 r=await ev(()=>{const R=[];cap_(3,paso_(3,'compra'),'modas');st.mon=3;entrada();R.push(paso().t);cap_(3,paso_(3,'compra'),'modas');st.mon=20;entrada();R.push(paso().t);habla('lotte');sigue();venta.art=TIENDA.lotte.l[3];aLaCesta();empiezaPago();ponMoneda(5);ponMoneda(1);cobra();cierraTienda();sigue();R.push(paso().t,st.mon,st.own.length);
   for(const s of[40,0]){const i=CH[4].steps.findIndex(x=>x.reloj);cap_(4,i,'spoordrecht');entrada();st.find=3;quedan=s;responde(O.find(o=>o.w=='trein'));$('ok').click();R.push(st.mon,$('talk').querySelector('.say .nl').textContent);sigue();R.push(paso().t)}return R});
 assert.deepEqual(r,['boss','compra','boss',14,1,8,'Mooi op tijd! Stap maar in.','boss',3,'Je bent te laat, maar de trein ook. Wat een geluk!','boss']);console.log('escuchar, comprar y correr bien');
