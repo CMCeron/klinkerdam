@@ -1,0 +1,221 @@
+# Documento de diseño del juego (GDD)
+
+Describe el juego tal como está construido el 1 de enero de 2027. Las cifras salen del código. Donde el juego se apartó del diseño aprobado, se dice en [Cambios respecto al diseño](#cambios-respecto-al-diseño).
+
+## Índice
+
+1. [Pilares](#pilares)
+2. [Bucle de juego](#bucle-de-juego)
+3. [Controles](#controles)
+4. [Mecánicas](#mecánicas)
+5. [Combate](#combate)
+6. [Rivales](#rivales)
+7. [Progresión](#progresión)
+8. [Economía](#economía)
+9. [Cocina](#cocina)
+10. [Mercado y retos](#mercado-y-retos)
+11. [Pantallas](#pantallas)
+12. [Reglas de aprendizaje](#reglas-de-aprendizaje)
+13. [Cambios respecto al diseño](#cambios-respecto-al-diseño)
+
+## Pilares
+
+1. **Entender antes que memorizar.** Cada palabra llega con dibujo, sonido, frase y situación.
+2. **Curiosidad.** Los nombres están ocultos; descubrirlos es la recompensa.
+3. **Fallar sale barato.** Se pierden monedas, nunca palabras ni avance.
+4. **El pueblo habla neerlandés.** Ninguna instrucción del juego va en boca de un vecino.
+
+## Bucle de juego
+
+![Ciclo del juego](../img/flujo-ciclo.png)
+
+- **Cada minuto:** acercarse, traducir o hablar, responder, recibir monedas.
+- **Cada capítulo:** conversar, traducir palabras, lección, búsqueda de memoria, gramática, rival importante, letra y pista.
+- **Toda la partida:** reunir las seis letras de WOORDEN, encontrar al ladrón y terminar el capítulo 7 del enfoque elegido. Después quedan los otros dos enfoques.
+
+## Controles
+
+| Acción | Móvil | Teclado y ratón |
+| --- | --- | --- |
+| Andar | Tocar un sitio, o arrastrar el dedo | Clic, flechas o W A S D |
+| Hablar, entrar, usar | Botón amarillo | Espacio o Intro |
+| Traducir | Botón «Traducir» | T (o Espacio si no hay nadie con quien hablar) |
+| Cerrar un panel | Botón del panel o gesto de volver | Escape |
+| Menú | Botón «Menú» | Clic en «Menú» |
+
+Al tocar un sitio, el personaje busca solo el camino. Al tocar algo con lo que se puede actuar, va hasta allí.
+
+## Mecánicas
+
+### Traducir con De Tolk
+
+Al acercarte a una cosa se activa «Traducir». De Tolk muestra artículo, palabra, traducción, cómo suena y una frase de ejemplo, y lo dice en voz alta. La palabra pasa al Registro; en el mapa, el nombre vuelve a quedar oculto.
+
+Durante una búsqueda de memoria, De Tolk solo traduce lo que nunca has visto.
+
+### Hablar
+
+Los vecinos hablan en neerlandés y la traducción va debajo, en la franja de De Tolk. Antes de recibir el aparato solo ves descrito el gesto de quien te habla. Cuando respondes, eliges entre dos frases en neerlandés; si fallas, se explica por qué y vuelves a elegir. Desde el capítulo 2 puedes tocar palabras sueltas de un diálogo para ver qué significan.
+
+### Buscar de memoria
+
+Un vecino pide algo, por ejemplo «Waar is de kat?», y lo señalas en el mapa. Son cuatro encargos por búsqueda. Tras dos fallos aparece una ayuda.
+
+### Andar
+
+| | |
+| --- | --- |
+| A pie | 70 píxeles por segundo |
+| En bicicleta | 128 píxeles por segundo, solo al aire libre |
+| Tren | Desde el capítulo 4, gratis, entre los pueblos abiertos |
+
+### Personaje
+
+Chica o chico, 6 tonos de piel, 9 peinados, 8 colores de pelo, 8 abrigos, 4 prendas de abajo y 6 accesorios. En tiendas hay 3 abrigos y 4 accesorios más. Se cambia en el espejo de casa. Los textos en español concuerdan con la elección.
+
+## Combate
+
+![Combate](../3-lanzamiento/kit-de-prensa/capturas/ancha-06-combate.png)
+
+Por turnos. Empiezas con 5 corazones. En tu turno eliges:
+
+| Acción | Qué haces | Efecto |
+| --- | --- | --- |
+| **Golpe rápido** | Responder una pregunta fácil | −1 al rival, o −2 si contestas en menos de 6 segundos |
+| **Golpe fuerte** | Ordenar letras o una frase | −2 al rival |
+| **Mochila** | Usar un objeto | No gasta el turno |
+| **Dejarlo** | Salir | No se pierde nada |
+
+Si fallas, pierdes un corazón y ves la respuesta correcta. El rival no tiene turno propio: solo golpea cuando fallas.
+
+| Objeto | Efecto |
+| --- | --- |
+| Stroopwafel | +1 corazón |
+| Plato cocinado | De +2 a +4 corazones, según la receta |
+| Café | El siguiente golpe vale doble |
+| Paraguas | Para el siguiente golpe del rival |
+| Pista | Quita dos respuestas malas en el siguiente golpe rápido |
+
+**Ganar:** +20 monedas contra un rival importante, +5 contra uno pequeño. **Perder:** −10 o −3, sin bajar de cero, y puedes repetir. Las palabras nunca se pierden.
+
+Al ganar, el rival recupera su nombre y se calma: no se hace daño a nadie. El combate final exige además elegir la frase «Welkom!».
+
+## Rivales
+
+![Rivales](../img/rivales.png)
+
+| Capítulo | Rival pequeño (opcional) | Vida | Rival importante | Vida |
+| --- | --- | --- | --- | --- |
+| 1 | de gans, el ganso | 4 | de meeuw, la gaviota | 7 |
+| 2 | de spin, la araña | 5 | het stofmonster, el monstruo de polvo | 8 |
+| 3 | de wesp, la avispa | 5 | de robot, la caja enloquecida | 9 |
+| 4 | de duif, la paloma | 5 | de stormwolk, la nube de tormenta | 10 |
+| 5 | de mug, el mosquito | 5 | de papierdraak, el dragón de papel | 11 |
+| 6 | de kwal, la medusa | 5 | de krab, el cangrejo | 11 |
+| 7 | Los anteriores, con 1,5 veces su vida | | de woordendief, el ladrón de palabras | 14 |
+
+Los pequeños reaparecen 90 segundos después de vencerlos. Los importantes pertenecen a la historia y preguntan palabras de su capítulo.
+
+## Progresión
+
+![Capítulos](../img/flujo-capitulos.png)
+
+| Cap. | Título | Lugar | Gramática | Palabras comunes |
+| --- | --- | --- | --- | --- |
+| 1 | El pueblo | Klinkerdam | Saludos, números del 1 al 10 | 24 |
+| 2 | La casa | Casa de Els | Plurales, *mijn* y *jouw* | 38 |
+| 3 | Comer y comprar | Winkelbeek | *Niet* y *geen* | 41 |
+| 4 | Moverse | Spoordrecht | Verbo en segundo lugar y la hora | 38 |
+| 5 | Gestiones | Spoordrecht | Poder, querer y tener que | 38 |
+| 6 | Tiempo libre | Duinzand | Contar lo que hiciste | 38 |
+| 7 | Según el enfoque | Piso, oficina o fiesta | Repaso | 16 propias |
+
+**Enfoques:** vivir allí, trabajar o colegas. Cada uno añade 5 palabras por capítulo del 2 al 6 y un capítulo 7 propio. Se puede cambiar en cualquier momento sin perder nada.
+
+**Qué se desbloquea:** el puente (capítulo 1), los retos (al acabar el 1), la casa de Els (2), Winkelbeek y el aviso de palabras a punto de olvidarse (3), el tren y las bicicletas (4), el ayuntamiento y la consulta (5), Duinzand (6).
+
+## Economía
+
+Una sola moneda, sin dinero real.
+
+| Entrada | Monedas |
+| --- | --- |
+| Rival importante / pequeño | +20 / +5 |
+| Plato entregado a quien lo pidió | +10 |
+| Reto del día | +10 |
+| Prueba de un vecino, reto o misión del mercado | +5 |
+| Búsqueda, lección o práctica de gramática | +3 |
+
+| Salida | Monedas |
+| --- | --- |
+| Derrota contra rival importante / pequeño | −10 / −3 |
+| Stroopwafel, café | 3, 5 |
+| Pista, paraguas | 4, 6 |
+| Ingredientes | 1 a 3 |
+| Recetas | 12 (Sanne y Mo), 14 (Kiki) |
+| Abrigos | 8, 8 y 10 |
+| Gorra, gafas de sol, sombrero, capa | 6, 8, 9 y 14 |
+| Cometa para casa | 10 |
+| Bicicleta, y cada color | 20, y 5 |
+
+Comprar también enseña: el precio se oye en neerlandés y hay que pagar la cantidad correcta.
+
+**Equilibrio observado:** tres partidas automáticas con un 85 % de aciertos acabaron con 265 monedas en el bolsillo. Comprar todo lo que se vende una sola vez cuesta 146. Es un indicio de que sobran monedas al final; conviene confirmarlo con jugadores antes de tocar precios.
+
+## Cocina
+
+![Cocina](../3-lanzamiento/kit-de-prensa/capturas/ancha-07-cocina.png)
+
+Se cocina en casa siguiendo la receta en neerlandés: «Snijd de kaas» y tocas el queso. Con más de un error, el plato cura un corazón menos. Caben tres platos en la mochila.
+
+| Receta | Cómo se consigue | Cap. | Cura |
+| --- | --- | --- | --- |
+| de tosti | Encargo de Kees (obligatoria) | 1 | 2 |
+| de pannenkoek | Encargo de Daan | 2 | 2 |
+| de erwtensoep | Encargo de opa Henk | 2 | 3 |
+| de appeltaart | Café de Sanne | 3 | 3 |
+| de stamppot | Tienda de Mo | 3 | 3 |
+| de poffertjes | Encargo de Joris | 4 | 3 |
+| de kippensoep | Encargo de la doctora Vos | 5 | 4 |
+| de kibbeling | Tienda de la playa | 6 | 4 |
+| de oliebol | Encargo de Willem, tras el final | 7 | 4 |
+
+## Mercado y retos
+
+**Mercado de Noor:** los carteles cambiados, atender el puesto, la cuenta y el ganso. Cada misión da 5 monedas y, la primera vez, un ingrediente. Atender el puesto y la cuenta vuelven a pagar al repetirlas; las otras dos, no.
+
+| Reto | En qué consiste |
+| --- | --- |
+| Contrarreloj | Todas las respuestas posibles en 60 segundos |
+| Memoria | Emparejar dibujos y palabras |
+| De o het | Una racha que termina al primer fallo |
+| Frases | Ordenar cinco frases |
+| Reto del día | Diez preguntas distintas cada día, una vez al día |
+
+**Coleccionables:** 10 stroopwafels escondidos en Klinkerdam. Cada uno enseña un número.
+
+## Pantallas
+
+![Pantallas](../img/flujo-pantallas.png)
+
+Título · creación del personaje · mapa con objetivo arriba y botones abajo · ficha de De Tolk · diálogo con retrato · pregunta · lección · combate · cocina · tienda · menú (registro, mochila, retos, viajar, bicicleta, enfoque y ajustes) · fin de capítulo.
+
+## Reglas de aprendizaje
+
+- *De* va siempre en azul y *het* en naranja, y además siempre escrito.
+- **Tipos de pregunta:** del dibujo a la palabra, de la palabra al dibujo, significado, *de* o *het*, escuchar y elegir, ordenar letras y ordenar frases.
+- **Nivel por palabra:** de 0 a 5. Sube con cada acierto y baja con cada fallo.
+- **Olvido:** una palabra está a punto de olvidarse cuando pasan más de 0,7 × 2^nivel días sin verla. Con nivel 0 son unas 17 horas; con nivel 5, unos 22 días. El repaso empieza por esas.
+- En las pruebas de los vecinos, las preguntas falladas vuelven al final hasta acertarlas.
+
+La lista completa está en el [anexo de vocabulario](../2-produccion/anexo-vocabulario.md).
+
+## Cambios respecto al diseño
+
+| Diseño aprobado | Juego actual | Motivo |
+| --- | --- | --- |
+| La traducción de los diálogos se escondía desde el capítulo 5 | Siempre a la vista, bajo la frase | Decisión de CMCeron, 29 de diciembre |
+| Los vecinos usaban algo de español | Solo neerlandés natural | Decisión de CMCeron, 29 de diciembre |
+| De Tolk mejoraba por fases (oído, sin red) | Traduce cosas y diálogos desde el principio | Consecuencia de lo anterior |
+| Tecla M para el menú | No existe | Sin construir |
+| Personajes de 16 × 16 | 16 × 32 | Decisión de CMCeron, 27 de diciembre |
