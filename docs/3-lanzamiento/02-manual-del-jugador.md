@@ -77,9 +77,10 @@ Al comprar, escucha el precio: tienes que pagar la cantidad exacta.
 
 1. Consigue una receta: ayudando a un vecino que no recuerda su comida favorita, o comprándola.
 2. Compra los ingredientes a Noor.
-3. Cocina en tu casa siguiendo los pasos en neerlandés.
+3. Cocina en tu casa. En cada paso, lee la frase en neerlandés y toca lo que pide.
+4. Haz el gesto: cortar, pelar, remover, darle la vuelta… Si esperas un momento, una mano te enseña cómo. Con teclado, mantén pulsado espacio.
 
-Puedes llevar tres platos. Si te equivocas más de una vez, el plato cura menos.
+Cada paso da de una a tres estrellas, y el plato también. Con una sola estrella, el plato cura un corazón menos. Si sales a medias, no gastas nada. Puedes llevar tres platos.
 
 ## Menú
 

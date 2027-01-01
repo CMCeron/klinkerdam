@@ -2,6 +2,9 @@
 
 ## Sin publicar
 
+- Cocinar cambia por completo: cada paso es un minijuego visto de cerca, que se hace con el dedo, el ratón o el teclado. Hay catorce gestos (cortar, pelar, untar, verter, remover, voltear…) y de una a tres estrellas por paso y por plato.
+- Las nueve recetas tienen pasos nuevos en neerlandés, con sus 22 grabaciones de voz. El recetario guarda el mejor resultado. Las partidas guardadas siguen valiendo.
+- Pruebas nuevas: `pruebas/cocina.js` y `pruebas/voz/nuevas.py`, que graba solo las frases que faltan.
 - En pantallas apaisadas, como la de un ordenador, los 13 interiores tienen su propio plano, más ancho que alto: caben enteros, con la puerta a la vista. En vertical, en el móvil, siguen igual, y las partidas guardadas siguen valiendo.
 - Prueba nueva, `pruebas/ancha.js`, que lo comprueba. Con `PANTALLA=1919x870` delante, las que usan `base.js` se pasan como en un ordenador.
 

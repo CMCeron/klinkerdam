@@ -48,6 +48,12 @@ Son scripts clásicos, no módulos, para que el juego se abra con doble clic. To
 
 `portada.js` se carga el último porque arranca el juego.
 
+## Cocina
+
+Una receta es una lista de pasos en `src/datos/recetas.js`: frase, lo que hay que coger, minijuego y sus opciones. `src/escenas/cocinar.js` lleva el orden de los pasos, el dedo y las estrellas; `src/sistemas/gestos-cocina.js` tiene los minijuegos, y `src/arte/cocina-cerca.js`, los dibujos.
+
+Cada minijuego cumple el mismo contrato, explicado al principio de `gestos-cocina.js`. Su función `mano(t)` dice por dónde va el dedo: la usan a la vez la mano de ejemplo, el teclado y las pruebas, así que un minijuego nuevo queda probado al escribirla. La pista y la traducción de cada frase están en `TXT.cocina.pasos`.
+
 ## Idiomas
 
 El juego enseña siempre neerlandés. Lo que puede cambiar es el idioma de quien juega, que de momento es solo español.
@@ -120,6 +126,7 @@ Clave `klinkerdam1`. Se guarda tras cada acción, al cerrar la página y al camb
 | `foco`, `hecho7`, `s7` | Enfoque, finales conseguidos y punto de cada capítulo 7 |
 | `mon`, `inv`, `ing`, `plat` | Monedas, objetos, ingredientes y platos |
 | `rec`, `own`, `letras`, `waf` | Recetas, compras, letras y stroopwafels |
+| `est` | Mejor resultado de cada receta, de 1 a 3 estrellas |
 | `rc`, `mk`, `gr` | Récords, misiones del mercado y gramática vista |
 | `look`, `nom` | Aspecto y nombre |
 | `map`, `x`, `y`, `fase` | Dónde estás y parte del comienzo |

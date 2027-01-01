@@ -53,7 +53,7 @@ premio:'Cada misión da 5 monedas, y un ingrediente la primera vez.',hecha:'Hech
 noEsEso:'No es eso. Prueba otra vez.',queCartel:'¿Qué cartel va en este puesto?',cartelBien:nl=>`Cartel en su sitio: <b lang="nl">${nl}</b>.`,
 quePide:'¿Qué te pide?',esoEs:nl=>`Eso es, <b lang="nl">${nl}</b>.`,cuantos:'¿Cuántos?',cifra:(nl,n)=>`<b lang="nl">${nl}</b> es ${n}.`,cuantoCobras:'¿Cuánto cobras en total?'},
 cocina:{
-verbos:{snijden:'Cortar',bakken:'Freír u hornear',koken:'Hervir',roeren:'Remover'},
+verbos:{snijden:'Cortar',bakken:'Freír u hornear',koken:'Hervir',roeren:'Remover',stampen:'Machacar'},
 favorita:'¿Cuál es su comida favorita?',noParece:'No parece eso. Mira otra vez las pistas.',
 apuntas:(nl,ingredientes,tosti)=>`Tiene que ser <b lang="nl">${nl}</b>. Te apuntas la receta: ${ingredientes.join(', ')}. ${tosti?'La mantequilla está en la nevera de tu casa.':'Los ingredientes se compran en el mercado de Noor.'}`,
 asiSeLlama:plato=>`¡${plato}! ¡Sí, así se llama! ¡Muchas gracias!`,premio:'Te quedas la receta y 10 monedas.',
@@ -61,8 +61,33 @@ cocinaEnCasa:(plato,falta)=>`Cocina en tu casa ${plato}${falta.length?'. Te falt
 enNevera:'En la nevera hay',mantequilla:'la mantequilla. Te la guardas.',sinIngredientes:'No te queda ningún ingrediente. Se compran en el mercado de Klinkerdam.',
 misRecetas:(n,platos)=>`Mis recetas: ${n} de 9. Puedes llevar 3 platos a la vez (tienes ${platos}).`,devuelve:(plato,n)=>`${plato}. Devuelve ${n} corazones`,
 seVende:donde=>`Se vende en ${donde}`,noRecuerda:quien=>`${quien} no recuerda el nombre`,ninguna:'Todavía no conoces ninguna receta.',
-otroVerbo:nl=>`Eso es «${nl}». Prueba otra cosa.`,otroIngrediente:(nl,es)=>`Eso es «${nl}», ${es}.`,
-regular:'Ha salido regular',maravilla:'¡Te ha salido de maravilla!',aLaMochila:'Guardar en la mochila'},
+otroVerbo:(nl,es)=>`Eso es para «${nl}», ${es.toLowerCase()}.`,otroIngrediente:(nl,es)=>`Eso es «${nl}», ${es}.`,
+resultado:['Se puede comer','¡Te ha salido muy bien!','¡Te ha salido de maravilla!'],estrellas:n=>`${n} de 3 estrellas`,record:'¡Tu mejor plato hasta ahora!',
+// Al terminar un paso, de peor a mejor
+notas:['Puede salir mejor','¡Bien hecho!','¡Perfecto!'],queCoges:'Lee la frase y toca lo que pide.',teclado:'Con teclado: mantén pulsado espacio.',
+// Cómo se hace cada minijuego
+gestos:{
+cortar:'Recorre la línea de puntos, de arriba abajo.',pelar:'Frota la piel hasta que no quede nada.',untar:'Frota el pan para cubrirlo de mantequilla.',
+colocar:'Arrastra cada loncha hasta el centro del pan.',echar:'Arrástralo hasta su sitio y suéltalo.',verter:'Mantén pulsado para echar. Suelta al llegar a la línea.',
+romper:'Toca cuando la flecha esté en la zona verde.',remover:'Remueve en círculos, sin prisa.',voltear:'Espera a que se dore y desliza hacia arriba para darle la vuelta.',
+dorar:'Toca cada pieza cuando esté dorada.',hornear:'Toca el horno cuando la tarta esté dorada.',hervir:'Mantén pulsado para subir el fuego. Que la flecha siga en lo verde.',
+machacar:'Toca los trozos para machacarlos.',espolvorear:'Pásalo por encima hasta cubrirlo todo.'},
+// Cada paso: [pista antes de elegir, traducción después]
+pasos:{
+'Snijd het brood.':['Corta… ¿qué hay que cortar?','Corta el pan.'],'Smeer de boter op het brood.':['Unta algo en el pan. ¿El qué?','Unta la mantequilla en el pan.'],
+'Snijd de kaas.':['Ahora corta… ¿el qué?','Corta el queso.'],'Leg de kaas op het brood.':['Pon algo encima del pan. ¿El qué?','Pon el queso encima del pan.'],'Bak de tosti.':['¿Qué necesitas para hacer la tosti?','Haz la tosti en la sartén.'],
+'Doe de bloem in de kom.':['Echa algo en el cuenco. Aquí «bloem» no es una flor','Echa la harina en el cuenco.'],'Breek het ei.':['Rompe… ¿el qué?','Rompe el huevo.'],'Giet de melk in de kom.':['Vierte algo en el cuenco. ¿El qué?','Vierte la leche en el cuenco.'],
+'Roer alles goed door.':['¿Qué necesitas ahora?','Remuévelo todo bien.'],'Bak de pannenkoek.':['¿Y para terminar?','Haz la tortita en la sartén.'],
+'Schil de wortel.':['Pela… ¿el qué?','Pela la zanahoria.'],'Snijd de wortel.':['Corta… ¿el qué?','Corta la zanahoria.'],'Doe de erwten in de pan.':['Echa algo en la cazuela. ¿El qué?','Echa los guisantes en la cazuela.'],'Kook de soep.':['¿Dónde se hace la sopa?','Hierve la sopa.'],
+'Snijd de worst.':['Corta… ¿el qué?','Corta la salchicha.'],'Roer de soep.':['¿Qué necesitas ahora?','Remueve la sopa.'],
+'Schil de appel.':['Pela… ¿el qué?','Pela la manzana.'],'Snijd de appel.':['Corta… ¿el qué?','Corta la manzana.'],'Doe de boter in de kom.':['Echa algo en el cuenco. ¿El qué?','Echa la mantequilla en el cuenco.'],
+'Strooi de suiker over de taart.':['Espolvorea algo sobre la tarta. ¿El qué?','Espolvorea el azúcar sobre la tarta.'],'Bak de taart.':['«Bakken» vale para la sartén y para el horno. ¿Qué coges?','Hornea la tarta.'],
+'Schil de aardappel.':['Pela… ¿el qué?','Pela la patata.'],'Snijd de aardappel.':['Corta… ¿el qué?','Corta la patata.'],'Kook alles gaar.':['¿Dónde se cuece todo?','Cuécelo todo hasta que esté tierno.'],'Stamp alles fijn.':['¿Qué necesitas para hacerlo puré?','Machácalo todo bien.'],'Leg de worst erop.':['Pon algo encima. ¿El qué?','Pon la salchicha encima.'],
+'Bak de poffertjes.':['¿Qué necesitas ahora?','Haz las tortitas en la plancha.'],'Strooi de suiker erover.':['Espolvorea algo por encima. ¿El qué?','Espolvorea el azúcar por encima.'],
+'Snijd de ui.':['Corta… ¿el qué?','Corta la cebolla.'],'Doe de kip in de pan.':['Echa algo en la cazuela. ¿El qué?','Echa el pollo en la cazuela.'],
+'Snijd de vis.':['Corta… ¿el qué?','Corta el pescado.'],'Strooi de bloem over de vis.':['Espolvorea algo sobre el pescado. ¿El qué?','Espolvorea la harina sobre el pescado.'],'Bak de vis.':['¿Y para terminar?','Fríe el pescado.'],
+'Bak de oliebollen.':['¿Qué necesitas ahora?','Fríe los buñuelos.']},
+aLaMochila:'Guardar en la mochila'},
 retos:{
 titulo:'Retos',
 lista:{reloj:['Contrarreloj','Todas las respuestas que puedas en 60 segundos'],memoria:['Memoria','Empareja dibujos y palabras'],dehet:['De o het','Una racha que termina al primer fallo'],frases:['Frases','Ordena 5 frases'],dia:['Reto del día','10 preguntas distintas cada día, con premio doble']},

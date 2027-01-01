@@ -27,15 +27,7 @@ rivales:{gans:'el ganso', meeuw:'la gaviota', spin:'la araña', stof:'el monstru
 ingredientes:{kaas:'el queso', brood:'el pan', boter:'la mantequilla', bloem2:'la harina', melk:'la leche', ei:'el huevo', erwten:'los guisantes', wortel:'la zanahoria', worst:'la salchicha', appel:'la manzana', suiker:'el azúcar', aardappel:'la patata', kip:'el pollo', ui:'la cebolla', vis:'el pescado'},
 // Recetas: [traducción, pista de cada paso]
 recetas:{
-tosti:['el sándwich caliente de queso',['Corta… ¿qué hay que cortar?','Ahora corta… ¿el qué?','Coge…','¿Qué hay que hacer con la tosti?']],
-pannenkoek:['la tortita grande',['Coge… (en la cocina, «bloem» no es una flor: es harina)','Coge…','Coge…','¿Qué toca ahora?','¿Y para terminar?']],
-erwtensoep:['la sopa de guisantes',['Corta…','¿Qué hay que hacer con los guisantes?','Coge…','¿Qué toca ahora?']],
-appeltaart:['la tarta de manzana',['Corta…','Coge…','Coge…','¿Qué hay que hacer con la harina?','¿Y para terminar?']],
-stamppot:['el puré con verdura',['Corta…','Corta…','¿Qué toca ahora?','Coge…','¿Y para terminar?']],
-poffertjes:['las tortitas pequeñas',['Coge…','Coge…','Coge…','¿Qué toca ahora?','¿Y ahora?','Para terminar, coge…']],
-kippensoep:['la sopa de pollo',['Corta…','Corta…','¿Qué hay que hacer con el pollo?','¿Y para terminar?']],
-kibbeling:['el pescado frito',['Corta…','Coge…','Coge…','¿Y para terminar?']],
-oliebol:['el buñuelo',['Coge…','Coge…','¿Qué toca ahora?','¿Y ahora?','Para terminar, coge…']]},
+tosti:'el sándwich caliente de queso',pannenkoek:'la tortita grande',erwtensoep:'la sopa de guisantes',appeltaart:'la tarta de manzana',stamppot:'el puré con verdura',poffertjes:'las tortitas pequeñas',kippensoep:'la sopa de pollo',kibbeling:'el pescado frito',oliebol:'el buñuelo'},
 // Artículos de las tiendas
 articulos:{
 wafel:'Recuperas un corazón en un combate',
