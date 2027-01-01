@@ -11,7 +11,7 @@ const conVentana=(x,k='#e4572e')=>[mueble(F.ventana,x,40,0,0,{alto:1}),mueble(F.
 
 // Cocina a la izquierda con su mesa, y dormitorio a la derecha
 ancha('micasa',320,['crema','madera',(g,R)=>{azulejo(R,24,110);alfombra(g,212,134,44,23,'#d8475a')}],[
- [130,150,170,175,-70,-32],[140,65,150,75,112,0],[160,70,195,110,114,0],[165,220,195,230,46,-156],[170,45,185,55,114,-14],[0,220,30,230,0,-48]],
+ [130,150,170,175,-70,-32],[140,65,150,75,112,0],[160,70,195,110,114,0],[165,220,195,230,46,-156],[170,45,185,55,114,-14],[0,220,30,230,0,-48],[50,138,58,146,76,-20],[135,220,145,228,130,-52]],
  [...conVentana(178),mueble(F.planta,304,176,10,5)]);
 // Salón a la izquierda, cocina y mesa en el centro, dormitorio y baño a la derecha
 ancha('els',340,['azul','madera',(g,R)=>{azulejo(R,158,74);alfombra(g,84,156,46,22,'#5b98c8')}],[

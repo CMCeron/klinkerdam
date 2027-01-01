@@ -221,6 +221,8 @@ No se puede perder: todo plato se termina. La media de los pasos da las estrella
 | de kibbeling | Tienda de la playa | 6 | 4 |
 | de oliebol | Encargo de Willem, tras el final | 7 | 4 |
 
+**Muebles para tu casa:** Mo vende una planta (8), una lámpara (12), un reloj (15) y un televisor (20). Se ven en tu casa de Klinkerdam.
+
 ## Mercado y retos
 
 **Mercado de Noor:** los carteles cambiados, atender el puesto, la cuenta y el ganso. Cada misión da 5 monedas y, la primera vez, un ingrediente. Atender el puesto y la cuenta vuelven a pagar al repetirlas; las otras dos, no.
@@ -246,9 +248,10 @@ Título · creación del personaje · mapa con objetivo arriba y botones abajo �
 - *De* va siempre en azul y *het* en naranja, y además siempre escrito.
 - **Tipos de pregunta:** del dibujo a la palabra, de la palabra al dibujo, significado, *de* o *het*, escuchar y elegir, ordenar letras y ordenar frases.
 - **Nivel por palabra:** de 0 a 5. Sube con cada acierto y baja con cada fallo.
-- **Olvido:** una palabra está a punto de olvidarse cuando pasan más de 0,7 × 2^nivel días sin verla. Con nivel 0 son unas 17 horas; con nivel 5, unos 22 días. El repaso empieza por esas.
+- **Olvido:** una palabra está a punto de olvidarse cuando pasan más de 0,7 × 2^nivel días sin verla. Con nivel 0 son unas 17 horas; con nivel 5, unos 22 días. El repaso empieza por esas. Desde el capítulo 2, lo que está a punto de olvidarse lleva un globo con una interrogación en el mapa: al tocarlo hay que decir cómo se llama, y acertar da una moneda.
 - **Repaso entre capítulos:** del 2 al 7, cada lección añade dos preguntas de capítulos anteriores, marcadas como «Repaso». En los jefes del 2 al 6, hasta la mitad de las palabras son de antes. Siempre salen primero las que aún no se han usado y las que más falta hace repasar. El capítulo 7 recoge todas las que queden sin usar: las 258 palabras de una partida se practican al menos una vez.
-- En las lecciones, las preguntas falladas vuelven al final hasta acertarlas.
+- En las lecciones, las palabras nuevas se practican uniendo parejas, en tableros de cinco como mucho. En el repaso, las preguntas falladas vuelven al final hasta acertarlas.
+- Cada truco de gramática desde el capítulo 2 añade una frase de «zijn», y desde el 3, una frase del truco anterior.
 
 La lista completa está en el [anexo de vocabulario](../2-produccion/anexo-vocabulario.md).
 

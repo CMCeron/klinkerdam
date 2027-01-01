@@ -16,7 +16,8 @@ casa('micasa',{w:200,h:250,fuera:['klinkerdam',122,486],bg:()=>sala(200,250,'cre
  mueble(F.nevera,16,68,18,8,{uso:'nevera'}),mueble(F.encimera(58),56,68,58,8),mueble(F.fregadero,40,54,0,0,{alto:1}),mueble(M.brood,62,52,0,0,{alto:1}),mueble(F.utiles,78,52,0,0,{alto:1}),mueble(F.horno,96,68,20,8,{uso:'cocina'}),mueble(F.campana,96,34,0,0,{alto:1}),mueble(F.vajilla,121,68,24,8,{uso:'recetas'}),
  mueble(F.ventana,52,38,0,0,{alto:1}),mueble(F.cortina(0,'#e4572e'),32,39,0,0,{alto:1}),mueble(F.cortina(1,'#e4572e'),72,39,0,0,{alto:1}),
  mueble(F.espejo,146,70,16,5,{uso:'espejo'}),mueble(S.bed,176,108,32,34),mueble(F.mesa(40),150,170,38,12),mueble(F.silla,138,156,10,4),mueble(F.silla,162,156,10,4),mueble(F.plato,150,157,0,0,{alto:1}),mueble(F.planta,16,224,10,5),mueble(S.kast,180,226,28,8),
- mueble(S.vlieger,178,50,0,0,{alto:1,si:'vlieger'})],npc:{}});
+ mueble(S.vlieger,178,50,0,0,{alto:1,si:'vlieger'}),
+ obj('klok',16,112,12,6,{si:'mu:klok'}),obj('televisie',30,156,28,10,{si:'mu:televisie'}),obj('lamp',54,142,10,5,{si:'mu:lamp'}),obj('plant',140,224,12,6,{si:'mu:plant'})],npc:{}});
 casa('els',{w:236,h:300,fuera:['klinkerdam',328,486],bg:()=>sala(236,300,'azul','madera',(g,R)=>{azulejo(R,158,74);alfombra(g,84,206,44,26,'#5b98c8');}),objs:[
  obj('deur',20,60,20,4,{pared:1}),obj('raam',122,44,0,0,{pared:1}),obj('klok',46,66,12,6),obj('kast',82,68,26,8),obj('koelkast',168,68,18,8),mueble(F.encimera(42,'#7fae6a'),204,68,42,8),
  obj('televisie',30,132,28,10),obj('lamp',62,130,10,5),obj('bank',30,176,36,7,{sp:'bank'}),obj('tafel',164,166,42,12),ob_('boek','boek',156,154,0,0,{sobre:166}),obj('stoel',196,164,10,5),obj('sleutel',178,154,0,0,{sobre:166}),

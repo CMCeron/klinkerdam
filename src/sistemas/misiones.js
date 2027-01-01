@@ -5,7 +5,7 @@ const paso=()=>pasos()[st.step],pasos=()=>st.ch<7?CH[st.ch].steps:st.ch==7?CH7[s
 const buscando=()=>{const p=paso();return p?.t=='find'&&!st.fase?p.l[st.find]:st.ganso?null:null};
 function meta(){const p=paso();if(st.fase=='casa')return['klinkerdam',null];if(st.fase)return null;if(st.ganso)return['klinkerdam',RV.find(r=>r.riv=='gans')];
   if(!p){return null}
-  if(p.t=='words'){if(st.ch==1&&!kn(0))return['klinkerdam',{w:'fiets'}];const f=delPaso(p).filter(i=>!st.known[i]);const aqui=f.some(i=>MAPA[mk_].objs.some(o=>o.w==i));if(aqui&&st.ch==1&&f.length<=3)return[mk_,{w:f[0]}];return aqui||!f.length?null:[dondeW(f[0]),null]}
+  if(p.t=='words'){if(st.ch==1&&!kn(0))return['klinkerdam',{w:'fiets'}];const f=delPaso(p).filter(i=>!st.known[i]);const aqui=f.some(i=>hayW(mk_,i));if(aqui&&st.ch==1&&f.length<=3)return[mk_,{w:f[0]}];return aqui||!f.length?null:[dondeW(f[0]),null]}
   if(p.t=='find'){const w=p.l[st.find][0],k=dondeW(w);return fallos>1?[k,{w}]:k!=mk_&&!MAPA[mk_].in==!MAPA[k].in&&PUEBLOS.includes(k)?[k,null]:null}
   if(p.t=='sirve')return metaCafe();
   if(p.t=='lleva')return metaEncargo(p);

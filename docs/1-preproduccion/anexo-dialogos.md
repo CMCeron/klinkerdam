@@ -86,6 +86,8 @@ Al terminar:
 - Zij is de juf. (Ella es la maestra)
 - Wij zijn vrienden. (Somos amigos)
 
+Vuelve en los trucos siguientes: Mijn boeken zijn oud (Mis libros son viejos), Jij bent een goede klant (Eres un buen cliente), Ik ben op het station (Estoy en la estación), Jij bent ziek (Estás enferm{a}), Wij zijn op het strand (Estamos en la playa), Jij bent mijn nieuwe buurman (Eres mi nuevo vecino), Ik ben op kantoor (Estoy en la oficina) y Wij zijn goede vrienden (Somos buenos amigos).
+
 ### 6. Traducir palabras con Kees
 
 Traducir las 12 palabras de este lado del canal.
@@ -1388,7 +1390,7 @@ Capítulo 6:
 - **Daan:** «Zullen we voetballen?» (¿Jugamos al fútbol?)
 - **Opa Henk:** «Ah, daar ben je weer!» (¡Ah, ya estás aquí otra vez!)
 - **Sanne:** «Hoi! Nog een koffie?» (¡Hola! ¿Otro café?)
-- **Mo:** «Hallo! Zeg het maar.» (¡Hola! Dime.)
+- **Mo:** «Hallo! Zoek je iets voor je huis?» (¡Hola! ¿Buscas algo para tu casa?)
 - **Lotte:** «Leuke jas heb je aan!» (¡Qué chulo el abrigo que llevas!)
 - **Joris:** «Goede reis!» (¡Buen viaje!)
 - **Fatima:** «Hé! Doet je fiets het nog?» (¡Eh! ¿Te funciona la bici?)

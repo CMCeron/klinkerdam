@@ -12,4 +12,7 @@ const GR={
 '7colegas':['Zullen we morgen afspreken?','Gisteravond hebben wij gedanst','Wil je nog even blijven?']};
 // En el capítulo 1 no se ordena la frase: se elige la forma de «zijn»
 const FORMAS=['ben','bent','is','zijn'];
+// «Ik ben, jij bent» vuelve en cada capítulo: una frase con palabras de ese capítulo
+const ZIJN={2:'Mijn boeken zijn oud',3:'Jij bent een goede klant',4:'Ik ben op het station',5:'Jij bent ziek',6:'Wij zijn op het strand','7vivir':'Jij bent mijn nieuwe buurman','7trabajar':'Ik ben op kantoor','7colegas':'Wij zijn goede vrienden'};
+for(const k in ZIJN)ZIJN[k]=[ZIJN[k],dic(ZIJN[k])];
 for(const k in GR)GR[k]=[...TXT.gramatica[k],GR[k].map(f=>[f,dic(f)])];

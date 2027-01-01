@@ -28,4 +28,5 @@ function route(tx,ty,o,de=me){const C=6,w=Math.ceil(mW/C),h=Math.ceil(mH/C),from
 const PUEBLOS=['klinkerdam','winkelbeek','spoordrecht','duinzand'],CAP={klinkerdam:1,winkelbeek:3,spoordrecht:4,duinzand:6},visible=k=>st.ch>=CAP[k];
 function salidaHacia(k){if(k==mk_)return null;const v=new Map([[mk_,null]]),q=[mk_];while(q.length){const a=q.shift();for(const o of(a==mk_?mapa:MAPA[a]).objs){const ds=o.door&&abierta(o)?[o.door]:o.tren&&st.ch>=4?PUEBLOS.filter(p=>p!=a&&visible(p)):[];for(const b of ds)if(!v.has(b)){v.set(b,a==mk_?o:v.get(a));if(b==k)return v.get(b);q.push(b)}}}return null}
 const donde=n=>{const ok=k=>{const a=MAPA[k].npc?.[n];return a&&entre(a[2],a[3])};return ok(mk_)?mk_:Object.keys(MAPA).find(ok)};
-const dondeW=w=>MAPA[mk_].objs.some(o=>o.w==w)?mk_:Object.keys(MAPA).find(k=>MAPA[k].objs.some(o=>o.w==w));
+// Lo que te has comprado (si) no cuenta: lo que piden está siempre en el pueblo
+const hayW=(k,w)=>MAPA[k].objs.some(o=>o.w==w&&!o.si),dondeW=w=>hayW(mk_,w)?mk_:Object.keys(MAPA).find(k=>hayW(k,w));

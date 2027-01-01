@@ -87,7 +87,7 @@ function cobra(){
   pagar(-p);V.cesta.forEach(a=>da(a[0]));{const q=paso();if(q?.t=='compra'&&V.cesta.some(a=>q.ids.includes(a[0])))st.find=1}guarda();good();
   cambiaFase('fin');diceTendero(MOSTRADOR.justo,'risa');$('fsal').style.visibility='hidden';$('fogon').querySelector('.bolsa b').textContent=st.mon;
   const grupos=[...new Set(V.cesta)].map(a=>{const n=V.cesta.filter(b=>b==a).length;return`<li>${conArticulo(a)}${n>1?' × '+n:''}</li>`}).join('');
-  ayudaTienda(V.cesta.some(a=>a[0]=='vlieger')?TC.cometa:TC.gracias);$('fnota').innerHTML=`<div class="sello n3 recibo"><span>${TC.llevas}</span><ul lang="nl">${grupos}</ul></div>`;
+  ayudaTienda(V.cesta.some(a=>/^(vlieger$|mu:)/.test(a[0]))?TC.enCasa:TC.gracias);$('fnota').innerHTML=`<div class="sello n3 recibo"><span>${TC.llevas}</span><ul lang="nl">${grupos}</ul></div>`;
   botones([TC.mochila,cierraTienda,'go']);$('fogon').querySelector('footer .go').focus({preventScroll:true});
   echaChispas(V,V.c.width/2,V.c.height*.45,FIESTA,30);
 }

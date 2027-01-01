@@ -36,7 +36,7 @@ Bienvenida, bienvenido a Klinkerdam. Alguien ha robado las palabras del pueblo y
 
 Acércate a algo y pulsa **Traducir**. Verás la palabra, cómo suena y una frase. Las palabras con **de** van en azul y las de **het**, en naranja: apréndelas juntas.
 
-Los nombres no se quedan en el mapa. Si olvidas uno, tradúcelo otra vez o míralo en el Registro.
+Los nombres no se quedan en el mapa. Si olvidas uno, tradúcelo otra vez o míralo en el Registro. Cuando llevas un tiempo sin ver una palabra, la cosa sale con un globo «?»: acércate, recuerda cómo se llama y ganas una moneda.
 
 ## Hablar
 

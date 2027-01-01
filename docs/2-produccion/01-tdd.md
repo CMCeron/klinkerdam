@@ -67,6 +67,10 @@ Son scripts clásicos, no módulos, para que el juego se abra con doble clic. To
 
 Los tres capítulos 7 (`CH7`) se crean con `fin7()` y tienen los mismos pasos en el mismo orden.
 
+**Lecciones:** `leccion()` enseña las tarjetas y después llama a `empareja()` (`parejas.js`). Con `solo` se salta las parejas, porque la práctica es el juego siguiente.
+
+**Olvido en el mapa:** `apagada(o)` dice si una cosa lleva globo, y `recuerda(i)` (`traductor.js`) hace la pregunta. Los muebles comprados llevan `si` en su mapa y `hayW()` no los cuenta, para que una misión no te mande a tu casa.
+
 **Palabras sin usar:** `crece()` marca con `p` cada palabra con la que se ha hecho algo. `sinUsar()` las pone primero en repasos y combates, y `paraLeccion()` recoge en el capítulo 7 las que queden.
 
 **Si cambian los pasos de un capítulo,** sube `PLAN` y añade a `MUDANZA` a qué paso nuevo va cada uno de los viejos. Así una partida a medias sigue donde estaba.

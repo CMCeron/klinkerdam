@@ -17,7 +17,12 @@
 - Se ganan menos monedas (2 por paso y 10 por jefe), el final cuesta 50 y la historia pasa por las tiendas de Lotte, Fatima y Kiki.
 - Las compras de los capítulos 3, 4 y 6 ya no paran la historia: si no te llegan las monedas o sales sin comprar, se sigue adelante.
 - En pantallas pequeñas, los botones de los paneles quedan siempre a la vista.
-- Unas 335 grabaciones de voz nuevas.
+- Las lecciones ya no acaban en preguntas de una en una: se unen parejas, cada palabra con lo que significa, en tableros de cinco como mucho.
+- Las palabras que se te están olvidando se marcan en el mapa con un globo. Si las recuerdas, ganas una moneda.
+- «Ik ben, jij bent» vuelve en todos los capítulos, y desde el 3 también una frase del truco anterior.
+- Mo vende muebles para tu casa: una planta, una lámpara, un reloj y un televisor.
+- Arreglado: en las frases de los trucos se leía «nuev{a}» en vez de «nuevo» o «nueva».
+- Unas 355 grabaciones de voz nuevas.
 - Pruebas nuevas: `pruebas/capitulos.js`, y `pruebas/copia.js`, que hace una copia para probar capítulos sueltos. `bot.js` usa ahora `pruebas/jugador.js`, que sabe jugar todos los pasos.
 - Repaso entre capítulos: del 2 al 7, cada lección añade dos preguntas de capítulos anteriores, marcadas como «Repaso», y los jefes del 2 al 6 mezclan palabras de antes.
 - La primera búsqueda ya no enseña la respuesta en español: lleva un hueco, como las demás.

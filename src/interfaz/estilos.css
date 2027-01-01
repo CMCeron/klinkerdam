@@ -188,6 +188,8 @@ button:disabled:not(.good):not(.bad){opacity:.5}
 .prendas{display:grid;gap:10px;flex:0 1 190px}.prendas button{display:flex;align-items:center;gap:10px;font:800 18px/1.1 var(--w);text-align:left}.prendas i{flex:none;width:22px;height:22px;border:3px solid var(--ink);border-radius:50%}.prendas i.no{background:#fff;border-style:dashed}
 .tintes{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:14px}.tintes button{width:46px;min-height:46px;padding:0;background:var(--c)}.tintes [aria-pressed=true]{outline:4px solid var(--ink);outline-offset:3px}
 @media(max-height:700px){#pop{width:85px;height:160px}}
+/* ---------- Unir parejas ---------- */
+.parejas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px 12px;margin-top:10px}.parejas button{font:700 17px/1.15 var(--w);padding:5px 8px;min-height:46px;overflow-wrap:anywhere}.parejas b{font:800 19px/1.15 var(--w)}.parejas [aria-pressed=true]{background:#fff0bd;outline:3px solid var(--go)}.parejas .good{background:#bfeecb;opacity:.75}
 /* ---------- Juegos de los capítulos 2, 4, 5 y 6 ---------- */
 .escena{position:relative;width:min(100%,400px);margin:12px auto 0;border:3px solid var(--ink);border-radius:6px;overflow:hidden;line-height:0}.escena canvas{width:100%;image-rendering:pixelated}
 .escena button{position:absolute;min-height:0;padding:0;background:none;border:0;border-radius:6px;box-shadow:none}.escena button:active{transform:none;background:#ffc62e55}.escena button:disabled{opacity:1}.escena .bien{outline:4px solid var(--ok);outline-offset:-4px}
