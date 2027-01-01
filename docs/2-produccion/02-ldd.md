@@ -140,6 +140,8 @@ Espacio abierto, sin calles que guíen. Los objetos están repartidos por la are
 
 ## Interiores
 
+Cada interior tiene dos planos con los mismos muebles, palabras y vecinos. El vertical, el de las imágenes, sale en el móvil. El apaisado, de 190 píxeles de alto y entre 300 y 340 de ancho, sale cuando la pantalla es claramente más ancha que alta, y cabe entero en ella.
+
 ### Tu casa
 
 Cocina, nevera, libro de recetas y espejo. Es el refugio: aquí no hay palabras que traducir ni rivales.
@@ -249,5 +251,6 @@ Capítulo 7, enfoque colegas. Música, comida y luces.
 1. Añadir la entrada en `MAPA` (`src/escenas/pueblos.js` o `interiores.js`) con tamaño, objetos, puertas, vecinos y rivales.
 2. Las palabras nuevas, en `src/datos/vocabulario.js`, con su traducción en `src/textos/es/palabras.js` y su dibujo en `src/arte/`.
 3. Poner una puerta en cada sentido.
-4. Pasar `llega.js` y `anda3.js` para comprobar que se llega a todo.
-5. Regenerar el plano con `mapas.js`.
+4. Si es un interior, añadir su plano apaisado en `interiores-anchos.js`, moviendo los muebles por grupos, y pasar `ancha.js`.
+5. Pasar `llega.js` y `anda3.js` para comprobar que se llega a todo.
+6. Regenerar el plano con `mapas.js`.

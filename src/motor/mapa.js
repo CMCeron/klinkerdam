@@ -3,8 +3,11 @@ let mapa=null,mk_='',O=[],NP=[],RV=[],fondo=null,mW=480,mH=704,camX=0,camY=0;con
 const me={x:100,y:200,dir:0,t:0};let path=null,want=null,nW=null,nA=null,started=false,busy=true,fallos=0,scan=null;
 const abierto=()=>st.ch>1||st.step>=5,entre=(a,b)=>st.ch>=(a||0)&&st.ch<=(b||99);
 const abierta=d=>{if(d.salida)return 1;if(d.door=='winkelbeek'&&st.ch<3)return 0;if(d.ch&&st.ch<d.ch)return 0;if(d.foco&&d.foco!=st.foco&&!st.hecho7[d.foco])return 0;return 1};
-function carga(k,x,y){guion=[];mapa=MAPA[k];mk_=k;if(started)st.map=k;path=want=nW=nA=scan=null;
-  if(!mapa.in){fondo=FON[k]||(FON[k]=ground(k));mW=TER[k].w;mH=TER[k].h;TE=TER[k];MW=mW;MH=mH}else{fondo=FON[k]||(FON[k]=mapa.bg());mW=mapa.w;mH=mapa.h}
+// Los interiores tienen dos planos: el vertical y, si la pantalla es ancha, el apaisado
+const plano=k=>apaisada()&&MAPA[k].ancho||MAPA[k];
+function carga(k,x,y){guion=[];mapa=plano(k);mk_=k;if(started)st.map=k;path=want=nW=nA=scan=null;
+  if(!mapa.in){fondo=FON[k]||(FON[k]=ground(k));mW=TER[k].w;mH=TER[k].h;TE=TER[k];MW=mW;MH=mH}else{fondo=mapa.fondo||(mapa.fondo=mapa.bg());mW=mapa.w;mH=mapa.h}
+  entero=mapa==MAPA[k].ancho;ajusta();
   O=mapa.objs.filter(o=>!o.si||st.own.includes(o.si));
   NP=Object.entries(mapa.npc||{}).filter(([,a])=>entre(a[2],a[3])).map(([n,a])=>({npc:n,x:a[0],y:a[1],hx:a[0],hy:a[1],fijo:a[4],dir:0,t:0,esp:2+Math.random()*4,fw:10,fh:5}));
   RV=Object.entries(mapa.riv||{}).filter(([e,a])=>rivalActivo(e,a)).map(([e,a])=>({riv:e,x:a[0],y:a[1],hx:a[0],hy:a[1],dir:1,t:0,esp:1,fw:12,fh:5}));
@@ -23,6 +26,6 @@ function route(tx,ty,o,de=me){const C=6,w=Math.ceil(mW/C),h=Math.ceil(mH/C),from
     for(const[a,b]of[[1,0],[-1,0],[0,1],[0,-1]]){const X=c%w+a,Y=(c/w|0)+b,n=Y*w+X;if(X<0||Y<0||X>=w||Y>=h||from[n]>=0||solid(X*C+3,Y*C+3))continue;from[n]=c;q.push(n)}}
   const p=[];for(let c=best;c!=s;c=from[c])p.unshift([(c%w)*C+3,(c/w|0)*C+3]);return p}
 const PUEBLOS=['klinkerdam','winkelbeek','spoordrecht','duinzand'],CAP={klinkerdam:1,winkelbeek:3,spoordrecht:4,duinzand:6},visible=k=>st.ch>=CAP[k];
-function salidaHacia(k){if(k==mk_)return null;const v=new Map([[mk_,null]]),q=[mk_];while(q.length){const a=q.shift();for(const o of MAPA[a].objs){const ds=o.door&&abierta(o)?[o.door]:o.tren&&st.ch>=4?PUEBLOS.filter(p=>p!=a&&visible(p)):[];for(const b of ds)if(!v.has(b)){v.set(b,a==mk_?o:v.get(a));if(b==k)return v.get(b);q.push(b)}}}return null}
+function salidaHacia(k){if(k==mk_)return null;const v=new Map([[mk_,null]]),q=[mk_];while(q.length){const a=q.shift();for(const o of(a==mk_?mapa:MAPA[a]).objs){const ds=o.door&&abierta(o)?[o.door]:o.tren&&st.ch>=4?PUEBLOS.filter(p=>p!=a&&visible(p)):[];for(const b of ds)if(!v.has(b)){v.set(b,a==mk_?o:v.get(a));if(b==k)return v.get(b);q.push(b)}}}return null}
 const donde=n=>{const ok=k=>{const a=MAPA[k].npc?.[n];return a&&entre(a[2],a[3])};return ok(mk_)?mk_:Object.keys(MAPA).find(ok)};
 const dondeW=w=>MAPA[mk_].objs.some(o=>o.w==w)?mk_:Object.keys(MAPA).find(k=>MAPA[k].objs.some(o=>o.w==w));

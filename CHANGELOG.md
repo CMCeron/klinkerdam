@@ -1,5 +1,10 @@
 # Cambios
 
+## Sin publicar
+
+- En pantallas apaisadas, como la de un ordenador, los 13 interiores tienen su propio plano, más ancho que alto: caben enteros, con la puerta a la vista. En vertical, en el móvil, siguen igual, y las partidas guardadas siguen valiendo.
+- Prueba nueva, `pruebas/ancha.js`, que lo comprueba. Con `PANTALLA=1919x870` delante, las que usan `base.js` se pasan como en un ordenador.
+
 ## 0.10.1 (2027-01-01)
 
 - Las capturas del README y del kit de prensa, que faltaban en el repositorio. El juego no cambia.
