@@ -23,20 +23,23 @@ Material para hablar del juego en redes, blogs o tiendas. El nombre es provision
 
 ## Descripción larga
 
-> Llegas a Klinkerdam la noche en que desaparecen todas las palabras. Los letreros están en blanco, los vecinos solo hablan neerlandés y una gaviota se ha llevado tu diploma. Con De Tolk, tu traductor, recorrerás cuatro pueblos, cocinarás recetas holandesas, comprarás en el mercado y ganarás combates con lo que has aprendido. Siete capítulos, tres finales y un ladrón que quizá solo necesitaba que alguien le dijera una palabra.
+> Llegas a Klinkerdam la noche en que desaparecen todas las palabras. Los letreros están en blanco, los vecinos solo hablan neerlandés y una gaviota se ha llevado tu diploma. Con De Tolk, tu traductor, recorrerás cuatro pueblos, cocinarás recetas holandesas, servirás mesas, mandarás maletas a su tren, pagarás en el mercado y ganarás combates con lo que has aprendido. Siete capítulos, tres finales y un ladrón que quizá solo necesitaba que alguien le dijera una palabra.
 
 ## Características
 
 - Cuatro pueblos y trece interiores en pixel art original.
 - 340 palabras con dibujo o frase, pronunciación y voz.
 - Combates por turnos que se ganan acertando.
-- Nueve recetas, tiendas y un mercado donde se paga en neerlandés.
+- Juegos distintos en cada capítulo: un dibujo de clase, un turno en un café, trenes y relojes, una consulta médica, una canción.
+- Nueve recetas que se cocinan de cerca, con catorce gestos y de una a tres estrellas.
+- Seis tiendas en las que se pide en neerlandés y se paga con monedas.
+- 2.061 grabaciones de voz.
 - Tres enfoques: vivir, trabajar o hacer colegas.
 - Un jugador. Sin anuncios ni compras con dinero real.
 
 ## Tráiler
 
-[trailer.mp4](trailer.mp4) · 48 segundos · 1920 × 1080 · 30 FPS · con música propia y voces del juego
+[trailer.mp4](trailer.mp4) · 56 segundos · 1920 × 1080 · 30 FPS · con música propia y voces del juego
 
 Hecho con escenas del juego real, preparadas para grabarlas. Para Google Play hay que subirlo a YouTube.
 
@@ -54,11 +57,12 @@ Steam pide más tamaños, que no están hechos: 462 × 174, 1232 × 706 y 748 ×
 
 ## Capturas
 
-Diez en vertical, de 1080 × 1920, y diez en horizontal, de 1920 × 1080, en [`capturas/`](capturas/). Son del juego real.
+Doce en vertical, de 1080 × 1920, y doce en horizontal, de 1920 × 1080, en [`capturas/`](capturas/). Son del juego real.
 
 | | | |
 | --- | --- | --- |
 | ![Pueblo](capturas/movil-03-pueblo.png) | ![Diálogo](capturas/movil-05-dialogo.png) | ![Combate](capturas/movil-06-combate.png) |
+| ![Tienda](capturas/movil-08-tienda.png) | ![Café](capturas/movil-11-cafe.png) | ![Trenes](capturas/movil-12-trenes.png) |
 
 ![Duinzand](capturas/ancha-09-duinzand.png)
 

@@ -8,7 +8,7 @@
 
 Klinkerdam es una aventura para móvil y ordenador en la que el idioma no es el tema, sino la forma de jugar. Una noche desaparecen todas las palabras de un pueblo holandés. Quien juega acaba de llegar, no sabe ninguna y por eso es la única persona a la que no se las han podido robar.
 
-A lo largo de siete capítulos se recorren cuatro pueblos, se habla con vecinos que solo usan el neerlandés, se cocinan recetas como la *erwtensoep* y se vence a rivales como una gaviota ladrona o un dragón hecho de formularios, siempre acertando preguntas del idioma.
+A lo largo de siete capítulos se recorren cuatro pueblos, se habla con vecinos que solo usan el neerlandés, se cocinan recetas como la *erwtensoep*, se atiende un café, se reparten maletas según la hora del tren y se vence a rivales como una gaviota ladrona o un dragón hecho de formularios, siempre acertando preguntas del idioma.
 
 Al empezar se elige un motivo, vivir allí, trabajar o hacer colegas, que cambia el vocabulario, las conversaciones y el último capítulo. El juego reúne 340 palabras, con pronunciación escrita para hispanohablantes.
 

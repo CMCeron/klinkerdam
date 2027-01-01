@@ -8,12 +8,15 @@ Balance a 1 de enero de 2027, **antes de publicar**. Se basa en lo que pasó de 
 
 En seis días, del 27 de diciembre al 1 de enero, el proyecto pasó de una captura de referencia a un juego completo: 7 capítulos, 4 pueblos, 340 palabras, 13 rivales y voz en casi todo.
 
+Lo último en entrar fueron los juegos propios de cada capítulo, la cocina y las tiendas vistas de cerca, y los avisos de las palabras que se olvidan.
+
 ### Lo que salió bien
 
 - **Documentos antes que código.** Contenido, diseño y flujo se aprobaron antes de construir el juego entero.
 - **Maquetas para decidir.** Ver los personajes a 16 × 16 y a 16 × 32 resolvió en minutos la elección de estilo.
 - **Un robot que juega.** Completar la historia sola, en menos de dos minutos, permite cambiar cosas sin miedo.
 - **Sin dependencias.** Nada que instalar y nada que se quede obsoleto.
+- **Aprender haciendo.** Los capítulos repetían los mismos diez pasos. Ahora cada uno tiene sus juegos, y la historia y las palabras no han cambiado.
 - **La historia une todo.** Ocultar los nombres, el traductor y el final cuentan lo mismo.
 
 ### Lo que salió mal

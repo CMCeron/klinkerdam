@@ -38,6 +38,7 @@
 - Las nueve recetas tienen pasos nuevos en neerlandés, con sus 22 grabaciones de voz. El recetario guarda el mejor resultado. Las partidas guardadas siguen valiendo.
 - Pruebas nuevas: `pruebas/cocina.js` y `pruebas/voz/nuevas.py`, que graba solo las frases que faltan.
 - En pantallas apaisadas, como la de un ordenador, los 13 interiores tienen su propio plano, más ancho que alto: caben enteros, con la puerta a la vista. En vertical, en el móvil, siguen igual, y las partidas guardadas siguen valiendo.
+- Tráiler nuevo, de 56 segundos, con la cocina, las tiendas y los juegos de los capítulos. La presentación pasa a doce diapositivas y el kit de prensa estrena seis capturas.
 - Prueba nueva, `pruebas/ancha.js`, que lo comprueba. Con `PANTALLA=1919x870` delante, las que usan `base.js` se pasan como en un ordenador.
 
 ## 0.10.1 (2027-01-01)
