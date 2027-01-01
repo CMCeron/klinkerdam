@@ -1,6 +1,6 @@
 // Retratos de los diálogos: busto con expresiones
 const OJOS={truus:'#2f8f8a',kees:'#3f78c0',noor:'#5a3420',anna:'#3f8a4a',els:'#3f78c0',daan:'#3f8a4a',henk:'#5a7aa0',sanne:'#6a8a3a',mo:'#4a2c1c',lotte:'#8a4a9a',joris:'#5a4632',fatima:'#6a3f22',wit:'#5a7aa0',vos:'#3a2418',sofie:'#2f8fcb',bram:'#5a3a22',sem:'#3a2418',ria:'#4a2a18',karin:'#1f7f7a',jip:'#8a5ac8',kiki:'#2f8f8a',willem:'#6a5ac0'};
-const ELLAS=['truus','noor','anna','els','sanne','lotte','fatima','vos','sofie','ria','karin','kiki'],VIEJOS=['truus','henk','wit'],SOMB={kees:'gorra',joris:'gorra',sem:'gorro',sofie:'ala',kiki:'ala',willem:'capucha',lotte:'boina',fatima:'panuelo',ria:'panuelo'};
+const ELLAS=['truus','noor','anna','els','sanne','lotte','fatima','vos','sofie','ria','karin','kiki','lisa'],VIEJOS=['truus','henk','wit'],SOMB={kees:'gorra',joris:'gorra',sem:'gorro',sofie:'ala',kiki:'ala',willem:'capucha',lotte:'boina',fatima:'panuelo',ria:'panuelo'};
 const RETR=new Map();
 function busto(k,ex='normal',boca=0,cierra_=0){const yo=k=='yo',id=yo?'yo'+JSON.stringify(st.look)+ex+boca+cierra_:k+ex+boca+cierra_;let c=RETR.get(id);if(c)return c;c=dibujaBusto(yo?aspecto(st.look):P[k],yo?(st.look.g=='chica'):ELLAS.includes(k),{k,ex,boca,cierra_,ojo:OJOS[k]||'#6b4a2c',viejo:VIEJOS.includes(k),tipo:SOMB[k]||(yo&&{gorro:'gorro',gorra:'gorra',sombrero:'ala'}[st.look.extra])||(!yo&&P[k].hat?'gorra':'')});if(RETR.size>90)RETR.clear();RETR.set(id,c);return c}
 function dibujaBusto(p,ella,{ex,boca,cierra_,ojo,viejo,tipo}){return mk(72,78,o=>{

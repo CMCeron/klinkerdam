@@ -11,7 +11,7 @@ function carga(k,x,y){guion=[];mapa=plano(k);mk_=k;if(started)st.map=k;path=want
   O=mapa.objs.filter(o=>!o.si||st.own.includes(o.si));
   NP=Object.entries(mapa.npc||{}).filter(([,a])=>entre(a[2],a[3])).map(([n,a])=>({npc:n,x:a[0],y:a[1],hx:a[0],hy:a[1],fijo:a[4],dir:0,t:0,esp:2+Math.random()*4,fw:10,fh:5}));
   RV=Object.entries(mapa.riv||{}).filter(([e,a])=>rivalActivo(e,a)).map(([e,a])=>({riv:e,x:a[0],y:a[1],hx:a[0],hy:a[1],dir:1,t:0,esp:1,fw:12,fh:5}));
-  me.x=x??mapa.x;me.y=y??mapa.y;if(solid(me.x,me.y)){me.x=mapa.x;me.y=mapa.y}camara();musica(mapa.musica)}
+  sientaClientes();colocaEncargo();me.x=x??mapa.x;me.y=y??mapa.y;if(solid(me.x,me.y)){me.x=mapa.x;me.y=mapa.y}camara();musica(mapa.musica)}
 const rivalActivo=(e,a)=>{if((st.rv?.[e]||0)>Date.now()-9e4&&!(e=='gans'&&st.ganso))return 0;if(e=='gans')return st.ch>1||st.step>=9;if(e=='spin')return st.ch>=2;return entre(a[2],a[3])};
 const rect=o=>[o.x-o.fw/2,(o.sobre||o.y)-o.fh,o.x+o.fw/2,o.sobre||o.y];
 function solid(x,y){for(const dx of[-4,4])for(const dy of[-3,0]){const X=x+dx,Y=y+dy;

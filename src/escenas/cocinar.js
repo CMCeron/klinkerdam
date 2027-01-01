@@ -3,11 +3,12 @@
 let guiso=null;
 const ESTRELLAS=nota=>nota>=.8?3:nota>=.45?2:1;
 const estrellas=n=>`<span class="estr" role="img" aria-label="${TXT.cocina.estrellas(n)}">${[1,2,3].map(i=>ic(i<=n?'ster':'sterLeeg')).join('')}</span>`;
-function guisa(r){
+// fin: si cocinas con alguien, los ingredientes los pone la otra persona y el plato se queda allí
+function guisa(r,fin){
   busy=true;path=null;stop();$('talk').hidden=$('sheet').hidden=$('act').hidden=$('tolkBtn').hidden=$('hud').hidden=true;
   const f=$('fogon');f.hidden=false;
   f.innerHTML=`<header><div class="pasos"></div><button id="fsal">${TXT.comun.salir}</button></header><div id="fcarta" aria-live="polite"></div><div id="fmesa"><canvas tabindex="0"></canvas><div id="fops"></div><div id="fnota" role="status"></div></div><footer><p id="fayuda" role="status"></p><div class="bar"><i></i></div></footer>`;
-  guiso={r,n:0,notas:[],chispas:[],juego:null,fase:'',c:f.querySelector('canvas'),t:0};
+  guiso={r,fin,n:0,notas:[],chispas:[],juego:null,fase:'',c:f.querySelector('canvas'),t:0};
   $('fsal').onclick=dejaGuiso;atras=dejaGuiso;marcaAtras();
   escuchaMesa(guiso.c);eligePaso();encuadra();new ResizeObserver(encuadra).observe($('fmesa'));requestAnimationFrame(pintaGuiso);
 }
@@ -49,11 +50,11 @@ function acabaPaso(nota){
 }
 function sirve(){
   const G=guiso,R=REC[G.r],media=G.notas.reduce((a,b)=>a+b)/G.notas.length,n=media>=2.6?3:media>=1.8?2:1,c=Math.max(1,R.cura-(n==1?1:0)),mejor=n>(st.est[G.r]||0)&&!!st.est[G.r];
-  R.ing.forEach(i=>{st.ing[i]--;if(!(st.ing[i]>0))delete st.ing[i]});st.plat.push([G.r,c]);st.est[G.r]=Math.max(n,st.est[G.r]||0);guarda();
+  if(!G.fin){R.ing.forEach(i=>{st.ing[i]--;if(!(st.ing[i]>0))delete st.ing[i]});st.plat.push([G.r,c])}st.est[G.r]=Math.max(n,st.est[G.r]||0);guarda();
   Object.assign(G,{fase:'plato',juego:null,n:R.p.length,final:n});marcaPasos();atras=dejaGuiso;
-  carta(`<span class="${R.a}">${R.a}</span> ${R.n}`,`${TXT.cocina.devuelve(cap(R.es),c)}.`,1);$('fsal').hidden=true;
+  carta(`<span class="${R.a}">${R.a}</span> ${R.n}`,G.fin?cap(R.es):`${TXT.cocina.devuelve(cap(R.es),c)}.`,1);$('fsal').hidden=true;
   $('fnota').innerHTML=`<div class="sello fin n${n}">${estrellas(n)}<span>${TXT.cocina.resultado[n-1]}${mejor?' '+TXT.cocina.record:''}</span></div>`;iconos($('fnota'));
-  $('fogon').querySelector('footer').innerHTML=`<button class="go" id="ok">${TXT.cocina.aLaMochila}</button>`;$('ok').onclick=dejaGuiso;$('ok').focus({preventScroll:true});
+  $('fogon').querySelector('footer').innerHTML=`<button class="go" id="ok">${G.fin?TXT.comun.seguir:TXT.cocina.aLaMochila}</button>`;$('ok').onclick=()=>{dejaGuiso();G.fin?.()};$('ok').focus({preventScroll:true});
   beep(523,659,784,1047);say(R.a+' '+R.n);MESA_.chispas(90,50,FIESTA,12*n);
 }
 const ayuda=t=>{$('fayuda').textContent=t},avanceBarra=n=>{$('fogon').querySelector('.bar i').style.width=n*100+'%'};

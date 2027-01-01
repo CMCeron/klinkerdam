@@ -16,13 +16,13 @@ de:(n,total)=>`${n} de ${total}`,suena:p=>`Suena «${p}»`},
 accion:{
 monedas:'Monedas y mochila',menu:'Menú',
 hablar:'Hablar',retar:'Retar',viajar:'Viajar',entrar:'Entrar',cocina:'Cocinar',nevera:'Abrir',recetas:'Recetas',espejo:'Mirarte',retos:'Retos',
-traducir:'Traducir',esEsto:'¡Es esto!'},
+coger:'Coger',dejar:'Dejar',traducir:'Traducir',esEsto:'¡Es esto!'},
 objetivo:{
 salir:'Sal a la calle por la puerta de abajo',ganso:'Busca al ganso entre los puestos del mercado',
 terminada:'Has terminado la historia. Quedan retos, recetas y otros enfoques',bien:'¡Muy bien!',
 habla:quien=>`Habla con ${quien}`,bici:'Acércate a la bicicleta y pulsa Traducir',
 pueblo:'Traduce cosas del pueblo',canal:'Traduce cosas de este lado del canal',nuevas:donde=>'Traduce cosas nuevas'+(donde?': '+donde:''),
-busca:que=>`Busca: ${que}`,faltan:quien=>`Traduce las que te faltan y ve a hablar con ${quien}`,
+busca:que=>`Busca: ${que}`,quedan:s=>s?`Te quedan ${s} segundos.`:'Se ha hecho tarde, pero sigue.',faltan:quien=>`Traduce las que te faltan y ve a hablar con ${quien}`,
 lleva:quien=>`Lleva la comida a ${quien}`,cocina:falta=>'Cocínala en tu casa'+(falta.length?'. Te falta: '+falta.join(', '):'')},
 avisos:{
 palabras:(n,quien)=>`¡${n} palabras! Sigue con ${quien}.`,todas:quien=>`Ya las conoces todas. Habla con ${quien}.`,
@@ -57,6 +57,29 @@ devuelve:lugar=>`Toca algo de la ${lugar} para devolverlo.`,devuelto:que=>`Devue
 pagar:'Pagar',yaEsta:'Ya está',volver:'Seguir mirando',
 monedas:'Lleva monedas al platillo. Tócalas para recogerlas.',hasPuesto:nl=>`Has puesto <b lang="nl">${nl}</b>.`,moneda:n=>`Moneda de ${n}`,enPlatillo:n=>`Recoger la moneda de ${n}`,
 faltaDinero:'No te quedan más monedas.',gracias:'¡Cuenta justa!',llevas:'Te llevas',mochila:'Guardar en la mochila',mas:'Más cosas',teclado:'Con teclado: flechas para elegir y espacio para coger.'},
+// Servir en el café (capítulo 3)
+cafe:{
+servir:'Servir',que:'Toca lo que le das de tu bandeja:',met:'con leche',zonder:'sin leche',voy:'¡Marchando!',llena:'No te cabe nada más en la bandeja. Lleva algo o devuélvelo a la barra.',dejas:que=>`Dejas ${que}.`,propina:n=>`Propina: ${n} ${n==1?'moneda':'monedas'}.`,
+objetivo:(n,total,lleva)=>`Clientes: ${n} de ${total}. `+(lleva.length?`Llevas ${lleva.join(', ')}`:'Pregúntales qué quieren y cógelo de la barra')},
+// Encargos de Sanne y de Lotte (capítulo 3)
+recados:{
+pagaTarta:'Sanne te paga la tarta: 5 monedas.',lista:'La lista de Sanne',dinero:cuanto=>`Para todo tienes ${cuanto}.`,toca:'Toca algo para preguntar cuánto cuesta.',
+cosas:{'de nieuwe lamp':'una lámpara nueva','de oude lamp':'una lámpara vieja','de mooie stoel':'una silla bonita','de oude stoel':'una silla vieja','de grote klok':'un reloj grande','de kleine klok':'un reloj pequeño'},
+miraLista:'Vuelve a leer la lista de Sanne.',miraPrecios:'Te has pasado. Cambia algo por otra cosa más barata.',cifras:'<b lang="nl">twaalf</b> es 12, <b lang="nl">twintig</b> es 20, <b lang="nl">vijftig</b> es 50 y <b lang="nl">honderd</b> es 100.',
+elige:'Elige un color y toca la prenda.',antesColor:'Elige primero un color.',tocaPrenda:'Ahora toca la prenda.',es:(nl,es)=>`Busca «${nl}»: ${es}.`},
+// Encargos en el mapa: llevar y dejar cosas
+llevar:{
+manosLlenas:'Ya llevas algo. Déjalo primero en su sitio.',noAqui:que=>`Aquí no va: esto es ${que}. Mira arriba lo que te han dicho.`,entregado:'¡En su sitio!',vuelve:quien=>`¡Listo! Vuelve con ${quien}`,
+faltan:n=>n==1?'Queda una cosa fuera de su sitio':`Quedan ${n} cosas fuera de su sitio`,llevas:(que,quien)=>`Llevas ${que}. Habla con ${quien}`},
+// Entender una frase y señalar en un dibujo
+senalar:{
+sitio:n=>`Sitio ${n}`,
+ayuda:{foto:'Toca en la foto a la persona de la que habla.',mesa:'Toca la tortita que pide.',trenes:'Toca el tren de su maleta. En el reloj, la aguja roja marca la hora.',cura:'Coge lo que necesita y toca dónde le duele.',agenda:'Toca el día que le viene bien.'},
+no:{foto:'No es esa persona.',mesa:'Esa no es la que ha pedido.',trenes:'Ese no es su tren.',cura:'Ahí no le duele.',agenda:'Ese día no le viene bien.'},
+pista:(nl,es)=>`Pista: <b lang="nl">${nl}</b> es ${es}.`,ayudaMano:'Ahora toca dónde le duele.',antesMano:'Primero coge algo de la bandeja.',noMano:'El sitio es ese, pero ha pedido otra cosa.'},
+papeleo:{ayuda:'Escucha todo lo que dice, toca una casilla y elige el dato.',repasa:'Repasa las casillas en rojo.',entregar:'Entregar',mas:(n,total)=>`¿Qué más? (${n} de ${total})`},
+cancion:{estrofa:(n,total)=>`Estrofa ${n} de ${total}`,oir:n=>`Oír el verso ${n}`,ayuda:'Toca un verso para oírlo y pon las palabras que faltan, en orden.',cantar:'¡A cantar!',todos:'¡Todos a cantar!',no:'Hay una palabra que no encaja. Escucha el verso otra vez.',pista:(nl,es)=>`Pista: aquí va <b lang="nl">${nl}</b>, ${es}.`},
+ayer:{pregunta:quien=>`¿Qué hizo ${quien} ayer?`,cartas:{gitaar:'Tocar la guitarra',kassa:'Trabajar en la tienda',vlieger:'Comprar una cometa',ijs:'Comer un helado',taart:'Comerse la tarta'}},
 mercado:{
 misiones:{carteles:'Los carteles cambiados',puesto:'Atiende el puesto',cuenta:'La cuenta',ganso:'El ganso del mercado'},
 premio:'Cada misión da 5 monedas, y un ingrediente la primera vez.',hecha:'Hecha. Se puede repetir',hechaSinPremio:'Hecha. Puedes repetirla sin premio',recibes:(n,ademas)=>`Recibes ${n} monedas${ademas?' y '+ademas:''}.`,

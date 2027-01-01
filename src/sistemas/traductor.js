@@ -7,6 +7,6 @@ function ficha(i,vuelta){const nueva=!st.known[i];if(nueva){st.known[i]={s:0,t:D
 function responde(o){const p=paso(),f=buscando();if(!f)return;path=null;
   if(o.w==f[0]){good();say(full(o.w));fallos=0;crece(o.w,1);const end=st.find>=p.l.length-1;if(!end)st.find++;
     panel(`<div class="top"><canvas class="pic" data-ic="${o.w}"></canvas><div><p class="who">${TXT.tolk.esoEs}</p><p class="nl" lang="nl">${art(o.w)}</p><p class="es">${W[o.w][2]}</p></div></div><div class="row"><button class="go" id="ok">${end?TXT.comun.seguir:TXT.comun.siguiente}</button></div>`);
-    guarda();$('ok').onclick=()=>{cierra();if(!end){say(buscando()[1]);return hud()}if(p.da)p.da.forEach(i=>st.ing[i]=(st.ing[i]||0)+1);pagar(3);if(p.end)viene(p.end[0],()=>dialog(p.end[0],p.end.slice(1),()=>sig()));else sig()}}
+    guarda();$('ok').onclick=()=>{cierra();if(!end){say(buscando()[1]);return hud()}if(p.da)p.da.forEach(i=>st.ing[i]=(st.ing[i]||0)+1);pagar(3);if(p.reloj){const[bien,tarde]=p.tras,a=quedan>0;if(a)pagar(5);return dialog(p.n,[a?bien:tarde],()=>sig())}if(p.end)viene(p.end[0],()=>dialog(p.end[0],p.end.slice(1),()=>sig()));else sig()}}
   else{bad();fallos++;say('Dat is '+full(o.w));toast(TXT.tolk.noEs(full(o.w),W[o.w][2]));hud()}}
 function tolkNuevo(fn){good();panel(`<div class="top"><canvas class="pic" data-ic="tolk"></canvas><div><p class="who">${TXT.tolk.objeto}</p><p class="nl">De Tolk</p><p class="es">${TXT.tolk.explica}</p></div></div><div class="row"><button class="go" id="ok">${TXT.tolk.encender}</button></div>`);$('ok').onclick=()=>{cierra();fn()}}

@@ -11,6 +11,7 @@ Desde la raíz del repositorio, en una terminal: `python3 -m http.server 8125` (
 | `node pruebas/cocina.js` | Las nueve recetas de principio a fin, con ratón y teclado, y que salir a medias no gaste nada |
 | `node pruebas/tienda.js` | Las seis tiendas: comprar los 36 artículos con ratón, tocando y con teclado, pagar mal, devolver, salir sin gastar, lo que solo se compra una vez y que cada tendero tenga su voz |
 | `node pruebas/repaso.js` | Que lecciones y jefes repasen palabras de antes, que las búsquedas no den la respuesta, los signos de las frases, los letreros y que nada quede tapado |
+| `node pruebas/capitulos.js` | Los juegos de los capítulos 2 a 6: acertar, fallar, cerrar a medias y convertir partidas de la versión anterior |
 | `node pruebas/llega.js` | Que se pueda llegar a todo. En el capítulo 1 sale lo del otro lado del puente: es normal |
 | `node pruebas/ancha.js 1919 870` | Que cada interior quepa entero en una pantalla ancha y que en el móvil siga el plano vertical. Con una carpeta detrás, guarda capturas |
 | `node pruebas/textos.js` | Que no quede ningún texto fuera de `src/textos/` y que a ningún idioma le falte nada |
@@ -18,6 +19,10 @@ Desde la raíz del repositorio, en una terminal: `python3 -m http.server 8125` (
 | `node pruebas/suena.js` | Que todas las frases de los capítulos tengan voz |
 
 Con `PANTALLA=1919x870` delante, `bot.js`, `llega.js` y las demás que usan `base.js` se pasan con pantalla de ordenador en vez de móvil.
+
+`node pruebas/copia.js carpeta-nueva 2 3 4 5 6` hace una copia del juego en la que se elige el capítulo, para probarlos sueltos sin tocar la partida.
+
+`jugador.js` es el robot que usan `bot.js` y otras.
 
 El resto hace capturas, que se guardan en `/tmp`.
 

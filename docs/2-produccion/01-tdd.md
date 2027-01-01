@@ -9,7 +9,7 @@ Estado del código el 1 de enero de 2027.
 | **Motor** | Propio, sobre Canvas 2D. Sin librerías ni motor comercial |
 | **Lenguajes** | JavaScript sin transpilar, HTML y CSS |
 | **Compilación** | Ninguna: los archivos del repositorio son los que se ejecutan |
-| **Tamaño** | Código, 320 KB. Voz, unos 15 MB que se cargan por capítulos |
+| **Tamaño** | Código, unos 540 KB. Voz, unos 19 MB que se cargan por capítulos |
 | **Servidor** | Ninguno propio. Basta con alojar archivos |
 | **Guardado** | `localStorage` |
 | **Dependencias externas** | Google Fonts (con alternativa si falla) |
@@ -47,6 +47,22 @@ Cada archivo empieza con una línea que dice qué contiene.
 Son scripts clásicos, no módulos, para que el juego se abra con doble clic. Todos comparten un ámbito global, y de ahí salen dos reglas: **respetar el orden de carga** de `index.html` y **no repetir nombres** de constantes o funciones. El reparto en capas es, por tanto, un acuerdo: el navegador no impide saltárselo. Dentro de una función sí se usan nombres de capas posteriores, por ejemplo cuando el bucle del motor dibuja una escena; al cargar el archivo, no.
 
 `portada.js` se carga el último porque arranca el juego.
+
+## Capítulos y sus juegos
+
+`src/datos/capitulos.js` tiene la lista de pasos de cada capítulo. Cada juego propio es una función de `JUEGOS` (`src/sistemas/misiones.js`) con el tipo de paso como nombre: recibe `fin` y la llama al terminar. `mision()` pone el diálogo de antes, el de después y las monedas.
+
+| Paso | Datos | Sistema |
+| --- | --- | --- |
+| `sirve`, `recado`, `viste` | `oficios.js` | `servir.js`, `recados.js` |
+| `lleva`, en el mapa | `LLEVA`, en `encargos.js` | `llevar.js` |
+| `foto`, `mesa`, `trenes`, `cura`, `agenda` | `PISTAS`, en `escuchar.js` | `senalar.js`, con los dibujos de `arte/escenas-cerca.js` |
+| `form` | `papeleo.js` | `papeleo.js` |
+| `lied`, `ayer` | `playa.js` | `fiesta.js` |
+
+**Para añadir un juego:** sus frases en `src/datos/`, su traducción en `TXT.frases` (y en `TXT.huecos` con `___` donde la traducción daría la respuesta), su función en `JUEGOS`, el paso en `CH` y cómo lo juega el robot en `pruebas/jugador.js`.
+
+**Si cambian los pasos de un capítulo,** sube `PLAN` y añade a `MUDANZA` a qué paso nuevo va cada uno de los viejos. Así una partida a medias sigue donde estaba.
 
 ## Cocina
 
@@ -88,7 +104,7 @@ Falta un botón en Ajustes para elegirlo: se hará con el segundo idioma.
 3. Coloca la cámara. Dentro de una casa, `plano()` elige antes el plano vertical o el apaisado según la pantalla; si cambia, se vuelve a la entrada.
 4. Dibuja el suelo ya preparado, los objetos ordenados por profundidad, el ambiente y los indicadores.
 
-La misión actual es `pasos()[st.step]`. Cada paso tiene un tipo (`talk`, `words`, `lesson`, `find`, `quiz`, `gram`, `focus`, `dish`, `boss`, `end`), y `sig()` pasa al siguiente y guarda.
+La misión actual es `pasos()[st.step]`. Cada paso tiene un tipo (`talk`, `words`, `lesson`, `find`, `quiz`, `gram`, `focus`, `dish`, `compra`, `guisa`, `boss`, `end`, y los de `JUEGOS`), y `sig()` pasa al siguiente y guarda.
 
 ## Físicas y movimiento
 

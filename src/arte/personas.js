@@ -57,6 +57,8 @@ Object.assign(P,{
  sanne:{...PL,hair:'#b5653a',hair2:'#e8985c',...ro('#f0e4d0'),leg:'#4a4560',shoe:'#3a2430',coleta:'#e4572e',delantal:'#6b412d'},
  mo:{...PM,hair:'#2a2028',hair2:'#5a4650',...ro('#f0a02c'),leg:'#3f5a3a',shoe:'#5d3a2c',barba:1,delantal:'#2f7a4f',manga:1},
  lotte:{...PL,hair:'#4a2a52',hair2:'#8a5590',...ro('#f28ab0'),leg:'#5a3f86',shoe:'#ffffff',bob:1,flequillo:1,falda:1,hat:'#5a3f86',hat2:'#4a3272',labios:'#c8304a'},
+ piet:{...SK,hair:'#c58a3a',hair2:'#f0c070',...ro('#3f8f6a'),leg:'#35608f',shoe:'#5d3a2c',barba:1},
+ lisa:{...PL,hair:'#d9b04e',hair2:'#ffe79a',...ro('#7a5ab8'),leg:'#4a4560',shoe:'#3a2430',coleta:'#27a89f',cuello:'#fff8ec'},
  joris:{...SK,hair:'#7a4a2c',hair2:'#b0713f',...ro('#24407a'),leg:'#24304e',shoe:INK,hat:'#24407a',hat2:'#e8b62c',placa:'#ffd24a',bigote:'#7a4a2c',corbata:'#e8b62c',largo:1},
  fatima:{...PM,hair:'#33202a',hair2:'#6a4452',coat:'#fff0d8',coat2:'#d8bfae',coat3:'#ffffff',leg:'#e07a2c',shoe:'#4a332a',peto:1,trenza:'#27a89f',hat:'#27a89f',hat2:'#1a7a74'},
  wit:{...PL,hair:'#8c8a98',hair2:'#c4c2d0',...ro('#8a8494'),leg:'#4e4a5e',shoe:INK,corbata:'#b8304a',gafas:'#8fa6c4',calva:1,maletin:'#7a4a2c',largo:1},

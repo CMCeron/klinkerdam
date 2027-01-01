@@ -22,7 +22,7 @@ llegada:[
 // Interiores
 lugares:{micasa:'Tu casa', els:'La casa de Els', aula:'La escuela', cafe:'El café de Sanne', modas:'La tienda de Lotte', momo:'La tienda de Mo', taller:'El taller de bicis', gemeente:'El ayuntamiento', consulta:'La consulta', playa:'La tienda de la playa', piso:'Tu piso nuevo', kantoor:'La oficina', feest:'La fiesta'},
 // Dónde están las palabras de cada zona
-pistas:{2:'en casa de Els', 3:'en la calle y en las tiendas de Winkelbeek', 4:'por las calles de Spoordrecht', 5:'en el ayuntamiento y la consulta', 6:'en la playa', '7vivir':'en tu piso', '7trabajar':'en la oficina', '7colegas':'en la fiesta'},
+pistas:{2:'en casa de Els', 3:'en la calle y en las tiendas de Winkelbeek', cafe:'en el café de Sanne', mo:'en la calle y en la tienda de Mo', lotte:'en la tienda de Lotte', gemeente:'en el ayuntamiento', consulta:'en la consulta de la doctora Vos', 4:'por las calles de Spoordrecht', 5:'en el ayuntamiento y la consulta', 6:'en la playa', '7vivir':'en tu piso', '7trabajar':'en la oficina', '7colegas':'en la fiesta'},
 rivales:{gans:'el ganso', meeuw:'la gaviota', spin:'la araña', stof:'el monstruo de polvo', wesp:'la avispa', robot:'el robot', duif:'la paloma', wolk:'la nube de tormenta', mug:'el mosquito', draak:'el dragón de papel', kwal:'la medusa', krab:'el cangrejo', dief:'el ladrón de palabras'},
 ingredientes:{kaas:'el queso', brood:'el pan', boter:'la mantequilla', bloem2:'la harina', melk:'la leche', ei:'el huevo', erwten:'los guisantes', wortel:'la zanahoria', worst:'la salchicha', appel:'la manzana', suiker:'el azúcar', aardappel:'la patata', kip:'el pollo', ui:'la cebolla', vis:'el pescado'},
 // Recetas: [traducción, pista de cada paso]

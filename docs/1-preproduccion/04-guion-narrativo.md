@@ -28,11 +28,11 @@ Klinkerdam, Winkelbeek, Spoordrecht y Duinzand son cuatro pueblos holandeses inv
 | Cap. | Qué pasa | Pista | Mensaje del desconocido |
 | --- | --- | --- | --- |
 | 1 | Truus te recibe y te da De Tolk. Kees abre el puente y Anna te examina, pero una gaviota se lleva tu diploma | La pista lleva a casa de Els | ¿Quién eres? |
-| 2 | Conoces a la familia de Els y vences a un monstruo de polvo bajo la cama | Un recibo del café de Sanne | Deja de buscar. Ya. |
-| 3 | En Winkelbeek, la caja de la tienda de Mo se vuelve loca | Un billete de tren | Sé dónde estás. |
-| 4 | Una nube impide que circulen los trenes | Un sobre del ayuntamiento | Llevo años hablando solo con este aparato. |
-| 5 | Los formularios del ayuntamiento forman un dragón | Una postal de la playa | De Tolk lo construí yo. Me llamo Willem. |
-| 6 | Un cangrejo gigante guarda las últimas letras, que forman WOORDEN | Ya sabes adónde ha ido el ladrón | Yo también fui nuevo aquí. Nadie tuvo paciencia conmigo. |
+| 2 | Ayudas a preparar la cena de la familia de Els y vences a un monstruo de polvo bajo la cama | Un recibo del café de Sanne | Deja de buscar. Ya. |
+| 3 | Trabajas un día en Winkelbeek: el café de Sanne, la tienda de Mo y la de Lotte. Al final, la caja de la tienda de Mo se vuelve loca | Un billete de tren | Sé dónde estás. |
+| 4 | Repartes cajas y maletas por Spoordrecht, pero una nube impide que circulen los trenes | Un sobre del ayuntamiento | Llevo años hablando solo con este aparato. |
+| 5 | Echas una mano en el ayuntamiento y en la consulta, hasta que los formularios forman un dragón | Una postal de la playa | De Tolk lo construí yo. Me llamo Willem. |
+| 6 | Preparas una fiesta en la playa y alguien se lleva la tarta: un cangrejo gigante, que guarda las últimas letras, que forman WOORDEN | Ya sabes adónde ha ido el ladrón | Yo también fui nuevo aquí. Nadie tuvo paciencia conmigo. |
 | 7 | Según tu enfoque, en tu piso nuevo, la oficina o una fiesta, aparece el ladrón | | |
 
 ### El final
