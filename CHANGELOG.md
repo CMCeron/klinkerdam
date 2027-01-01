@@ -2,6 +2,13 @@
 
 ## Sin publicar
 
+- Repaso entre capítulos: del 2 al 7, cada lección añade dos preguntas de capítulos anteriores, marcadas como «Repaso», y los jefes del 2 al 6 mezclan palabras de antes.
+- La primera búsqueda ya no enseña la respuesta en español: lleva un hueco, como las demás.
+- Los letreros del puente y de la escuela pierden las letras con el robo y las recuperan al terminar la historia.
+- La pista del final recuerda algo que sí te han dicho.
+- Las preguntas para ordenar acaban en interrogación.
+- Un banco y tres macizos de flores que quedaban tapados por casas y árboles están ahora a la vista.
+- Prueba nueva, `pruebas/repaso.js`.
 - Las seis tiendas se ven de cerca, cada una con su decorado y su tendero detrás del mostrador: tocas lo que quieres, completas la frase para pedirlo en neerlandés, lo llevas a la cesta y pagas con monedas de 1, 5 y 10. Se pueden comprar hasta seis cosas de una vez. Precios, género y partidas guardadas no cambian.
 - 162 grabaciones de voz nuevas: las frases para pedir, los números del once al veinte y lo que dice cada tendero, con su propia voz.
 - Prueba nueva, `pruebas/tienda.js`.

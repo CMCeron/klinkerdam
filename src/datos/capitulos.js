@@ -2,7 +2,7 @@
 // Enfoques: [título, explicación]
 const FOC=TXT.enfoques;
 // Tipos de misión. n: vecino; z: zona de palabras; d: lo que te dice
-const pide=l=>l.map(([w,nl])=>[w,nl,dic(nl)]),lee=(n,z,...d)=>({t:'lesson',n,z,d}),hab=(n,...d)=>({t:'talk',n,d}),pal=(z,k,n)=>({t:'words',z,k,n}),bus=(...l)=>({t:'find',l:pide(l)}),gra=(n,k,...d)=>({t:'gram',n,k,d}),jefe=(n,e,d,z)=>({t:'boss',n,e,d,z}),foco={t:'focus',n:'sem'},fin={t:'end'};
+const pide=l=>l.map(([w,nl])=>[w,nl,TXT.busquedas[nl]||dic(nl)]),lee=(n,z,...d)=>({t:'lesson',n,z,d}),hab=(n,...d)=>({t:'talk',n,d}),pal=(z,k,n)=>({t:'words',z,k,n}),bus=(...l)=>({t:'find',l:pide(l)}),gra=(n,k,...d)=>({t:'gram',n,k,d}),jefe=(n,e,d,z)=>({t:'boss',n,e,d,z}),foco={t:'focus',n:'sem'},fin={t:'end'};
 const CH={
 1:{steps:[hab('truus',...D.hola),pal(0,6,'truus'),hab('truus',...D.gracias),{t:'find',l:pide(FIND1),end:['truus',T('Heel goed! Ga nu maar naar Kees, bij de brug.')]},{t:'quiz',n:'kees',z:[0],k:8,need:0,d:[...D.puente,...D.prueba],early:[...D.puente,...D.faltan],after:D.cruza},hab('noor',...D.mercado),pal(1,8,'noor'),hab('noor',...D.pedir),{t:'find',l:pide(FIND2),end:['noor',T('Bedankt! Hier, brood en kaas voor jou.'),T('Ga je even bij Kees langs? Hij heeft honger.')],da:['brood','kaas']},{t:'dish',n:'kees',r:'tosti',end:T('Heerlijk! Ga nu maar naar juf Anna, bij de school.')},{t:'quiz',n:'anna',z:[0,1],k:12,need:1,d:D.escuela,early:[T('Hoi! Je mist nog een paar woorden aan deze kant. Kom je straks terug?')],after:[T('Geslaagd! Hier is je diploma… Hé!')]},jefe('anna','meeuw',[T('O nee, die meeuw heeft je diploma!'),T('Kom op, je kunt het!')],[0,1]),fin]},
 2:{steps:[

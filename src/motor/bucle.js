@@ -1,7 +1,9 @@
 // Bucle: mueve y dibuja el mundo en cada fotograma
 // Fotograma según la distancia recorrida: apoyo, paso, apoyo contrario, paso. L = píxeles por fotograma
 const pisa=(d,L)=>d?[1,3,2,4][Math.floor(d/L)%4]:0;
-const sprite=(o,t)=>{if(o.npc){const n=o;return S['p_'+o.npc][n.dir][pisa(n.t,7)]}if(o.riv)return RM[o.riv][still?0:Math.floor(t/260)%2];const s=o.img||S[o.sp];if(!still&&!o.img&&MECE[o.sp]&&!mapa.in)return mece(o.sp,s,o.x,t);return Array.isArray(s)?s[still?0:Math.floor(t/(o.w=='eend'||o.w=='boot'?700:o.w=='vuur'?180:480)+o.x)%s.length]:s};
+// Los letreros solo tienen letras antes del robo y al terminar la historia
+let antesDelRobo=0;const conLetras=()=>antesDelRobo||Object.keys(st.hecho7).length>0;
+const sprite=(o,t)=>{if(o.npc){const n=o;return S['p_'+o.npc][n.dir][pisa(n.t,7)]}if(o.riv)return RM[o.riv][still?0:Math.floor(t/260)%2];const s=o.img||conLetras()&&S[o.sp+'Letras']||S[o.sp];if(!still&&!o.img&&MECE[o.sp]&&!mapa.in)return mece(o.sp,s,o.x,t);return Array.isArray(s)?s[still?0:Math.floor(t/(o.w=='eend'||o.w=='boot'?700:o.w=='vuur'?180:480)+o.x)%s.length]:s};
 const caja_=o=>{if(o.w=='brug')return[214,abierto()?304:324,266,378];if(o.w=='zee')return[0,0,560,116];if(o.caja)return o.caja;if(o.area)return rect(o);if(o.door&&!o.salida)return o.borde?[o.x-12,o.y-30,o.x+12,o.y+12]:[o.x-13,o.y-40,o.x+13,o.y+4];if(o.salida)return[o.x-14,o.y-12,o.x+14,o.y+4];const s=sprite(o,0);if(!s)return[o.x-(o.fw||30)/2,o.y-30,o.x+(o.fw||30)/2,o.y+6];return[o.x-s.width/2-3,o.y-s.height,o.x+s.width/2+3,o.y+4]};
 const activa=o=>o.npc||o.riv||o.uso||o.n||o.tren||(o.door&&(abierta(o)||o.borde||o.ch));
 let last=0,bici_=null,bicol='';

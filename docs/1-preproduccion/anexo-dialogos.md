@@ -59,10 +59,10 @@ Traducir hasta tener 6 palabras de la zona.
 
 ### 4. Búsqueda de memoria
 
-- «Waar is de kat?» (¿Dónde está el gato?) Respuesta: **kat**
-- «Waar is de fiets?» (¿Dónde está la bicicleta?) Respuesta: **fiets**
-- «Waar is de boom?» (¿Dónde está el árbol?) Respuesta: **boom**
-- «Zie jij de eend?» (¿Ves el pato?) Respuesta: **eend**
+- «Waar is de kat?» (¿Dónde está el ___?) Respuesta: **kat**
+- «Waar is de fiets?» (¿Dónde está la ___?) Respuesta: **fiets**
+- «Waar is de boom?» (¿Dónde está el ___?) Respuesta: **boom**
+- «Zie jij de eend?» (¿Ves el ___?) Respuesta: **eend**
 
 Al terminar:
 
@@ -202,7 +202,7 @@ Traducir hasta tener 8 palabras de la zona.
 
 - Dit is mijn familie. (Esta es mi familia)
 - Ik heb twee boeken. (Tengo dos libros)
-- Is dit jouw stoel. (¿Es esta tu silla?)
+- Is dit jouw stoel? (¿Es esta tu silla?)
 - Wij hebben een grote tafel. (Tenemos una mesa grande)
 
 ### 7. Traducir palabras con Daan
@@ -270,8 +270,8 @@ Traducir hasta tener 8 palabras de la zona.
 
 - Ik wil geen koffie. (No quiero café)
 - De jas is niet duur. (El abrigo no es caro)
-- Hoeveel kost de broek. (¿Cuánto cuesta el pantalón?)
-- Wil je thee of sap. (¿Quieres té o zumo?)
+- Hoeveel kost de broek? (¿Cuánto cuesta el pantalón?)
+- Wil je thee of sap? (¿Quieres té o zumo?)
 
 ### 7. Traducir palabras con Lotte
 
@@ -409,8 +409,8 @@ Traducir hasta tener 7 palabras de la zona.
 
 - Ik moet morgen werken. (Mañana tengo que trabajar)
 - Ik wil een afspraak maken. (Quiero pedir una cita)
-- Kun je mij helpen. (¿Puedes ayudarme?)
-- Mag ik jouw pen gebruiken. (¿Puedo usar tu boli?)
+- Kun je mij helpen? (¿Puedes ayudarme?)
+- Mag ik jouw pen gebruiken? (¿Puedo usar tu boli?)
 
 ### 7. Traducir palabras con De heer De Wit
 
@@ -478,7 +478,7 @@ Traducir hasta tener 7 palabras de la zona.
 - Ik heb een ijsje gegeten. (He comido un helado)
 - Wij hebben veel gelachen. (Nos hemos reído mucho)
 - Ik ben op het strand geweest. (He estado en la playa)
-- Heb jij de zee gezien. (¿Has visto el mar?)
+- Heb jij de zee gezien? (¿Has visto el mar?)
 
 ### 7. Traducir palabras con Sofie
 
@@ -540,7 +540,7 @@ Traducir hasta tener 8 palabras de la zona.
 
 - Ik wil deze woning huren. (Quiero alquilar este piso)
 - Morgen verhuizen wij. (Mañana nos mudamos)
-- Kun je de verwarming repareren. (¿Puedes reparar la calefacción?)
+- Kun je de verwarming repareren? (¿Puedes reparar la calefacción?)
 
 ### 6. Combate con Ria
 
@@ -636,9 +636,9 @@ Traducir hasta tener 8 palabras de la zona.
 
 **Repaso final.** Verbo en segundo lugar, y el otro verbo al final.
 
-- Zullen we morgen afspreken. (¿Quedamos mañana?)
+- Zullen we morgen afspreken? (¿Quedamos mañana?)
 - Gisteravond hebben wij gedanst. (Anoche bailamos)
-- Wil je nog even blijven. (¿Quieres quedarte un rato más?)
+- Wil je nog even blijven? (¿Quieres quedarte un rato más?)
 
 ### 6. Combate con Jip
 
