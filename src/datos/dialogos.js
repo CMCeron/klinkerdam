@@ -3,7 +3,8 @@
 const D={
 hola:[T('Goedemorgen! Heb je goed geslapen?'),T('Kijk, dit is voor jou. Het heet De Tolk.'),{tolk:1},T('Zo. Versta je me nu?'),Q('Ja, dank je wel!','Nee, tot ziens!'),T('Mooi! Ik ben Truus. En wie ben jij?'),Q('Ik ben {n}.','Ik ben Truus.'),T('Leuk je te ontmoeten!'),T('Er is vannacht iets raars gebeurd. Alle woorden zijn weg!'),T('Kijk maar naar de borden. Ze zijn helemaal leeg.'),T('Help je ons zoeken?'),Q('Ja, natuurlijk!','Nee, dank je.'),T('Wat lief! Begin maar met de fiets, hier naast het huis.')],
 gracias:[T('Zes woorden al! Wat knap!'),Q('Dank je wel!','Goedemorgen!'),T('Eens kijken wat je nog weet. Ik vraag, jij zoekt.'),Q('Is goed!','Nee, dank je.')],
-puente:[T('Hoi! Ik ben Kees. Ik werk hier bij de brug.'),T('Wil je naar de overkant? Dan moet je eerst de woorden kennen.')],
+kees:[T('Hoi! Ik ben Kees. Ik werk hier bij de brug.'),T('En wie ben jij?'),Q('Hoi Kees! Ik ben {n}.','Hoi Kees! Jij bent {n}.'),T('Aangenaam, {n}!')],
+puente:[T('Wil je naar de overkant? Dan moet je eerst de woorden kennen.')],
 faltan:[T('Je mist er nog een paar. Kom straks maar terug!')],
 prueba:[T('Zullen we het proberen?')],
 cruza:[T('Goed zo! Loop maar door.'),Q('Tot ziens!','Hallo!'),T('Doei! Fijne dag nog!')],

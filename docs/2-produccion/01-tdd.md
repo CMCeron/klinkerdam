@@ -57,10 +57,16 @@ Son scripts clásicos, no módulos, para que el juego se abra con doble clic. To
 | `sirve`, `recado`, `viste` | `oficios.js` | `servir.js`, `recados.js` |
 | `lleva`, en el mapa | `LLEVA`, en `encargos.js` | `llevar.js` |
 | `foto`, `mesa`, `trenes`, `cura`, `agenda` | `PISTAS`, en `escuchar.js` | `senalar.js`, con los dibujos de `arte/escenas-cerca.js` |
-| `form` | `papeleo.js` | `papeleo.js` |
-| `lied`, `ayer` | `playa.js` | `fiesta.js` |
+| `form`, `contract` | `FORMULARIOS`, en `papeleo.js` | `papeleo.js` |
+| `lied`, `karaoke` | `CANCIONES`, en `playa.js` | `fiesta.js` |
+| `ayer` | `playa.js` | `fiesta.js` |
+| `correo`, `gasten`, `paga` | `CONTESTA` y `PAGOS`, en `capitulo7.js` | `contestar.js` |
 
 **Para añadir un juego:** sus frases en `src/datos/`, su traducción en `TXT.frases` (y en `TXT.huecos` con `___` donde la traducción daría la respuesta), su función en `JUEGOS`, el paso en `CH` y cómo lo juega el robot en `pruebas/jugador.js`.
+
+Los tres capítulos 7 (`CH7`) se crean con `fin7()` y tienen los mismos pasos en el mismo orden.
+
+**Palabras sin usar:** `crece()` marca con `p` cada palabra con la que se ha hecho algo. `sinUsar()` las pone primero en repasos y combates, y `paraLeccion()` recoge en el capítulo 7 las que queden.
 
 **Si cambian los pasos de un capítulo,** sube `PLAN` y añade a `MUDANZA` a qué paso nuevo va cada uno de los viejos. Así una partida a medias sigue donde estaba.
 

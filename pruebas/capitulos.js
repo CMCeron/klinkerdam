@@ -12,7 +12,7 @@ const DIEZ=['talk','words','lesson','find','lesson','gram','words','focus','less
 for(const c in VIEJOS){const r=await ev(([c,n])=>Array.from({length:n},(_,i)=>{const o=convierte({v:2,ch:+c,step:i,find:i==3?2:0,mon:7,known:{kat:{s:1,t:1}}});return[o.step,CH[c].steps[o.step]?.t,o.find,o.mon,o.plan,Object.keys(o.known).length]}),[c,VIEJOS[c].length]);
   r.forEach((x,i)=>{assert(x[1],`capítulo ${c}, paso viejo ${i}`);assert(i==0||x[0]>=r[i-1][0],'nunca hacia atrás');assert.deepEqual(x.slice(2),[0,7,plan_,1]);if(['focus','boss','end'].includes(VIEJOS[c][i]))assert.equal(x[1],VIEJOS[c][i])})}
 assert.deepEqual(await ev(()=>{const o=convierte({v:2,ch:3,step:5,find:1,plan:PLAN});return[o.step,o.find]}),[5,1]);
-assert.deepEqual(await ev(()=>{const o=convierte({v:2,ch:1,step:6,find:0});return[o.step,convierte({v:2,ch:8,step:0}).ch]}),[6,8]);console.log('partidas a medias bien');
+assert.deepEqual(await ev(()=>{const o=convierte({v:2,ch:1,step:6,find:0}),s=convierte({v:2,plan:2,ch:7,step:3,foco:'vivir',s7:{colegas:5}});return[o.step,o.gr[1],convierte({v:2,ch:8,step:0}).ch,s.step,s.s7.colegas]}),[7,1,8,4,8]);console.log('partidas a medias bien');
 
 // Capítulo 3: el café
 let r=await ev(()=>{const R={},T_=$('talk'),da_=(k,...que)=>{habla(k);T_.querySelectorAll('[data-b]').forEach(b=>que.includes(st.sirve.b[b.dataset.b])&&b.click());$('ok').click();sigue()};
@@ -50,8 +50,8 @@ r=await ev(()=>{const R={};cap_(2,paso_(2,'lleva'),'els');habla('els');hasta_(()
 assert.deepEqual(r,{boton:true,nueva:null,mal:1,sigue:[0,false],pista:'kast',h:[0],antes:true,fin:['lesson',false]});console.log('encargos bien');
 // Señalar: cada respuesta existe y no está ya gastada; los formularios tienen la buena una sola vez; hay una única forma de repartir lo de ayer
 r=await ev(()=>{const R=[];for(const k in PISTAS){const u=new Set();for(const p of PISTAS[k]){const Z=ESCENAS[k].dibujo.zonas(p);if(!Z[p.r]||ESCENAS[k].gasta&&u.has(p.r))R.push(k+' '+p.r);u.add(p.r);if(!conHuecos(p.d).includes('___'))R.push('sin huecos: '+p.d[0]);p.v.forEach(w=>W[w]||R.push('no existe '+w))}}
-  for(const F of FORMULARIOS)for(const[c,...o]of F.campos)if(new Set(o).size!=3)R.push(c);for(const k in LLEVA)LLEVA[k].cosas.forEach(x=>x.v.forEach(w=>W[w]||R.push('no existe '+w)));
-  CANCION.flat().forEach(([nl])=>[...nl.matchAll(/\[(\w+)\]/g)].forEach(m=>W[m[1]]?.[6]=='6b'||R.push('canción '+m[1])));return R});assert.deepEqual(r,[]);
+  for(const F of Object.values(FORMULARIOS).flatMap(P=>P.hojas))for(const[c,...o]of F.campos)if(new Set(o).size!=3)R.push(c);for(const k in LLEVA)LLEVA[k].cosas.forEach(x=>x.v.forEach(w=>W[w]||R.push('no existe '+w)));
+  for(const{zona:z,versos}of Object.values(CANCIONES))versos.flat().forEach(([nl])=>[...nl.matchAll(/\[(\w+)\]/g)].forEach(m=>W[m[1]]?.[6]==z||R.push('canción '+m[1])));return R});assert.deepEqual(r,[]);
 // Un fallo no avanza, y con dos manos vale cualquiera
 r=await ev(()=>{const R=[],q=s=>$('talk').querySelector(s);cap_(5,paso_(5,'cura'),'consulta');senala('cura',()=>R.push('fin'),2);q('[data-z=hand2]').click();R.push(!!q('.bien'));q('[data-u=pil]').click();q('[data-z=hand2]').click();R.push(!!q('.bien'));q('[data-u=pleister]').click();q('[data-z=hand2]').click();R.push(!!q('.bien'));
   cap_(4,paso_(4,'trenes'),'spoordrecht');senala('trenes',()=>{},1);q('[data-z="3:30"]').click();R.push(!!q('.bien'));q('[data-z="2:30"]').click();R.push(!!q('.bien'));return R});assert.deepEqual(r,[false,false,true,false,true]);
@@ -61,5 +61,13 @@ assert.deepEqual(await ev(()=>['lotte','fatima','kiki'].map((k,i)=>{const c=[3,4
 r=await ev(()=>{const R=[];cap_(3,paso_(3,'compra'),'modas');st.mon=3;entrada();R.push(paso().t);cap_(3,paso_(3,'compra'),'modas');st.mon=20;entrada();R.push(paso().t);habla('lotte');sigue();venta.art=TIENDA.lotte.l[3];aLaCesta();empiezaPago();ponMoneda(5);ponMoneda(1);cobra();cierraTienda();sigue();R.push(paso().t,st.mon,st.own.length);
   for(const s of[40,0]){const i=CH[4].steps.findIndex(x=>x.reloj);cap_(4,i,'spoordrecht');entrada();st.find=3;quedan=s;responde(O.find(o=>o.w=='trein'));$('ok').click();R.push(st.mon,$('talk').querySelector('.say .nl').textContent);sigue();R.push(paso().t)}return R});
 assert.deepEqual(r,['boss','compra','boss',14,1,8,'Mooi op tijd! Stap maar in.','boss',3,'Je bent te laat, maar de trein ook. Wat een geluk!','boss']);console.log('escuchar, comprar y correr bien');
+// Capítulo 7: contestar (con un fallo), pagar lo justo, seguir aunque no llegue el dinero, y que la última lección recoja lo que no se ha usado
+r=await ev(()=>{const R=[],clic=q=>$('talk').querySelector(q).click(),fb=()=>$('talk').querySelector('.fb').textContent;
+  const en=(f,t,m)=>{cap_(7,CH7[f].steps.findIndex(x=>x.t==t),m);st.foco=f};
+  for(const[f,k,m]of[['trabajar','correo','kantoor'],['colegas','gasten','feest']]){en(f,k,m);let fin=0;JUEGOS[k](()=>fin++);clic(`[data-r="${CONTESTA[k][0].r?0:1}"]`);R.push(fb().startsWith(TXT.contestar.no));for(const c of CONTESTA[k]){clic(`[data-r="${c.r}"]`);clic('.go')}R.push(fin)}
+  en('vivir','paga','piso');st.mon=60;habla('ria');sigue();clic('[data-v="20"]');$('ok').click();R.push(fb().startsWith(TXT.pagar.poco),st.mon);clic('[data-v="20"]');clic('[data-v="20"]');R.push($('talk').querySelector('[data-v="1"]').disabled);$('ok').click();R.push(fb().startsWith(TXT.pagar.mucho));$('borra').click();clic('[data-v="10"]');$('ok').click();R.push(st.mon);sigue();R.push(paso().t);
+  en('vivir','paga','piso');st.mon=12;habla('ria');sigue(2);R.push(st.mon,paso().t);
+  en('vivir','lesson','piso');['zee','bal','tas'].forEach(i=>st.known[i]={s:0,t:Date.now()});R.push(paraLeccion([]).sort().join());return R});
+assert.deepEqual(r,[true,1,true,1,true,60,true,true,10,'gram',12,'gram','bal,tas,zee']);console.log('capítulo 7 bien');
 //FIN
 assert.equal(p.errs.length,0);await b.close()})().catch(e=>{console.error(e);process.exit(1)})

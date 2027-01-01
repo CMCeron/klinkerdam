@@ -68,17 +68,32 @@ Al terminar:
 
 - **Truus:** «Heel goed! Ga nu maar naar Kees, bij de brug.» (¡Muy bien! Ahora ve a ver a Kees, junto al puente.)
 
-### 5. Prueba con Kees
+### 5. Truco de gramática con Kees
+
+- **Kees:** «Hoi! Ik ben Kees. Ik werk hier bij de brug.» (¡Hola! Soy Kees. Trabajo aquí, en el puente.)
+- **Kees:** «En wie ben jij?» (¿Y tú quién eres?)
+- **Eliges.** Preséntate:
+  - ✓ «Hoi Kees! Ik ben {n}.» (¡Hola, Kees! Soy {n}.)
+  - ✗ «Hoi Kees! Jij bent {n}.» (¡Hola, Kees! Eres {n}.) Aviso: «Jij bent» es «tú eres». Para hablar de ti se dice «ik ben».
+- **Kees:** «Aangenaam, {n}!» (¡Mucho gusto, {n}!)
+
+**Ik ben, jij bent.** El verbo «zijn» es ser y también estar: *ik ben*, *jij bent*, *hij is*, *zij is*, *wij zijn*, *zij zijn*. Hay que decir siempre quién.
+
+- Ik ben Kees. (Soy Kees)
+- Jij bent nieuw hier. (Eres nuev{a} aquí)
+- De hond is lief. (El perro es bueno)
+- Zij is de juf. (Ella es la maestra)
+- Wij zijn vrienden. (Somos amigos)
+
+### 6. Prueba con Kees
 
 Si aún faltan palabras:
 
-- **Kees:** «Hoi! Ik ben Kees. Ik werk hier bij de brug.» (¡Hola! Soy Kees. Trabajo aquí, en el puente.)
 - **Kees:** «Wil je naar de overkant? Dan moet je eerst de woorden kennen.» (¿Quieres ir al otro lado? Entonces primero tienes que saber las palabras.)
 - **Kees:** «Je mist er nog een paar. Kom straks maar terug!» (Todavía te faltan algunas. ¡Vuelve luego!)
 
 Cuando ya las sabes:
 
-- **Kees:** «Hoi! Ik ben Kees. Ik werk hier bij de brug.» (¡Hola! Soy Kees. Trabajo aquí, en el puente.)
 - **Kees:** «Wil je naar de overkant? Dan moet je eerst de woorden kennen.» (¿Quieres ir al otro lado? Entonces primero tienes que saber las palabras.)
 - **Kees:** «Zullen we het proberen?» (¿Lo intentamos?)
 
@@ -90,7 +105,7 @@ Al terminar:
   - ✗ «Hallo!» (¡Hola!) Aviso: Eso es para saludar.
 - **Kees:** «Doei! Fijne dag nog!» (¡Adiós! ¡Que tengas un buen día!)
 
-### 6. Conversación con Noor
+### 7. Conversación con Noor
 
 - **Noor:** «Goedemorgen! Stukje kaas proeven?» (¡Buenos días! ¿Quieres probar un trocito de queso?)
 - **Eliges.** Salúdala:
@@ -99,11 +114,11 @@ Al terminar:
 - **Noor:** «Ik ben Noor. Ik sta hier elke dag op de markt.» (Soy Noor. Estoy aquí en el mercado todos los días.)
 - **Noor:** «Kijk rustig rond en kom straks even terug.» (Mira con calma y vuelve luego un momento.)
 
-### 7. Traducir palabras con Noor
+### 8. Traducir palabras con Noor
 
 Traducir hasta tener 8 palabras de la zona.
 
-### 8. Conversación con Noor
+### 9. Conversación con Noor
 
 - **Noor:** «Zeg het maar!» (¡Dime! ¿Qué te pongo?)
 - **Eliges.** Pide queso con educación:
@@ -111,7 +126,7 @@ Traducir hasta tener 8 palabras de la zona.
   - ✗ «Kaas! Nu!» (¡Queso! ¡Ya!) Aviso: Se entiende, pero suena muy mal.
 - **Noor:** «Alsjeblieft! Zeg, het is druk. Kun je me even helpen?» (¡Aquí tienes! Oye, hay mucha gente. ¿Me ayudas un momento?)
 
-### 9. Búsqueda de memoria
+### 10. Búsqueda de memoria
 
 - «Mag ik een stukje kaas?» (¿Me pones un trozo de ___?) Respuesta: **kaas**
 - «Ik wil graag een brood.» (Quisiera un ___.) Respuesta: **brood**
@@ -123,7 +138,7 @@ Al terminar:
 - **Noor:** «Bedankt! Hier, brood en kaas voor jou.» (¡Gracias! Toma, pan y queso para ti.)
 - **Noor:** «Ga je even bij Kees langs? Hij heeft honger.» (¿Te pasas un momento a ver a Kees? Tiene hambre.)
 
-### 10. Cocinar para un vecino con Kees
+### 11. Cocinar para un vecino con Kees
 
 - **Kees:** «Ik heb zo’n honger! Maar ik weet het woord niet meer…» (¡Tengo un hambre! Pero ya no me acuerdo de la palabra…)
 - **Kees:** «Het is warm, met brood en gesmolten kaas.» (Está caliente, y lleva pan y queso fundido.)
@@ -132,7 +147,7 @@ Al terminar:
 
 - **Kees:** «Heerlijk! Ga nu maar naar juf Anna, bij de school.» (¡Riquísimo! Ahora ve con la maestra Anna, junto a la escuela.)
 
-### 11. Prueba con Anna
+### 12. Prueba con Anna
 
 Si aún faltan palabras:
 
@@ -147,13 +162,13 @@ Al terminar:
 
 - **Anna:** «Geslaagd! Hier is je diploma… Hé!» (¡Has aprobado! Aquí tienes tu diploma… ¡Eh!)
 
-### 12. Combate con Anna
+### 13. Combate con Anna
 
 - **Anna:** «O nee, die meeuw heeft je diploma!» (¡Ay, no! ¡Esa gaviota tiene tu diploma!)
 - **Anna:** «Kom op, je kunt het!» (¡Vamos, tú puedes!)
 - **de meeuw** (la gaviota, 7 de vida): «Dat is van mij!» (¡Eso es mío!)
 
-### 13. Fin del capítulo
+### 14. Fin del capítulo
 
 Alguien está robando las palabras del pueblo. La pista lleva a casa de Els.
 
@@ -498,7 +513,7 @@ Hay que llevarse una cosa de la tienda. Si no te llega para nada, se salta.
   - ✗ «Ik eet ze wel!» (¡Yo me las como!) Aviso: Las cajas no se comen.
 - **Fatima:** «Super! Ik vertel je steeds waar je heen moet.» (¡Genial! Yo te voy diciendo adónde tienes que ir.)
 
-Llevas cada caja adonde te dicen.
+Llevas cada cosa adonde te dicen.
 
 - **Fatima:** «Deze doos is voor de winkel. Die is dichtbij, rechts naast mijn werkplaats.» (Esta caja es para la tienda. Está cerca, a la derecha, al lado de mi taller.)
 - **Fatima:** «Deze is voor een man naast de kerk. Nee, niet links. Rechts!» (Esta es para un señor que está al lado de la iglesia. No, a la izquierda no. ¡A la derecha!)
@@ -830,24 +845,75 @@ Mensaje que llega a De Tolk al cerrar el capítulo:
 - **Eliges.** Pregunta por el alquiler:
   - ✓ «Dank je! Hoeveel is de huur?» (¡Gracias! ¿Cuánto es el alquiler?)
   - ✗ «Dank je! Hoeveel is de buurman?» (¡Gracias! ¿Cuánto cuesta el vecino?) Aviso: «Buurman» es vecino.
-- **Ria:** «Dat staat in het contract. Pak eerst je dozen maar uit!» (Está en el contrato. ¡Primero desempaqueta tus cajas!)
+- **Ria:** «Dat staat in het contract. Kijk eerst maar even rond!» (Está en el contrato. ¡Primero echa un vistazo!)
 
 ### 2. Traducir palabras con Ria
 
 Traducir hasta tener 8 palabras de la zona.
 
-### 3. Lección con Ria
+### 3. Encargo en el mapa, con Ria
+
+- **Ria:** «Je dozen zijn er! Zullen we ze samen uitpakken?» (¡Ya están aquí tus cajas! ¿Las desempaquetamos entre los dos?)
+
+Llevas cada cosa adonde te dicen.
+
+- **Ria:** «In deze doos zit vuile was. Waar wordt die weer schoon?» (En esta caja hay ropa sucia. ¿Dónde se queda limpia otra vez?)
+- **Ria:** «Deze doos is nat geworden. Zet hem waar het warm is.» (Esta caja se ha mojado. Ponla donde haga calor.)
+- **Ria:** «Hier zitten oude brieven in. Zet hem waar de post komt.» (Aquí hay cartas viejas. Ponla donde llega el correo.)
+- **Ria:** «Deze moet naar boven. Zet hem bij de ladder.» (Esta va arriba. Ponla junto a la escalera.)
+
+- **Ria:** «Zo, alles staat op zijn plek!» (¡Listo, todo está en su sitio!)
+
+### 4. Lección con Ria
 
 - **Ria:** «Hier is het contract. Lees het rustig door.» (Aquí está el contrato. Léelo con calma.)
 
-### 4. Búsqueda de memoria
+Solo fichas: las palabras se practican en lo que viene después.
 
-- «Ik wil een lamp ophangen. Heb je een hamer?» (Quiero colgar una lámpara. ¿Tienes un ___?) Respuesta: **hamer**
-- «Wat een rommel! Waar staat de bezem?» (¡Qué desorden! ¿Dónde está la ___?) Respuesta: **bezem**
-- «Koud, hè? Zet de verwarming maar aan.» (Hace frío, ¿eh? Enciende la ___.) Respuesta: **verwarming**
-- «Er is post voor je! Kijk maar in de brievenbus.» (¡Tienes correo! Mira en el ___.) Respuesta: **brievenbus**
+### 5. Contrato, con Ria
 
-### 5. Truco de gramática con Ria
+- **Ria:** «Ik vertel wat we afspreken, en jij schrijft het op.» (Yo cuento lo que acordamos y tú lo apuntas.)
+
+Rellenas las casillas con lo que te cuentan.
+
+- **Ria:** «De huur is honderd munten. De borg is vijftig munten. Die krijg je later terug. Je mag zaterdag verhuizen. Nee, wacht: zondag! Ik moet nog iets repareren: de wasmachine is kapot.» (El alquiler son cien monedas. La fianza son cincuenta monedas. Luego te las devuelvo. Puedes mudarte el sábado. No, espera: ¡el domingo! Todavía tengo que reparar una cosa: la lavadora está rota.)
+- **Ria:** «Hm, dat heb ik niet gezegd. Luister nog eens.» (Mmm, yo no he dicho eso. Escucha otra vez.)
+- **Ria:** «Klopt helemaal! Nu nog even tekenen.» (¡Todo correcto! Ya solo falta firmar.)
+
+- **Ria:** «Mooi, dan is het officieel. Welkom thuis!» (Perfecto, ya es oficial. ¡Esta es tu casa!)
+
+### 6. Encargo en el mapa, con Ria
+
+- **Ria:** «Er moet nog wat gebeuren in huis. Help je me klussen?» (Aún hay cosas que hacer en la casa. ¿Me ayudas con los arreglos?)
+
+Piensas qué hace falta y lo traes.
+
+- **Ria:** «Ik wil deze foto ophangen. Ik heb al een spijker.» (Quiero colgar esta foto. El clavo ya lo tengo.)
+- **Ria:** «De lamp is kapot, maar hij hangt te hoog voor mij.» (La lámpara está rota, pero para mí está demasiado alta.)
+- **Ria:** «Die muur is zo saai. Ik wil hem geel maken!» (Esa pared es muy sosa. ¡La quiero amarilla!)
+- **Ria:** «Wat een rommel op de vloer! Zo is het niet schoon.» (¡Qué desorden en el suelo! Así no está limpio.)
+- **Ria:** «Nee, daar heb ik nu niets aan.» (No, ahora eso no me sirve.)
+- **Ria:** «Ja, daarmee lukt het wel!» (¡Sí, con eso sí que sale!)
+
+- **Ria:** «Kijk nou, het lijkt wel een ander huis!» (¡Mira, parece otra casa!)
+
+### 7. Pagar, con Ria
+
+- **Ria:** «O ja, nog één ding…» (Ah, sí, una cosa más…)
+
+Escuchas cuánto es y pones las monedas.
+
+- **Ria:** «Dan krijg ik nog vijftig munten voor de borg.» (Me faltan cincuenta monedas de la fianza.)
+
+Si no te llega:
+
+- **Ria:** «Heb je het niet? Betaal het later maar.» (¿No te llega? Ya me lo pagarás.)
+
+Al pagar:
+
+- **Ria:** «Dank je wel. Nu is het echt jouw huis!» (Muchas gracias. ¡Ahora sí que es tu casa!)
+
+### 8. Truco de gramática con Ria
 
 - **Ria:** «Het begint al op een echt thuis te lijken!» (¡Ya empieza a parecer un hogar de verdad!)
 
@@ -857,7 +923,7 @@ Traducir hasta tener 8 palabras de la zona.
 - Morgen verhuizen wij. (Mañana nos mudamos)
 - Kun je de verwarming repareren? (¿Puedes reparar la calefacción?)
 
-### 6. Combate con Ria
+### 9. Combate con Ria
 
 - **Ria:** «Kijk, daar! Dat is de woordendief!» (¡Mira, ahí! ¡Es el ladrón de palabras!)
 - **Ria:** «Jij kunt hem stoppen. Jij kent alle woorden!» (Tú puedes pararlo. ¡Te sabes todas las palabras!)
@@ -865,7 +931,7 @@ Traducir hasta tener 8 palabras de la zona.
 
 Al vencerlo, el diálogo final está en «El final».
 
-### 7. Fin del capítulo
+### 10. Fin del capítulo
 
 Has recuperado todas las palabras. Klinkerdam vuelve a tener letreros, y ahora sabes leerlos.
 
@@ -885,18 +951,86 @@ Has recuperado todas las palabras. Klinkerdam vuelve a tener letreros, y ahora s
 
 Traducir hasta tener 8 palabras de la zona.
 
-### 3. Lección con Karin
+### 3. Encargo en el mapa, con Karin
+
+- **Karin:** «Mijn bureau is verhuisd en nu doet niets het meer. Help je even?» (Me han cambiado la mesa de sitio y ya no funciona nada. ¿Me ayudas?)
+
+Piensas qué hace falta y lo traes.
+
+- **Karin:** «Mijn computer is aan, maar ik zie helemaal niets!» (El ordenador está encendido, ¡pero no veo nada de nada!)
+- **Karin:** «Ik zie het al, maar ik kan nergens op klikken.» (Ya lo veo, pero no puedo hacer clic en nada.)
+- **Karin:** «Nu wil ik een e-mail schrijven, maar ik kan niet typen.» (Ahora quiero escribir un correo, pero no puedo teclear.)
+- **Karin:** «De klant komt zo. Waar zitten zijn papieren in?» (El cliente llega enseguida. ¿Dónde están guardados sus papeles?)
+- **Karin:** «Nee, daar kan ik nu niet mee werken.» (No, con eso ahora no puedo trabajar.)
+- **Karin:** «Ja, nu kan ik weer verder!» (¡Sí, ya puedo seguir!)
+
+- **Karin:** «Alles doet het weer. Jij bent goud waard!» (Ya funciona todo. ¡Vales oro!)
+
+### 4. Lección con Karin
 
 - **Karin:** «Over vijf minuten hebben we een vergadering. Kom je ook?» (Dentro de cinco minutos tenemos una reunión. ¿Vienes?)
 
-### 4. Búsqueda de memoria
+Solo fichas: las palabras se practican en lo que viene después.
 
-- «Eerst koffie! Waar is de koffiemachine?» (¡Primero, café! ¿Dónde está la ___?) Respuesta: **koffiemachine**
-- «Goed idee! Schrijf het maar op het whiteboard.» (¡Buena idea! Escríbela en la ___.) Respuesta: **whiteboard**
-- «Dit is oud. Gooi maar in de prullenbak.» (Esto es viejo. Tíralo a la ___.) Respuesta: **prullenbak**
-- «Je contract zit in die map.» (Tu contrato está en esa ___.) Respuesta: **map**
+### 5. Los mensajes de la mañana, con Karin
 
-### 5. Truco de gramática con Karin
+- **Karin:** «Er zijn vijf berichten voor ons. Wil jij antwoorden?» (Tenemos cinco mensajes. ¿Contestas tú?)
+
+Lees cada mensaje y eliges la respuesta que encaja.
+
+- **De heer De Wit:** «Wanneer begint het project?» (¿Cuándo empieza el proyecto?)
+  - ✓ «Het project begint maandag.» (El proyecto empieza el lunes.)
+  - ✗ «Het project is in de lift.» (El proyecto está en el ascensor.)
+  - ✗ «Het project heet Karin.» (El proyecto se llama Karin.)
+- **Fatima:** «Ik heb een vraag: hoe laat eindigt de vergadering?» (Tengo una pregunta: ¿a qué hora termina la reunión?)
+  - ✓ «Om half vier.» (A las tres y media.)
+  - ✗ «Met melk, graag.» (Con leche, por favor.)
+  - ✗ «Naast de printer.» (Al lado de la impresora.)
+- **Sem:** «De klant zoekt een nieuwe naam. Heb jij een idee?» (El cliente busca un nombre nuevo. ¿Tienes alguna idea?)
+  - ✓ «Ja, ik heb een goed idee!» (¡Sí, tengo una buena idea!)
+  - ✗ «Ja, ik heb een oude muis!» (¡Sí, tengo un ratón viejo!)
+  - ✗ «Nee, ik ben geen klant.» (No, yo no soy cliente.)
+- **Karin:** «De klant wacht al drie dagen op een antwoord!» (¡El cliente lleva tres días esperando una respuesta!)
+  - ✓ «Sorry! Ik bel hem nu.» (¡Perdón! Lo llamo ahora mismo.)
+  - ✗ «Lekker! Met kaas, graag.» (¡Qué rico! Con queso, por favor.)
+  - ✗ «Ja, drie dagen is snel.» (Sí, tres días es rápido.)
+- **Karin:** «Wat staat er vandaag op de planning?» (¿Qué hay hoy en la planificación?)
+  - ✓ «Eerst de vergadering, dan het project.» (Primero la reunión y luego el proyecto.)
+  - ✗ «Een kop koffie en een koekje.» (Una taza de café y una galleta.)
+  - ✗ «Gisteren, om negen uur.» (Ayer, a las nueve.)
+
+- **Karin:** «Snel en duidelijk. Zo zie ik het graag!» (Rápido y claro. ¡Así me gusta!)
+
+### 6. Encargo en el mapa, con Karin
+
+- **Karin:** «Ik heb hier een stapel papieren. Breng jij ze rond?» (Aquí tengo un montón de papeles. ¿Los repartes tú?)
+
+Llevas cada cosa adonde te dicen.
+
+- **Karin:** «Dit papier is oud. Het mag weg.» (Este papel es viejo. Se puede tirar.)
+- **Karin:** «Een goed idee! Hang het op, dan ziet iedereen het.» (¡Una buena idea! Cuélgala y así la ven todos.)
+- **Karin:** «Wie dit leest, heeft eerst koffie nodig. Leg het daar maar neer.» (Quien lea esto necesita antes un café. Déjalo allí.)
+- **Karin:** «Dit moet naar de vijfde verdieping. Ik neem nooit de trap.» (Esto va a la quinta planta. Yo nunca subo por la escalera.)
+
+- **Karin:** «Klaar? Dan heb je een pauze verdiend.» (¿Ya está? Pues te has ganado un descanso.)
+
+### 7. Pagar, con Karin
+
+- **Karin:** «Wie hier begint, trakteert op taart. Zo doen we dat!» (Aquí, quien empieza invita a tarta. ¡Es la costumbre!)
+
+Escuchas cuánto es y pones las monedas.
+
+- **Karin:** «Taart voor het hele team, dat is vijftig munten.» (Tarta para todo el equipo: son cincuenta monedas.)
+
+Si no te llega:
+
+- **Karin:** «Te weinig bij je? Dan betaal ik het wel.» (¿No llevas bastante? Entonces la pago yo.)
+
+Al pagar:
+
+- **Karin:** «Heerlijk! Het hele team zegt dank je wel.» (¡Buenísima! Todo el equipo te da las gracias.)
+
+### 8. Truco de gramática con Karin
 
 - **Karin:** «Je doet het hartstikke goed!» (¡Lo estás haciendo genial!)
 
@@ -906,7 +1040,7 @@ Traducir hasta tener 8 palabras de la zona.
 - Vandaag begin ik om negen uur. (Hoy empiezo a las nueve)
 - Wij moeten het project afmaken. (Tenemos que terminar el proyecto)
 
-### 6. Combate con Karin
+### 9. Combate con Karin
 
 - **Karin:** «Kijk, daar! Dat is de woordendief!» (¡Mira, ahí! ¡Es el ladrón de palabras!)
 - **Karin:** «Jij kunt hem stoppen. Jij kent alle woorden!» (Tú puedes pararlo. ¡Te sabes todas las palabras!)
@@ -914,7 +1048,7 @@ Traducir hasta tener 8 palabras de la zona.
 
 Al vencerlo, el diálogo final está en «El final».
 
-### 7. Fin del capítulo
+### 10. Fin del capítulo
 
 Has recuperado todas las palabras. Klinkerdam vuelve a tener letreros, y ahora sabes leerlos.
 
@@ -934,18 +1068,90 @@ Has recuperado todas las palabras. Klinkerdam vuelve a tener letreros, y ahora s
 
 Traducir hasta tener 8 palabras de la zona.
 
-### 3. Lección con Jip
+### 3. Encargo en el mapa, con Jip
+
+- **Jip:** «Het is zo druk, ik kan niets meer vinden! Help je me zoeken?» (Hay tanta gente que ya no encuentro nada. ¿Me ayudas a buscar?)
+
+Piensas qué hace falta y lo traes.
+
+- **Jip:** «Ik heb nog niets gegeten. Is er nog iets warms?» (Todavía no he comido nada. ¿Queda algo caliente?)
+- **Jip:** «Ik wil iets drinken, maar ik heb niets om uit te drinken.» (Quiero beber algo, pero no tengo en qué beberlo.)
+- **Jip:** «Nu heb ik een glas, maar het is nog leeg!» (Ahora tengo vaso, ¡pero todavía está vacío!)
+- **Jip:** «Iedereen bij elkaar! En nu even lachen!» (¡Todos juntos! ¡Y ahora, a sonreír!)
+- **Jip:** «Ik wil zingen, maar niemand hoort mij!» (¡Quiero cantar, pero nadie me oye!)
+- **Jip:** «Haha, nee! Dat zoek ik niet.» (¡Ja, ja, no! No busco eso.)
+- **Jip:** «Top, precies wat ik zocht!» (¡Genial, justo lo que buscaba!)
+
+- **Jip:** «Nu kan het feest echt beginnen!» (¡Ahora sí que empieza la fiesta!)
+
+### 4. Lección con Jip
 
 - **Jip:** «Ken je iedereen al? Kom, ik stel je voor!» (¿Ya conoces a todos? ¡Ven, te los presento!)
 
-### 4. Búsqueda de memoria
+Solo fichas: las palabras se practican en lo que viene después.
 
-- «Karaoke! Wie heeft de microfoon?» (¡Karaoke! ¿Quién tiene el ___?) Respuesta: **microfoon**
-- «Ik heb honger. Is er nog pizza?» (Tengo hambre. ¿Queda ___?) Respuesta: **pizza**
-- «Ik hoor niks! Zet de speaker eens harder.» (¡No oigo nada! Sube el ___.) Respuesta: **speaker**
-- «Even een foto! Waar is de camera?» (¡Una foto! ¿Dónde está la ___?) Respuesta: **camera**
+### 5. ¿Quién se queda?, con Jip
 
-### 5. Truco de gramática con Jip
+- **Jip:** «Het is al laat. Wie blijft er nog, en wie gaat weg?» (Ya es tarde. ¿Quién se queda y quién se va?)
+
+Por lo que dice cada cual, le pides que se quede o te despides.
+
+- **Sem:** «Ik moet morgen vroeg werken. Waar is mijn jas?» (Mañana trabajo temprano. ¿Dónde está mi abrigo?)
+  - ✗ «Gezellig! Blijf lekker.» (¡Qué bien! Quédate.)
+  - ✓ «Tot ziens! Kom goed thuis.» (¡Hasta pronto! Que llegues bien a casa.)
+- **Bram:** «Naar huis? Nee hoor, morgen kan ik uitslapen!» (¿A casa? ¡Qué va, mañana puedo dormir hasta tarde!)
+  - ✓ «Gezellig! Blijf lekker.» (¡Qué bien! Quédate.)
+  - ✗ «Tot ziens! Kom goed thuis.» (¡Hasta pronto! Que llegues bien a casa.)
+- **Kiki:** «Gisteravond was ik ook al zo laat. Ik ben echt moe.» (Anoche también se me hizo muy tarde. Estoy agotad{a}, de verdad.)
+  - ✗ «Gezellig! Blijf lekker.» (¡Qué bien! Quédate.)
+  - ✓ «Tot ziens! Kom goed thuis.» (¡Hasta pronto! Que llegues bien a casa.)
+- **Sofie:** «Wat een tof feest! Ik wil straks nog meezingen.» (¡Qué fiesta tan guay! Luego quiero cantar con todos.)
+  - ✓ «Gezellig! Blijf lekker.» (¡Qué bien! Quédate.)
+  - ✗ «Tot ziens! Kom goed thuis.» (¡Hasta pronto! Que llegues bien a casa.)
+- **Lotte:** «Nog één grap, en dan neem ik de laatste trein.» (Una broma más y cojo el último tren.)
+  - ✗ «Gezellig! Blijf lekker.» (¡Qué bien! Quédate.)
+  - ✓ «Tot ziens! Kom goed thuis.» (¡Hasta pronto! Que llegues bien a casa.)
+- **Els:** «De laatste trein is al weg! Mag ik hier slapen?» (¡El último tren ya se ha ido! ¿Puedo dormir aquí?)
+  - ✓ «Gezellig! Blijf lekker.» (¡Qué bien! Quédate.)
+  - ✗ «Tot ziens! Kom goed thuis.» (¡Hasta pronto! Que llegues bien a casa.)
+
+- **Jip:** «Mooi, de gezelligste mensen zijn er nog!» (¡Bien, aún están los más majos!)
+
+### 6. Karaoke, con Jip
+
+- **Jip:** «Karaoke! Bram begint, maar de tekst is half weg.» (¡Karaoke! Empieza Bram, pero falta media letra.)
+
+Faltan las palabras entre corchetes.
+
+- «Iedereen mag hier [meezingen],» (Aquí pueden cantar todos,)
+- «dansen, lachen, gekke dingen!» (bailar, reír, ¡hacer locuras!)
+- «Wij [blijven] tot de zon weer schijnt» (Nos quedamos hasta que salga el sol)
+- «op een [tof] feest dat nooit verdwijnt.» (en una fiesta genial que nunca acaba.)
+
+- «Morgen kunnen wij [uitslapen],» (Mañana podemos dormir hasta tarde,)
+- «niemand gaat vannacht nog slapen.» (esta noche ya no duerme nadie.)
+- «Niemand mag nu al [weggaan],» (Nadie puede irse todavía,)
+- «want de muziek blijft nog lang aan!» (¡porque la música sigue un buen rato!)
+
+- **Jip:** «Wauw, het hele dorp zong mee!» (¡Vaya, ha cantado todo el pueblo!)
+
+### 7. Pagar, con Jip
+
+- **Jip:** «Van zingen krijg je dorst. Trakteer jij?» (Cantar da sed. ¿Invitas tú?)
+
+Escuchas cuánto es y pones las monedas.
+
+- **Jip:** «Een rondje voor iedereen, dat is vijftig munten.» (Una ronda para todos: son cincuenta monedas.)
+
+Si no te llega:
+
+- **Jip:** «Geen geld? Dan betaal ik dit rondje wel!» (¿Sin dinero? ¡Esta ronda la pago yo!)
+
+Al pagar:
+
+- **Jip:** «Proost! Op jou!» (¡Salud! ¡Por ti!)
+
+### 8. Truco de gramática con Jip
 
 - **Jip:** «Je blijft toch nog wel even?» (Te quedas un rato más, ¿no?)
 
@@ -955,7 +1161,7 @@ Traducir hasta tener 8 palabras de la zona.
 - Gisteravond hebben wij gedanst. (Anoche bailamos)
 - Wil je nog even blijven? (¿Quieres quedarte un rato más?)
 
-### 6. Combate con Jip
+### 9. Combate con Jip
 
 - **Jip:** «Kijk, daar! Dat is de woordendief!» (¡Mira, ahí! ¡Es el ladrón de palabras!)
 - **Jip:** «Jij kunt hem stoppen. Jij kent alle woorden!» (Tú puedes pararlo. ¡Te sabes todas las palabras!)
@@ -963,7 +1169,7 @@ Traducir hasta tener 8 palabras de la zona.
 
 Al vencerlo, el diálogo final está en «El final».
 
-### 7. Fin del capítulo
+### 10. Fin del capítulo
 
 Has recuperado todas las palabras. Klinkerdam vuelve a tener letreros, y ahora sabes leerlos.
 

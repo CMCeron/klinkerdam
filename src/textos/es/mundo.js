@@ -56,6 +56,7 @@ abajo:{vaquero:'Vaquero', negro:'Negro', falda:'Falda', corto:'Corto'},
 extra:{nada:'Nada', gafas:'Gafas', gorro:'Gorro', cascos:'Cascos', mochila:'Mochila', flor:'Flor', gorra:'Gorra azul', sombrero:'Sombrero', capa:'Capa', sol:'Gafas de sol'}},
 // Gramática: [título, explicación]
 gramatica:{
+1:['Ik ben, jij bent','El verbo «zijn» es <b>ser</b> y también <b>estar</b>:<br><b lang="nl">ik ben</b>: yo soy, yo estoy<br><b lang="nl">jij bent</b>: tú eres, tú estás<br><b lang="nl">hij is, zij is</b>: él es, ella es<br><b lang="nl">wij zijn, zij zijn</b>: nosotros somos, ellos son<br>A diferencia del español, hay que decir siempre quién: «soy Kees» es <b lang="nl">ik ben Kees</b>.'],
 2:['Mi, tu y los plurales','«Mijn» es mi y «jouw» es tu; no cambian nunca. Para el plural se añade casi siempre <b>-en</b> (boek, boeken) y a veces <b>-s</b> (tafel, tafels). En plural el artículo es siempre <b>de</b>: het boek, de boeken.'],
 3:['Niet y geen','«Geen» niega cosas sin artículo o con «een»: ik wil <b>geen</b> soep. «Niet» niega lo demás: ik drink <b>niet</b>, het is <b>niet</b> duur. Para preguntar, el verbo va delante: <b>Wil je</b> koffie?'],
 4:['El verbo va segundo y la hora','En una frase normal el verbo ocupa siempre el segundo sitio: <b>Vandaag ga</b> ik naar Utrecht. Y ojo con la hora: «half drie» no son las tres y media, son <b>las dos y media</b>, media hora antes de las tres.'],

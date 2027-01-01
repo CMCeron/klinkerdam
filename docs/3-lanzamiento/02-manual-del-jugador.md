@@ -46,7 +46,7 @@ Los vecinos hablan en neerlandés y la traducción sale debajo. Pulsa **Escuchar
 
 ## Ayudar a los vecinos
 
-Del capítulo 2 al 6, cada uno tiene sus propios encargos: servir en un café, repartir cajas, rellenar formularios…
+Del capítulo 2 al 7, cada uno tiene sus propios encargos: servir en un café, repartir cajas, rellenar formularios…
 
 - **Escucha primero.** La traducción deja en blanco lo que tienes que entender.
 - **Para llevar algo,** acércate y pulsa el botón amarillo. Lo verás sobre tu cabeza. Púlsalo otra vez donde haya que dejarlo.

@@ -27,10 +27,13 @@ const R=await p.evaluate(src=>{const out=new Map();// propia: clave aparte para 
  for(const k in ENCARGO.precios)linea(ENCARGO.precios[k],'mo','c3');for(const k of['regateo','caro','pequeno','bien'])linea(ENCARGO[k],'mo','c3');ESCENARIOS.forEach(x=>linea(x.d,'lotte','c3'));for(const k in PRENDAS)linea(PRENDAS[k],'lotte','c3');linea(ASI,'lotte','c3');
  add('Bedien de gasten','tolk','c3');for(const c in CH)for(const x of CH[c].steps)if(x.t=='dish'&&x.d)add(`Breng de ${REC[x.r].n} naar ${N[x.n].n}`,'tolk','c'+c);
  // Lo que se lleva, se señala, se escribe y se canta en cada capítulo
- for(const c in CH)for(const x of CH[c].steps){const C='c'+c;if(x.t=='lleva'){const E=LLEVA[x.k];add(E.nl,'tolk',C);linea(E.no,x.n,C);linea(E.si,x.n,C);E.cosas.forEach(y=>linea(y.d,x.n,C))}if(PISTAS[x.t])PISTAS[x.t].forEach(y=>linea(y.d,y.q,C));if(x.tras)x.tras.forEach(l=>linea(l,x.n,C))}
+ for(const[c,pasos_]of[...Object.entries(CH).map(([c,h])=>[c,h.steps]),...Object.values(CH7).map(h=>[7,h.steps])])for(const x of pasos_){const C='c'+c;if(x.t=='lleva'){const E=LLEVA[x.k];add(E.nl,'tolk',C);linea(E.no,x.n,C);linea(E.si,x.n,C);E.cosas.forEach(y=>linea(y.d,x.n,C))}if(PISTAS[x.t])PISTAS[x.t].forEach(y=>linea(y.d,y.q,C));if(x.tras)x.tras.forEach(l=>linea(l,x.n,C))}
  
- FORMULARIOS.forEach(F=>F.d.forEach(l=>linea(l,F.q,'c5')));for(const k in PAPELES)linea(PAPELES[k],'wit','c5');
- CANCION.flat().forEach(l=>linea([sinCorchetes(l[0])],'bram','c6'));AYER.gente.forEach(x=>linea(x.d,x.q,'c6'));linea(AYER.mal,'sofie','c6');linea(AYER.bien,'sofie','c6');
+ const capDePaso=k=>Object.keys(CH).find(c=>CH[c].steps.some(x=>x.t==k))||7;
+ for(const k in FORMULARIOS){const P=FORMULARIOS[k],C='c'+capDePaso(k);P.hojas.forEach(F=>F.d.forEach(l=>linea(l,F.q,C)));linea(P.bien,P.quien,C);linea(P.mal,P.quien,C)}
+ for(const k in CANCIONES)CANCIONES[k].versos.flat().forEach(l=>linea([sinCorchetes(l[0])],CANCIONES[k].quien,'c'+capDePaso(k)));
+ for(const k in CONTESTA)CONTESTA[k].forEach(x=>{linea(x.d,x.q,'c7');for(const v of['f','m'])add(x.o[x.r][0],v,'c7')});for(const k in PAGOS)linea(PAGOS[k].d,PAGOS[k].q,'c7');
+ AYER.gente.forEach(x=>linea(x.d,x.q,'c6'));linea(AYER.mal,'sofie','c6');linea(AYER.bien,'sofie','c6');
  const pasos=(P,c)=>P.forEach(p=>{for(const q of['d','early','after','luego'])(p[q]||[]).forEach(l=>linea(l,p.n,c));if(p.l)p.l.forEach(l=>add(l[1],p.end?p.end[0]:'tolk',c));if(p.end){const e=typeof p.end[0]=='string'&&N[p.end[0]]?p.end.slice(1):[p.end];e.forEach(l=>linea(l,N[p.end[0]]?p.end[0]:'kees',c))}});
  for(const c in CH)pasos(CH[c].steps,'c'+c);for(const f in CH7)pasos(CH7[f].steps,'c7');FINAL.forEach(l=>linea(l,'willem','c7'));
  for(const k in GR)GR[k][2].forEach(f=>add(f[0],'tolk','c'+parseInt(k)));
