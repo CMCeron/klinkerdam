@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<title>Klinkerdam</title>
+<meta name="claude:search" content="Juego de rol en pixel art para aprender holandés desde cero, en español. Creas tu personaje, recorres cuatro pueblos holandeses, traduces lo que ves con un aparato llamado De Tolk, hablas con los vecinos, cocinas, compras y ganas combates acertando preguntas. Siete capítulos, retos y tres finales. RPG de vocabulario, language game, Dutch for beginners.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;800&family=Pixelify+Sans:wght@500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<canvas id="world" aria-label="El mapa del juego. Muévete con las flechas, pulsa espacio para hablar o entrar y T para traducir."></canvas>
+<div id="hud" hidden>
+  <button id="goal"><b id="goalNl" lang="nl"></b><span id="goalEs"></span></button>
+  <div id="tools">
+    <button id="monBtn" aria-label="Monedas y mochila"><canvas id="monIco"></canvas><span id="mon">0</span></button>
+    <button id="menuBtn">Menú</button>
+  </div>
+</div>
+<button id="act" hidden>Hablar</button>
+<button id="tolkBtn" hidden><canvas id="tolkIco"></canvas><span id="tolkTx">Traducir</span></button>
+<div id="stick" hidden><i></i></div>
+<button id="salta" hidden>Saltar</button>
+<section id="title">
+  <h1 lang="nl">Klinkerdam</h1>
+  <p>Alguien ha robado las palabras del pueblo. Recupéralas y aprende holandés desde cero.</p>
+  <button id="start" class="main">Jugar</button>
+  <button id="nueva" hidden>Partida nueva</button>
+  <small>Toca un sitio para caminar hasta allí, o arrastra el dedo.</small>
+</section>
+<section id="arena" hidden></section>
+<section id="sheet" hidden><div id="sheetIn"></div></section>
+<canvas id="busto" width="72" height="78" hidden aria-hidden="true"></canvas>
+<section id="talk" class="panel" hidden aria-live="polite"></section>
+<div id="toast" role="status"></div>
+<script src="datos.js"></script>
+<script src="datos2.js"></script>
+<script src="dibujos.js"></script>
+<script src="dibujos2.js"></script>
+<script src="rivales.js"></script>
+<script src="escala.js"></script>
+<script src="muebles.js"></script>
+<script src="objetos.js"></script>
+<script src="datos3.js"></script>
+<script src="mundo.js"></script>
+<script src="preguntas.js"></script>
+<script src="retratos.js"></script>
+<script src="ambiente.js"></script>
+<script src="combate.js"></script>
+<script src="extras.js"></script>
+<script src="juego.js"></script>
+</body></html>
