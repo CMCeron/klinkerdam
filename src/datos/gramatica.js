@@ -1,6 +1,7 @@
 // Gramática: frases para ordenar de cada capítulo. El título y la explicación están en src/textos/<idioma>/mundo.js.
 // GR: capítulo: [título, explicación, [[frase, traducción]]]
 const GR={
+1:['Ik ben Kees','Jij bent nieuw hier','De hond is lief','Zij is de juf','Wij zijn vrienden'],
 2:['Dit is mijn familie','Ik heb twee boeken','Is dit jouw stoel?','Wij hebben een grote tafel'],
 3:['Ik wil geen koffie','De jas is niet duur','Hoeveel kost de broek?','Wil je thee of sap?'],
 4:['Vandaag ga ik naar Utrecht','Morgen neem ik de trein','Het is half drie','Het hotel is naast het museum'],
@@ -9,4 +10,6 @@ const GR={
 '7vivir':['Ik wil deze woning huren','Morgen verhuizen wij','Kun je de verwarming repareren?'],
 '7trabajar':['Ik heb een vraag','Vandaag begin ik om negen uur','Wij moeten het project afmaken'],
 '7colegas':['Zullen we morgen afspreken?','Gisteravond hebben wij gedanst','Wil je nog even blijven?']};
+// En el capítulo 1 no se ordena la frase: se elige la forma de «zijn»
+const FORMAS=['ben','bent','is','zijn'];
 for(const k in GR)GR[k]=[...TXT.gramatica[k],GR[k].map(f=>[f,dic(f)])];

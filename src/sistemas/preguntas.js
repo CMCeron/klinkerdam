@@ -12,6 +12,8 @@ function pregunta(i,tipo,pool){const w=W[i],otras=shuf((pool||conocidas()).filte
   // ordenar letras
   return{...q,tipo:'letras',cab:`<div class="top">${I[i]?`<canvas class="pic" data-ic="${i}"></canvas>`:''}<p class="ask">${TXT.preguntas.escribe(esc(w[2]))}${w[0]?`<br><span class="${w[0]}">${w[0]}</span> …`:''}</p></div>`,orden:[...w[1]],junta:''}}
 const preFrase=([f,es])=>({tipo:'frase',cab:`<p class="ask">${TXT.preguntas.ordena}</p><p class="es">${esc(es)}</p>`,orden:limpia(f).split(' '),junta:' ',di:f,sol:`<b lang="nl">${esc(f)}</b>`});
+// Elegir la forma de «zijn» que falta
+const preVerbo=([f,es])=>{const bien=f.split(' ').find(w=>FORMAS.includes(w));return{tipo:'verbo',bien,cab:`<p class="ask">${TXT.preguntas.queForma}</p><p class="nl med" lang="nl">${esc(f.replace(` ${bien} `,' ___ '))}</p><p class="es">${esc(es)}</p>`,op:FORMAS.map(w=>[w,`<span lang="nl">${w}</span>`]),di:f,sol:`<b lang="nl">${esc(f)}</b>`}};
 // La solución como final de frase: con punto, salvo si ya trae su signo
 const solucion=q=>/[.?!]<\/b>$/.test(q.sol)?q.sol:q.sol+'.';
 // Pinta la pregunta en el y avisa con cb(acierto, milisegundos). La ayuda (hint) quita dos respuestas malas.
@@ -36,7 +38,7 @@ function repaso(n=8){prueba(mezcla(shuf(masOlvidadas(conocidas(),n))),()=>{good(
 // Lección: tarjetas de palabras sin dibujo y una prueba corta, con REPASO palabras de capítulos anteriores mezcladas
 const REPASO=2;
 // solo: nada más que las tarjetas y el repaso, sin examen de las nuevas
-function leccion(L,done,titulo,solo){let n=0;const ver=()=>{if(n>=L.length)return prueba(shuf([...shuf(solo?[]:L).map((i,k)=>pregunta(i,k%2?'signif':'texto',L.length>3?L:null)),...mezcla(masOlvidadas(deAntes(),REPASO))]),done,{titulo,repasa:1});const i=L[n],w=W[i];if(!st.known[i]){st.known[i]={s:0,t:Date.now()};beep(659,880)}
+function leccion(L,done,titulo,solo){let n=0;const ver=()=>{if(n>=L.length)return prueba(shuf([...shuf(solo?[]:L).map((i,k)=>pregunta(i,k%2?'signif':'texto',L.length>3?L:null)),...mezcla(paraLeccion(L))]),done,{titulo,repasa:1});const i=L[n],w=W[i];if(!st.known[i]){st.known[i]={s:0,t:Date.now()};beep(659,880)}
   panel(`<p class="who">${TXT.preguntas.palabraDe(titulo,n+1,L.length)}</p><div class="bar"><i style="width:${n/L.length*100}%"></i></div><p class="nl gr" lang="nl">${art(i)}</p><p class="es">${esc(w[2])}</p><p class="pron">${TXT.comun.suena(esc(w[3]))}</p><div class="ex"><b lang="nl">${esc(w[4])}</b>${esc(w[5])}</div><div class="row">${n?`<button id="atr">${TXT.comun.anterior}</button>`:''}<button id="hear">${TXT.comun.escuchar}</button><button class="go" id="ok">${TXT.comun.siguiente}</button></div>`);
   say(full(i));$('hear').onclick=()=>{say(full(i)+'. '+w[4],1)};$('ok').onclick=()=>{n++;ver()};if(n)$('atr').onclick=()=>{n--;ver()};guarda()};ver()}
-function gramatica(k,done){const[t,e,F_]=GR[k];st.gr=st.gr||{};st.gr[k]=1;panel(`<p class="who">${TXT.preguntas.truco}</p><p class="nl">${t}</p><p class="es">${e}</p><div class="row"><button class="go" id="ok">${TXT.preguntas.practicar}</button></div>`);$('ok').onclick=()=>prueba(F_.map(preFrase),done,{titulo:t})}
+function gramatica(k,done){const[t,e,F_]=GR[k];st.gr=st.gr||{};st.gr[k]=1;panel(`<p class="who">${TXT.preguntas.truco}</p><p class="nl">${t}</p><p class="es">${e}</p><div class="row"><button class="go" id="ok">${TXT.preguntas.practicar}</button></div>`);$('ok').onclick=()=>prueba(F_.map(k==1?preVerbo:preFrase),done,{titulo:t})}

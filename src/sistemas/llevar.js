@@ -61,4 +61,4 @@ function objetivoEncargo(p){
   if(E.modo=='coloca')return f||[E.nl,TXT.llevar.faltan(E.cosas.length-V.h.length)];
   return E.modo=='trae'&&V.c!=null?[E.nl,TXT.llevar.llevas(W[V.c][2],N[p.n].n)]:f}
 // Encima del mapa: lo que llevas, sobre tu cabeza
-function pintaEncargo(){const E=encargoDe();if(!E||st.lleva.c==null)return;const s=dibujoCarga(E.modo=='trae'?st.lleva.c:E.modo=='reparte'?'caja':E.cosas[st.lleva.c].w);dr(s,Math.round(me.x-s.width/2),me.y-33-s.height)}
+function pintaEncargo(){const E=encargoDe();if(!E||st.lleva.c==null)return;const s=dibujoCarga(E.modo=='trae'?st.lleva.c:E.modo=='reparte'?E.carga||'caja':E.cosas[st.lleva.c].w);dr(s,Math.round(me.x-s.width/2),me.y-33-s.height)}

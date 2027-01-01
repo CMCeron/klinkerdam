@@ -63,7 +63,7 @@ Un vecino pide algo, por ejemplo «Waar is de kat?», y lo señalas en el mapa. 
 
 Solo la del capítulo 4 va contra el reloj: 75 segundos para llegar al tren. Si se acaban no se pierde nada; cambia lo que te dicen.
 
-### Juegos de los capítulos 2 a 6
+### Juegos de los capítulos 2 a 7
 
 Las palabras se enseñan con fichas y se practican haciendo algo con ellas, en vez de con un examen. Todo se entiende escuchando: la traducción deja en blanco justo lo que hay que descubrir.
 
@@ -74,6 +74,9 @@ Las palabras se enseñan con fichas y se practican haciendo algo con ellas, en v
 | 4 | Llegar a tiempo | Repartir cajas con indicaciones, poner maletas en su tren según la hora y correr al andén |
 | 5 | Papeleo | Rellenar formularios, atender a quien le duele algo y apuntar citas en la agenda |
 | 6 | Fiesta de la playa | Traer lo que hace falta según el tiempo, completar una canción y averiguar qué hizo ayer cada uno |
+| 7, vivir | Mudanza | Repartir las cajas, rellenar el contrato de oído, arreglar el piso y pagar la fianza |
+| 7, trabajar | Primer día | Montar el escritorio, contestar mensajes, repartir papeles e invitar a tarta |
+| 7, colegas | La fiesta | Buscar lo que falta, decidir quién se queda, cantar en el karaoke y pagar una ronda |
 
 Fallar nunca corta el juego: te lo dicen y repites. Cada acierto cuenta como repaso de esa palabra.
 
@@ -112,7 +115,7 @@ Si fallas, pierdes un corazón y ves la respuesta correcta. El rival no tiene tu
 | Paraguas | Para el siguiente golpe del rival |
 | Pista | Quita dos respuestas malas en el siguiente golpe rápido |
 
-**Ganar:** +12 monedas contra un rival importante, +5 contra uno pequeño. **Perder:** −10 o −3, sin bajar de cero, y puedes repetir. Las palabras nunca se pierden.
+**Ganar:** +10 monedas contra un rival importante, +5 contra uno pequeño. **Perder:** −10 o −3, sin bajar de cero, y puedes repetir. Las palabras nunca se pierden.
 
 Al ganar, el rival recupera su nombre y se calma: no se hace daño a nadie. El combate final exige además elegir la frase «Welkom!».
 
@@ -138,7 +141,7 @@ Los pequeños reaparecen 90 segundos después de vencerlos. Los importantes pert
 
 | Cap. | Título | Lugar | Gramática | Palabras comunes |
 | --- | --- | --- | --- | --- |
-| 1 | El pueblo | Klinkerdam | Saludos, números del 1 al 10 | 24 |
+| 1 | El pueblo | Klinkerdam | Saludos, números del 1 al 10, *ik ben* y *jij bent* | 24 |
 | 2 | La casa | Casa de Els | Plurales, *mijn* y *jouw* | 38 |
 | 3 | Comer y comprar | Winkelbeek | *Niet* y *geen* | 41 |
 | 4 | Moverse | Spoordrecht | Verbo en segundo lugar y la hora | 38 |
@@ -156,7 +159,7 @@ Una sola moneda, sin dinero real.
 
 | Entrada | Monedas |
 | --- | --- |
-| Rival importante / pequeño | +12 / +5 |
+| Rival importante / pequeño | +10 / +5 |
 | Plato entregado a quien lo pidió | +10 |
 | Reto del día | +10 |
 | Prueba de un vecino, reto o misión del mercado | +5 |
@@ -175,10 +178,11 @@ Una sola moneda, sin dinero real.
 | Gorra, gafas de sol, sombrero, capa | 6, 8, 9 y 14 |
 | Cometa para casa | 10 |
 | Bicicleta, y cada color | 20, y 5 |
+| Fianza, tarta o ronda del capítulo 7 | 50 (si no te llega, se sigue sin pagar) |
 
 Comprar también enseña: el precio se oye en neerlandés y hay que pagar la cantidad correcta. En las seis tiendas se pide cada cosa con su frase y se paga moneda a moneda, mientras se oye la cuenta.
 
-**Equilibrio observado:** tres partidas automáticas, con entre un 70 % y un 100 % de aciertos, acabaron con 179 a 185 monedas después de comprar lo que pide la historia en los capítulos 3, 4 y 6. Antes eran 265. Comprar todo lo que se vende una sola vez cuesta 146. Falta confirmarlo con jugadores.
+**Equilibrio observado:** tres partidas automáticas, con un 85 % de aciertos, acabaron con 125 a 130 monedas después de comprar lo que pide la historia y de pagar el final. Antes eran unas 185. Comprar todo lo que se vende una sola vez cuesta 146. Falta confirmarlo con jugadores.
 
 ## Cocina
 
@@ -242,7 +246,7 @@ Título · creación del personaje · mapa con objetivo arriba y botones abajo �
 - **Tipos de pregunta:** del dibujo a la palabra, de la palabra al dibujo, significado, *de* o *het*, escuchar y elegir, ordenar letras y ordenar frases.
 - **Nivel por palabra:** de 0 a 5. Sube con cada acierto y baja con cada fallo.
 - **Olvido:** una palabra está a punto de olvidarse cuando pasan más de 0,7 × 2^nivel días sin verla. Con nivel 0 son unas 17 horas; con nivel 5, unos 22 días. El repaso empieza por esas.
-- **Repaso entre capítulos:** del 2 al 7, cada lección añade dos preguntas de capítulos anteriores, marcadas como «Repaso». En los jefes del 2 al 6, hasta la mitad de las palabras son de antes. Siempre salen primero las que más falta hace repasar.
+- **Repaso entre capítulos:** del 2 al 7, cada lección añade dos preguntas de capítulos anteriores, marcadas como «Repaso». En los jefes del 2 al 6, hasta la mitad de las palabras son de antes. Siempre salen primero las que aún no se han usado y las que más falta hace repasar. El capítulo 7 recoge todas las que queden sin usar: las 258 palabras de una partida se practican al menos una vez.
 - En las pruebas de los vecinos, las preguntas falladas vuelven al final hasta acertarlas.
 
 La lista completa está en el [anexo de vocabulario](../2-produccion/anexo-vocabulario.md).

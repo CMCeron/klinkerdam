@@ -79,6 +79,8 @@ no:{foto:'No es esa persona.',mesa:'Esa no es la que ha pedido.',trenes:'Ese no 
 pista:(nl,es)=>`Pista: <b lang="nl">${nl}</b> es ${es}.`,ayudaMano:'Ahora toca dónde le duele.',antesMano:'Primero coge algo de la bandeja.',noMano:'El sitio es ese, pero ha pedido otra cosa.'},
 papeleo:{ayuda:'Escucha todo lo que dice, toca una casilla y elige el dato.',repasa:'Repasa las casillas en rojo.',entregar:'Entregar',mas:(n,total)=>`¿Qué más? (${n} de ${total})`},
 cancion:{estrofa:(n,total)=>`Estrofa ${n} de ${total}`,oir:n=>`Oír el verso ${n}`,ayuda:'Toca un verso para oírlo y pon las palabras que faltan, en orden.',cantar:'¡A cantar!',todos:'¡Todos a cantar!',no:'Hay una palabra que no encaja. Escucha el verso otra vez.',pista:(nl,es)=>`Pista: aquí va <b lang="nl">${nl}</b>, ${es}.`},
+contestar:{correo:'¿Qué contestas?',gasten:'¿Qué le dices?',no:'No encaja con lo que ha dicho.',es:(nl,es)=>`<b lang="nl">${nl}</b> ${es}`},
+pagar:{puesto:n=>`Pones: ${n}`,moneda:n=>n==1?'Añadir 1 moneda':`Añadir ${n} monedas`,ayuda:n=>`Escucha cuánto es y pon esa cantidad. Te quedan ${n}.`,pagar:'Pagar',poco:'Eso es poco.',mucho:'Eso es demasiado.',pista:(nl,n)=>`<b lang="nl">${nl}</b> es ${n}.`},
 ayer:{pregunta:quien=>`¿Qué hizo ${quien} ayer?`,cartas:{gitaar:'Tocar la guitarra',kassa:'Trabajar en la tienda',vlieger:'Comprar una cometa',ijs:'Comer un helado',taart:'Comerse la tarta'}},
 mercado:{
 misiones:{carteles:'Los carteles cambiados',puesto:'Atiende el puesto',cuenta:'La cuenta',ganso:'El ganso del mercado'},
@@ -128,6 +130,7 @@ cerrados:'Los retos se abren al terminar el capítulo 1.',hechoHoy:'Ya lo has he
 aciertos:n=>`${n} aciertos`,racha:n=>`Racha: ${n}`,rachaDe:n=>`Racha de ${n}`,es:nl=>`Es <b lang="nl">${nl}</b>.`,era:'Era:',aLaPrimera:(n,total)=>`${n} de ${total} a la primera`,frase:(n,total)=>`Frase ${n} de ${total}`,
 intentos:n=>n+(n==1?' intento':' intentos'),carta:n=>`Carta ${n}`,resuelto:n=>`Resuelto en ${n} intentos`,superado:'¡Reto del día superado!'},
 preguntas:{
+queForma:'¿Qué palabra falta?',
 comoSeDice:es=>`¿Cómo se dice «${es}»?`,queEs:nl=>`¿Qué es ${nl}?`,queSignifica:nl=>`¿Qué significa ${nl}?`,escucha:'Escucha y elige.',otraVez:'Escuchar otra vez',deOHet:(de,het)=>`¿${de} o ${het}?`,
 escribe:es=>`Escribe «${es}»`,ordena:'Ordena la frase:',borrar:'Borrar',comprobar:'Comprobar',casi:'Casi. Es',repaso:'Repaso',repasoHecho:'¡Repaso terminado!',palabraDe:(tema,n,total)=>`${tema}: palabra ${n} de ${total}`,truco:'Un truco',practicar:'Practicar'},
 personaje:{comoEres:'¿Cómo eres?',chica:'Chica',chico:'Chico',nombre:'Tu nombre',escribelo:'Escríbelo aquí',piel:'Piel',peinado:'Peinado',color:'Color del pelo',abrigo:'Abrigo',abajo:'Abajo',extra:'Accesorio',azar:'Al azar'},

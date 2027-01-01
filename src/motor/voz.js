@@ -9,8 +9,10 @@ const hayVoz=()=>!!st.op.voz&&(!!CLIP.hallo||!!nlv);let warned=0,turnoV=0,suena=
 const nk=t=>t.toLowerCase().replace(/[^a-zà-ÿ0-9 ]/g,'').replace(/ +/g,' ').trim();
 // quien: clave del vecino que habla, si tiene grabada esa frase con su voz (las tiendas)
 const clip=(t,quien)=>CLIP[quien+'|'+nk(t)]||CLIP[(st.look.g=='chica'?'f|':'m|')+nk(t)]||CLIP[nk(t)];
+// El nombre de quien juega no está grabado: si la frase acaba con él, se dice lo de antes
+const sinNombre=t=>{const f=t.replace(/[.!?]$/,''),n=' '+genNl('{n}');return f.endsWith(n)?f.slice(0,-n.length):t};
 // Una frase que no está grabada entera se dice por partes
-const partes=t=>{if(clip(t))return[t];const L=t.match(/[^.!?…]+[.!?…]+|[^.!?…]+$/g)?.map(x=>x.trim()).filter(Boolean)||[];if(L.length>1)return L.flatMap(partes);const m=t.match(/^(Dat is|Ik ben) (.+)$/);return m&&clip(m[1])&&(clip(m[2])||m[1]=='Ik ben')?[m[1],...(clip(m[2])?[m[2]]:[])]:[t]};
+const partes=t=>{if(clip(t))return[t];const corta=sinNombre(t);if(corta!=t&&clip(corta))return[corta];const L=t.match(/[^.!?…]+[.!?…]+|[^.!?…]+$/g)?.map(x=>x.trim()).filter(Boolean)||[];if(L.length>1)return L.flatMap(partes);const m=t.match(/^(Dat is|Ik ben) (.+)$/);return m&&clip(m[1])&&(clip(m[2])||m[1]=='Ik ben')?[m[1],...(clip(m[2])?[m[2]]:[])]:[t]};
 const calla=()=>{turnoV++;try{suena?.stop()}catch{}suena=null;try{syn?.cancel()}catch{}};
 async function say(t,force,quien){if(!st.op.voz&&!force)return;calla();const yo_=turnoV;try{audio()}catch{}
   if(!clip(t)&&(force||!CLIP.hallo)){const c=cargaVoz('comun');await c;if(!clip(t))await Promise.all([1,2,3,4,5,6,7].filter(n=>n<=st.ch).map(n=>cargaVoz('c'+n)))}

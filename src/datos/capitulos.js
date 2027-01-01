@@ -9,7 +9,7 @@ estas=(n,en,w)=>({t:'words',n,en,w,z:String(W[w[0]][6]),k:w.length}),fichas=(n,z
 // lleva: encargo en el mapa (datos/encargos.js); juega: un juego de JUEGOS, en un panel
 compra=(n,ids,d,after,luego)=>({t:'compra',n,ids,d,after,luego}),lleva=(n,k,d,after)=>({t:'lleva',n,k,d,after}),juega=(t,n,d,after)=>({t,n,d,after}),fin={t:'end'};
 const CH={
-1:{steps:[hab('truus',...D.hola),pal(0,6,'truus'),hab('truus',...D.gracias),{t:'find',l:pide(FIND1),end:['truus',T('Heel goed! Ga nu maar naar Kees, bij de brug.')]},{t:'quiz',n:'kees',z:[0],k:8,need:0,d:[...D.puente,...D.prueba],early:[...D.puente,...D.faltan],after:D.cruza},hab('noor',...D.mercado),pal(1,8,'noor'),hab('noor',...D.pedir),{t:'find',l:pide(FIND2),end:['noor',T('Bedankt! Hier, brood en kaas voor jou.'),T('Ga je even bij Kees langs? Hij heeft honger.')],da:['brood','kaas']},{t:'dish',n:'kees',r:'tosti',end:T('Heerlijk! Ga nu maar naar juf Anna, bij de school.')},{t:'quiz',n:'anna',z:[0,1],k:12,need:1,d:D.escuela,early:[T('Hoi! Je mist nog een paar woorden aan deze kant. Kom je straks terug?')],after:[T('Geslaagd! Hier is je diploma… Hé!')]},jefe('anna','meeuw',[T('O nee, die meeuw heeft je diploma!'),T('Kom op, je kunt het!')],[0,1]),fin]},
+1:{steps:[hab('truus',...D.hola),pal(0,6,'truus'),hab('truus',...D.gracias),{t:'find',l:pide(FIND1),end:['truus',T('Heel goed! Ga nu maar naar Kees, bij de brug.')]},gra('kees',1,...D.kees),{t:'quiz',n:'kees',z:[0],k:8,need:0,d:[...D.puente,...D.prueba],early:[...D.puente,...D.faltan],after:D.cruza},hab('noor',...D.mercado),pal(1,8,'noor'),hab('noor',...D.pedir),{t:'find',l:pide(FIND2),end:['noor',T('Bedankt! Hier, brood en kaas voor jou.'),T('Ga je even bij Kees langs? Hij heeft honger.')],da:['brood','kaas']},{t:'dish',n:'kees',r:'tosti',end:T('Heerlijk! Ga nu maar naar juf Anna, bij de school.')},{t:'quiz',n:'anna',z:[0,1],k:12,need:1,d:D.escuela,early:[T('Hoi! Je mist nog een paar woorden aan deze kant. Kom je straks terug?')],after:[T('Geslaagd! Hier is je diploma… Hé!')]},jefe('anna','meeuw',[T('O nee, die meeuw heeft je diploma!'),T('Kom op, je kunt het!')],[0,1]),fin]},
 2:{steps:[
  hab('els',T('Hoi, kom binnen! Ik ben Els, de dochter van Truus.'),Q('Wat een mooi huis!','Wat een klein huis!'),T('Dank je! Kijk maar rond. Doe of je thuis bent.'),T('Vanavond komt de hele familie eten. Blijf je ook?')),pal('2',8,'els'),
  fichas('els','2a',T('Kijk, een foto van mijn familie. Zal ik ze even voorstellen?')),
@@ -63,12 +63,33 @@ const CH={
  gra('bram',6,T('Wat heb je gisteren gedaan?')),pal('6',14,'sofie'),foco,fichas('bram','6c',T('Ik heb de hele dag gitaar gespeeld. En jij?')),
  juega('ayer','sofie',[T('Hé, de taart is weg! Wat heeft iedereen gisteren gedaan?')],[T('Kijk, sporen in het zand! Het was geen mens…')]),
  jefe('sofie','krab',[T('Au, mijn teen! Wat een enorme krab!')],['6','6a','6b','6c']),fin]}};
-const fin7=(n,d1,d2,f,F,d3)=>[hab(n,...d1),pal('7'+f,8,n),lee(n,'7'+f+'t',d2),bus(...F),gra(n,'7'+f,d3),jefe(n,'dief',[T('Kijk, daar! Dat is de woordendief!'),T('Jij kunt hem stoppen. Jij kent alle woorden!')],null),fin];
+// Capítulo 7: los tres enfoques tienen los mismos pasos en el mismo orden, para que MUDANZA valga para todos.
+// juegos: [encargo, juego con las palabras nuevas, segundo encargo o juego, pago]
+const fin7=(n,f,saluda,lleva_,repasa,juego,otro,pago,truco)=>[hab(n,...saluda),pal('7'+f,8,n),lleva_,fichas(n,'7'+f+'t',repasa),juego,otro,pago,gra(n,'7'+f,truco),jefe(n,'dief',[T('Kijk, daar! Dat is de woordendief!'),T('Jij kunt hem stoppen. Jij kent alle woorden!')],null),fin],
+paga_=(n,k,d,after,luego)=>({t:'paga',n,k,d:[d],after:[after],luego:[luego]});
 const CH7={
-vivir:{steps:fin7('ria',[T('Gefeliciteerd met je nieuwe woning! Ik ben Ria, de huurbaas.'),Q('Dank je! Hoeveel is de huur?','Dank je! Hoeveel is de buurman?'),T('Dat staat in het contract. Pak eerst je dozen maar uit!')],T('Hier is het contract. Lees het rustig door.'),'vivir',[['hamer','Ik wil een lamp ophangen. Heb je een hamer?'],['bezem','Wat een rommel! Waar staat de bezem?'],['verwarming','Koud, hè? Zet de verwarming maar aan.'],['brievenbus','Er is post voor je! Kijk maar in de brievenbus.']],T('Het begint al op een echt thuis te lijken!'))},
-trabajar:{steps:fin7('karin',[T('Goedemorgen! Jij bent vast de nieuwe collega. Ik ben Karin.'),Q('Ja, dat klopt! Ik ben {n}.','Nee, ik ben de printer.'),T('Welkom! Loop even rond, dan leer je het kantoor kennen.')],T('Over vijf minuten hebben we een vergadering. Kom je ook?'),'trabajar',[['koffiemachine','Eerst koffie! Waar is de koffiemachine?'],['whiteboard','Goed idee! Schrijf het maar op het whiteboard.'],['prullenbak','Dit is oud. Gooi maar in de prullenbak.'],['map','Je contract zit in die map.']],T('Je doet het hartstikke goed!'))},
-colegas:{steps:fin7('jip',[T('Hé, daar ben je! Kom binnen! Ik ben Jip.'),Q('Hoi! Wat een tof feest!','Hoi! Wat een saai feest!'),T('Leuk, hè? Pak lekker wat te drinken!')],T('Ken je iedereen al? Kom, ik stel je voor!'),'colegas',[['microfoon','Karaoke! Wie heeft de microfoon?'],['pizza','Ik heb honger. Is er nog pizza?'],['speaker','Ik hoor niks! Zet de speaker eens harder.'],['camera','Even een foto! Waar is de camera?']],T('Je blijft toch nog wel even?'))}};
+vivir:{steps:fin7('ria','vivir',[T('Gefeliciteerd met je nieuwe woning! Ik ben Ria, de huurbaas.'),Q('Dank je! Hoeveel is de huur?','Dank je! Hoeveel is de buurman?'),T('Dat staat in het contract. Kijk eerst maar even rond!')],
+ lleva('ria','dozen',[T('Je dozen zijn er! Zullen we ze samen uitpakken?')],[T('Zo, alles staat op zijn plek!')]),
+ T('Hier is het contract. Lees het rustig door.'),
+ juega('contract','ria',[T('Ik vertel wat we afspreken, en jij schrijft het op.')],[T('Mooi, dan is het officieel. Welkom thuis!')]),
+ lleva('ria','klussen',[T('Er moet nog wat gebeuren in huis. Help je me klussen?')],[T('Kijk nou, het lijkt wel een ander huis!')]),
+ paga_('ria','borg',T('O ja, nog één ding…'),T('Dank je wel. Nu is het echt jouw huis!'),T('Heb je het niet? Betaal het later maar.')),
+ T('Het begint al op een echt thuis te lijken!'))},
+trabajar:{steps:fin7('karin','trabajar',[T('Goedemorgen! Jij bent vast de nieuwe collega. Ik ben Karin.'),Q('Ja, dat klopt! Ik ben {n}.','Nee, ik ben de printer.'),T('Welkom! Loop even rond, dan leer je het kantoor kennen.')],
+ lleva('karin','bureau',[T('Mijn bureau is verhuisd en nu doet niets het meer. Help je even?')],[T('Alles doet het weer. Jij bent goud waard!')]),
+ T('Over vijf minuten hebben we een vergadering. Kom je ook?'),
+ juega('correo','karin',[T('Er zijn vijf berichten voor ons. Wil jij antwoorden?')],[T('Snel en duidelijk. Zo zie ik het graag!')]),
+ lleva('karin','post',[T('Ik heb hier een stapel papieren. Breng jij ze rond?')],[T('Klaar? Dan heb je een pauze verdiend.')]),
+ paga_('karin','taart',T('Wie hier begint, trakteert op taart. Zo doen we dat!'),T('Heerlijk! Het hele team zegt dank je wel.'),T('Te weinig bij je? Dan betaal ik het wel.')),
+ T('Je doet het hartstikke goed!'))},
+colegas:{steps:fin7('jip','colegas',[T('Hé, daar ben je! Kom binnen! Ik ben Jip.'),Q('Hoi! Wat een tof feest!','Hoi! Wat een saai feest!'),T('Leuk, hè? Pak lekker wat te drinken!')],
+ lleva('jip','feestje',[T('Het is zo druk, ik kan niets meer vinden! Help je me zoeken?')],[T('Nu kan het feest echt beginnen!')]),
+ T('Ken je iedereen al? Kom, ik stel je voor!'),
+ juega('gasten','jip',[T('Het is al laat. Wie blijft er nog, en wie gaat weg?')],[T('Mooi, de gezelligste mensen zijn er nog!')]),
+ juega('karaoke','jip',[T('Karaoke! Bram begint, maar de tekst is half weg.')],[T('Wauw, het hele dorp zong mee!')]),
+ paga_('jip','rondje',T('Van zingen krijg je dorst. Trakteer jij?'),T('Proost! Op jou!'),T('Geen geld? Dan betaal ik dit rondje wel!')),
+ T('Je blijft toch nog wel even?'))}};
 // Título, de qué va y pista final de cada capítulo
 for(const[L,p]of[[CH,''],[CH7,'7']])for(const k in L)[L[k].name,L[k].sub,L[k].clue]=TXT.capitulos[p+k];
 // Versión de los pasos. Si cambian los de un capítulo, sube PLAN y di en MUDANZA a qué paso va cada uno de los antiguos: {versión: {capítulo: [paso nuevo de cada paso viejo]}}
-const PLAN=2,MUDANZA={2:{2:[0,1,2,3,5,6,7,8,9,12,13],3:[0,1,2,4,4,4,5,11,12,16,17],4:[0,1,2,3,5,7,8,9,10,12,13],5:[0,1,2,3,4,7,9,10,11,13,14],6:[0,1,2,3,5,7,8,9,10,12,13]}};
+const PLAN=3,MUDANZA={3:{1:[0,1,2,3,4,6,7,8,9,10,11,12,13],7:[0,1,3,4,7,8,9]},2:{2:[0,1,2,3,5,6,7,8,9,12,13],3:[0,1,2,4,4,4,5,11,12,16,17],4:[0,1,2,3,5,7,8,9,10,12,13],5:[0,1,2,3,4,7,9,10,11,13,14],6:[0,1,2,3,5,7,8,9,10,12,13]}};

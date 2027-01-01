@@ -42,7 +42,7 @@ function habla(k){if(NP.some(n=>n.npc==k&&n.cliente))return atiendeMesa(k);const
   if(buscando())return dialog(k,[T('Heb je het al gevonden?')],()=>{hud();toast(TXT.avisos.buscaLoPedido)});
   const r=Object.keys(REC).find(r=>REC[r].q==k&&st.rec[r]!=2&&recetaLista(r));if(r&&!pasos().some(x=>x.r==r))return encargo(r,()=>hud());
   menuVecino(k)}
-const recetaLista=r=>REC[r].cap==8?!!Object.keys(st.hecho7).length:st.ch>REC[r].cap||st.ch==REC[r].cap&&(r!='tosti'?st.step>=2:paso()?.t=='dish'||st.step>9);
+const recetaLista=r=>REC[r].cap==8?!!Object.keys(st.hecho7).length:st.ch>REC[r].cap||st.ch==REC[r].cap&&(r!='tosti'?st.step>=2:paso()?.t=='dish'||st.step>10);
 function mision(p,k){
   if(p.t=='talk')return dialog(k,p.d,()=>sig());
   if(p.t=='quiz'){if(faltan(p).length)return dialog(k,p.early);const L=p.z.length>1?[...shuf(zone(0)).slice(0,p.k-7),...shuf(zone(1)).slice(0,7)]:shuf(zone(p.z[0])).slice(0,p.k);return dialog(k,p.d,()=>prueba(mezcla(shuf(L)),()=>{pagar(5);beep(196,262,330,392,523);dialog(k,p.after,()=>sig())}))}
@@ -50,6 +50,7 @@ function mision(p,k){
   if(p.t=='sirve')return hablaSanne(p);
   if(p.t=='recado')return dialog(k,p.d,()=>comprasSanne(()=>{pagar(PAGA);sig()}));
   if(p.t=='compra')return!st.find&&puedeComprar(p).length?dialog(k,p.d,()=>atiende(k)):dialog(k,st.find?p.after:p.luego,()=>sig());
+  if(p.t=='paga')return st.mon<PAGOS[p.k].n?dialog(k,[...p.d,...p.luego],()=>sig()):dialog(k,p.d,()=>paga(p.k,()=>dialog(k,p.after,()=>sig())));
   if(p.t=='lleva')return hablaEncargo(p);
   if(p.t=='guisa')return dialog(k,p.d,()=>{guisa(p.r,()=>{st.rec[p.r]=2;dialog(k,p.after,()=>{pagar(PAGA);sig()})})});
   if(JUEGOS[p.t])return dialog(k,p.d,()=>JUEGOS[p.t](()=>dialog(k,p.after,()=>{pagar(PAGA);sig()})));

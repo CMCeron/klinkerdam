@@ -37,7 +37,7 @@ Los planos muestran todo a la vez. En la partida, las puertas, vecinos y rivales
 | 9 | Rival importante | Alta |
 | 10 | Letra, pista y mensaje del ladrón | Calma y suspense |
 
-El capítulo 1 cambia las lecciones por dos pruebas y la cocina. El 7 es más corto: seis actividades y el final.
+El capítulo 1 cambia las lecciones por dos pruebas y la cocina. El 7 es más corto: nueve actividades y el final.
 
 La duración por capítulo no se ha medido con personas.
 
