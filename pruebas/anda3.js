@@ -1,0 +1,3 @@
+// rutas largas por todos los mapas: ¿se llega siempre? y ¿se acaba en sitio válido?
+const s=require('./base.js');(async()=>{const{b,p}=await s();await p.click('#start');await p.click('#listo');await p.click('#salta');
+console.log(await p.evaluate(()=>{escena=null;noche=0;st.fase=null;st.tolk=1;st.foco='vivir';st.ch=6;let mal=0,n=0;for(const m of['klinkerdam','winkelbeek','spoordrecht','duinzand','cafe','micasa']){cierra();carga(m);for(let i=0;i<25;i++){const R=route(Math.random()*mW,Math.random()*mH);n++;for(const[x,y]of R)if(solid(x,y))mal++;if(R.length){me.x=R.at(-1)[0];me.y=R.at(-1)[1]}}}return n+' rutas, puntos dentro de un obstáculo: '+mal}),p.errs.length);await b.close()})()
