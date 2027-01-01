@@ -71,7 +71,7 @@ Falta un botón en Ajustes para elegirlo: se hará con el segundo idioma.
 
 1. Calcula el tiempo transcurrido, con un máximo de 50 ms para que una pausa no haga saltar al personaje.
 2. Mueve al jugador, las escenas, los vecinos y los rivales.
-3. Coloca la cámara.
+3. Coloca la cámara. Dentro de una casa, `plano()` elige antes el plano vertical o el apaisado según la pantalla; si cambia, se vuelve a la entrada.
 4. Dibuja el suelo ya preparado, los objetos ordenados por profundidad, el ambiente y los indicadores.
 
 La misión actual es `pasos()[st.step]`. Cada paso tiene un tipo (`talk`, `words`, `lesson`, `find`, `quiz`, `gram`, `focus`, `dish`, `boss`, `end`), y `sig()` pasa al siguiente y guarda.
