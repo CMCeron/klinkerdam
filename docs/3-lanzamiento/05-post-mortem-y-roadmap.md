@@ -2,7 +2,7 @@
 
 ## Post-mortem del desarrollo
 
-Balance a 1 de enero de 2027, **antes de publicar**. Se basa en lo que pasó de verdad; la opinión personal de CMCeron está por añadir.
+Balance a 1 de enero de 2027, **antes de publicar**. Se basa en lo que pasó de verdad.
 
 ### Lo que se hizo
 
@@ -27,11 +27,9 @@ En seis días, del 27 de diciembre al 1 de enero, el proyecto pasó de una captu
 | El mundo parecía quieto | El ambiente se dejó para el final | Incluir algo de vida desde la primera versión |
 | Aún no se sabe cómo va en un móvil real | Las pruebas son automáticas, en un servidor | Es lo primero que queda por hacer |
 
-### Pendiente de CMCeron
+### Después de publicar
 
-- Lo que más me gustó del proceso: [por rellenar]
-- Lo que haría distinto: [por rellenar]
-- Después de publicar: descargas, opiniones y fallos recibidos: [por rellenar]
+Sin datos todavía: no hay descargas ni opiniones de fuera.
 
 ## Hoja de ruta
 
@@ -42,7 +40,7 @@ Propuesta ordenada por prioridad. Sin fechas comprometidas.
 1. Jugar en un móvil real y arreglar lo que salga.
 2. Que una persona nativa revise textos y voz.
 3. Prueba con 5 a 10 personas.
-4. Elegir licencia y comprobar que el nombre está libre.
+4. Comprobar que el nombre está libre.
 5. Arreglar las dos pruebas pendientes (P-01 y P-02).
 
 ### 1.1: más cómodo

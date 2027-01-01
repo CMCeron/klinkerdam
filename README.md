@@ -44,6 +44,7 @@ style.css       Interfaz
 voz/            Voces grabadas, por capítulos
 pruebas/        Pruebas automáticas y grabación de voz
 CHANGELOG.md    Cambios de cada versión
+LICENSE         Licencia MIT
 docs/           Documentación
 ```
 
@@ -61,8 +62,8 @@ Completo y jugable. Falta probarlo en móviles reales y que una persona nativa r
 
 ## Autoría y licencias
 
-Idea y dirección de CMCeron. Desarrollado con Claude, la inteligencia artificial de Anthropic.
+Hecho por Clementina Maria Ceron Sanchez. Desarrollado con Claude, la inteligencia artificial de Anthropic.
 
-- **Código, dibujos y textos:** licencia por decidir. Mientras no haya una, todos los derechos reservados.
-- **Letras:** Nunito y Pixelify Sans, SIL Open Font License 1.1.
-- **Voces:** modelos de Piper `nl_NL-pim`, `nl_NL-ronnie` y `nl_BE-nathalie`, CC0.
+- **Código, dibujos, música y textos:** [licencia MIT](LICENSE). Se pueden usar, cambiar y compartir, también con fines comerciales, conservando el aviso de autoría.
+- **Letras:** Nunito y Pixelify Sans, SIL Open Font License 1.1. Se cargan desde Google Fonts y conservan su licencia.
+- **Voces:** modelos de Piper `nl_NL-pim`, `nl_NL-ronnie` y `nl_BE-nathalie`, CC0 (dominio público).

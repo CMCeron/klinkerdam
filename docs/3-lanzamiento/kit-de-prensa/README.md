@@ -7,14 +7,15 @@ Material para hablar del juego en redes, blogs o tiendas. El nombre es provision
 | | |
 | --- | --- |
 | **Nombre** | Klinkerdam |
-| **Autoría** | CMCeron. Desarrollado con Claude, la inteligencia artificial de Anthropic |
+| **Autoría** | Clementina Maria Ceron Sanchez. Desarrollado con Claude, la inteligencia artificial de Anthropic |
 | **Género** | Aventura educativa de pixel art |
 | **Plataforma** | Navegador, en móvil y ordenador |
 | **Idiomas** | Interfaz en español; enseña neerlandés |
-| **Fecha de lanzamiento** | [por rellenar] |
-| **Precio** | [por rellenar] |
-| **Web** | [por rellenar] |
-| **Contacto de prensa** | [por rellenar] |
+| **Fecha de lanzamiento** | Sin fecha prevista |
+| **Precio** | Gratis |
+| **Licencia** | [MIT](../../../LICENSE) |
+| **Web** | [Repositorio en GitHub](https://github.com/CMCeron/klinkerdam) |
+| **Contacto de prensa** | Ninguno. Para avisar de algo, los [issues del repositorio](https://github.com/CMCeron/klinkerdam/issues) |
 
 ## Descripción corta
 
@@ -67,6 +68,6 @@ Ver [nota-de-prensa.md](nota-de-prensa.md).
 
 ## Uso
 
-La licencia del juego está por decidir. Hasta entonces, este material se usa solo con permiso de CMCeron.
+Este material tiene la misma [licencia MIT](../../../LICENSE) que el juego: se puede usar libremente conservando el aviso de autoría.
 
 **Por favor, no reveles** quién es el ladrón ni el final.
