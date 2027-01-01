@@ -6,7 +6,8 @@ function encargo(r,fin){const R=REC[r],k=R.q,s=st.rec[r],ya=st.plat.findIndex(p=
   dialog(k,[T('En? Is het eten al klaar?')],()=>{hud();toast(TXT.cocina.cocinaEnCasa(R.es,R.ing.filter(i=>!st.ing[i]).map(i=>ING[i][2])))})}
 // Plato que te encargan con la receta: la apuntas, compras lo que falta, lo cocinas y lo llevas
 function encargoConReceta(p){const{r,n}=p,ya=st.plat.findIndex(a=>a[0]==r);
-  if(st.find&&ya>=0){st.plat.splice(ya,1);pagar(10);guarda();return dialog(n,p.after,()=>{toast(TXT.recados.pagaTarta);sig()})}
+  // El plato se entrega al acabar de hablar: si se cierra el juego a medias, sigue en la mochila
+  if(st.find&&ya>=0)return dialog(n,p.after,()=>{st.plat.splice(ya,1);pagar(5);toast(TXT.recados.pagaTarta);sig()})
   const apunta=()=>{hud();toast(TXT.cocina.cocinaEnCasa(REC[r].es,leFalta(r).map(i=>ING[i][2])))};
   if(st.find)return dialog(n,[T('En? Is het eten al klaar?')],apunta);
   dialog(n,p.d,()=>{st.rec[r]=2;st.find=1;good();guarda();apunta()})}

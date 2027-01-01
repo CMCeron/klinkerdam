@@ -8,16 +8,36 @@ module.exports=AC=>{
       if(mk_!='cafe')return B.sal('cafe');if(!st.sirve)return aVecino('sanne');const V=st.sirve,L=clientes();
       const nuevo=L.find(c=>!V.e[c.q]);if(nuevo)return aVecino(nuevo.q);
       const c=L.find(c=>V.e[c.q]==ESPERA);if(!c)return aVecino(V.b.includes('rekening')?L.find(c=>V.e[c.q]==DEBE).q:'sanne');
-      const sobra=V.b.find(x=>!c.l.includes(x)),falta=c.l.find(x=>!V.b.includes(x));
-      if(sobra&&V.b.length>=LLEVA_MAX||sobra&&acierta())return B.va(objeto(sobra.split(':')[0]));
-      if(falta)return B.va(objeto(acierta()?falta.split(':')[0]:azar(BARRA)));return aVecino(c.q)},
+      const falta=c.l.find(x=>!V.b.includes(x));if(!falta)return aVecino(c.q);
+      if(V.b.length>=LLEVA_MAX)return B.va(objeto(V.b.find(x=>!c.l.includes(x)).split(':')[0]));
+      const w=acierta()?falta.split(':')[0]:azar(BARRA);return B.va(objeto(w))},
+    lleva(p){
+      const E=encargoDe();if(!E){const k=donde(p.n);return k!=mk_?B.sal(k):aVecino(p.n)}
+      const V=st.lleva,aQuien=()=>{const k=donde(p.n);return k!=mk_?B.sal(k):aVecino(p.n)};
+      if(acabado_(E)||E.modo=='trae'&&V.c!=null)return aQuien();if(mk_!=E.mapa)return B.sal(E.mapa);
+      if(E.modo=='trae')return B.va(objeto(acierta()?pendiente(E).w:azar(E.cogibles.filter(objeto))));
+      if(V.c==null)return B.va(O.find(o=>o.cosa!=null));const c=pendiente(E);
+      return B.va(acierta()?O.find(o=>o.w==c.a&&o.cosa==null&&(!c.ax||Math.abs(o.x-c.ax)<20)):azar(O.filter(o=>o.w&&o.cosa==null&&!o.area&&st.known[o.w])))},
+    compra(p){const k=donde(p.n);if(k!=mk_)return B.sal(k);if(!st.find){const a=azar(puedeComprar(p));pagar(-a[1]);da(a[0]);st.find=1}return aVecino(p.n)},
     dish(p){
-      if(!p.d||!st.find||st.plat.some(a=>a[0]==p.r))return;const f=leFalta(p.r);if(!f.length){if(mk_!='micasa')return B.sal('micasa');return B.va(O.find(o=>o.uso=='cocina'))}
+      if(p.r=='tosti'||!pedido(p)||st.plat.some(a=>a[0]==p.r))return;const f=leFalta(p.r);if(!f.length){if(mk_!='micasa')return B.sal('micasa');return B.va(O.find(o=>o.uso=='cocina'))}
       if(mk_!='klinkerdam')return B.sal('klinkerdam');const a=TIENDA.noor.l.find(a=>a[0]=='ing:'+f[0]);if(!enVenta('noor').includes(a))return'NO SE VENDE '+f[0];if(st.mon<a[1])return'SIN DINERO para '+f[0];pagar(-a[1]);da(a[0]);return''}};
   window.PASOS_=p=>PASOS[p.t]?.(p);
+  // Señalar en un dibujo: la pista es la frase que se ve
+  const senalando=el=>{const nl=el.querySelector('.say .nl').textContent,p=Object.values(PISTAS).flat().find(p=>p.d[0]==nl);
+    if(p.u){const m=el.querySelectorAll('[data-u]');(acierta()?[...m].find(b=>b.dataset.u==p.u):azar([...m])).click()}
+    (acierta()?el.querySelector(`[data-z="${p.r}"]`):azar([...el.querySelectorAll('[data-z]:not(:disabled)')])).click()};
   const PANELES=[
+    ['[data-z]',senalando],
+    ['[data-b]',el=>{const nl=el.querySelector('.say .nl').textContent,c=clientes().find(c=>c.d[0]==nl);el.querySelectorAll('[data-b]').forEach(b=>{if(c.l.includes(st.sirve.b[b.dataset.b])==acierta())b.click()});($('ok').disabled?$('atras_')||{click:cierra}:$('ok')).click()}],
+    ['.papel [data-c]',el=>{const F=FORMULARIOS.find(f=>f.d.some(d=>d[0]==el.querySelector('.say .nl').textContent)),o=[...el.querySelectorAll('[data-o]')];
+      if(!$('ok').disabled&&!el.querySelector('.papel .bad'))return $('ok').click();if(!o.length)return el.querySelector('.papel .bad,.papel [data-c]').click();
+      const bien=F.campos.map(c=>c[1]);(acierta()?o.find(b=>bien.includes(b.dataset.o)):azar(o)).click()}],
+    ['.cancion [data-l]',el=>{const f=[...el.querySelectorAll('.cancion')].map(c=>CANCION.find(L=>c.textContent.includes(L[0][1])))[0].flatMap(([nl])=>[...nl.matchAll(/\[(\w+)\]/g)].map(m=>m[1])),v=[...el.querySelectorAll('.caja')].filter(x=>x.textContent.trim()).length;
+      if(!$('ok').disabled)return $('ok').click();(acierta()?el.querySelector(`[data-p="${f[v]}"]`):azar([...el.querySelectorAll('[data-p]:not(:disabled)')])).click()}],
+    ['[data-q]',el=>{if(!$('ok').disabled&&!el.querySelector('.caras .bad'))return $('ok').click();const g=AYER.gente[el.querySelector('[data-q][aria-pressed=true]').dataset.q];el.querySelector(`[data-k=${acierta()?g.r:azar(AYER.cartas)}]`).click()}],
     ['[data-m]',el=>azar([...el.querySelectorAll('[data-m]')]).click()],
-    ['[data-c]',el=>{const E=ENCARGO,buenas=[1,3,4],si=el.querySelector('[data-si]'),mira=+el.querySelector('.mira')?.dataset.c;
+    ['.genero [data-c]',el=>{const E=ENCARGO,buenas=[1,3,4],si=el.querySelector('[data-si]'),mira=+el.querySelector('.mira')?.dataset.c;
       if(si)return(acierta()==buenas.includes(mira)?si:el.querySelector('[data-no]')).click();
       const puestas=[...el.querySelectorAll('[data-c].good')].map(b=>+b.dataset.c),falta=buenas.find(i=>!puestas.includes(i));
       if(falta==null||!el.querySelector('[data-paga]').disabled&&!acierta())return el.querySelector('[data-paga]').click();el.querySelector(`[data-c="${acierta()?falta:azar([0,1,2,3,4,5])}"]`).click()}],

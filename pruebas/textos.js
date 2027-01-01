@@ -29,5 +29,5 @@ const R=await p.evaluate(()=>{
 const codigo=fs.readdirSync(path.join(RAIZ,'src'),{recursive:true}).filter(f=>f.endsWith('.js')&&!f.startsWith('textos')).map(f=>fs.readFileSync(path.join(RAIZ,'src',f),'utf8')).join('\n');
 const sobran=R.sobran.filter(f=>!codigo.includes(`'${f}'`));
 console.log(R.pasos+' paneles abiertos; textos fuera de su capa: '+R.malos.length);R.malos.slice(0,30).forEach(m=>console.log('  ',m.join('   en: ')));
-console.log('frases que no usa nadie: '+sobran.length,sobran.slice(0,10));for(const k in R.idiomas)console.log(`idioma ${k}: faltan ${R.idiomas[k].length}`,R.idiomas[k].slice(0,20));
+console.log('frases que no usa nadie: '+sobran.length,sobran.slice(0,40));for(const k in R.idiomas)console.log(`idioma ${k}: faltan ${R.idiomas[k].length}`,R.idiomas[k].slice(0,20));
 await b.close();process.exitCode=err||R.malos.length||sobran.length?1:0})();

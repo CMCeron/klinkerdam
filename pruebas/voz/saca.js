@@ -26,6 +26,11 @@ const R=await p.evaluate(src=>{const out=new Map();// propia: clave aparte para 
  ['met melk','zonder melk'].forEach(x=>add(x,'tolk','c3'));for(const x of['f','m']){add(ENCARGO.si,x,'c3');add(ENCARGO.no_,x,'c3');ENCARGO.cosas.forEach(a=>add(ENCARGO.pregunta(a[1]),x,'c3'))}ENCARGO.cosas.forEach(a=>suel(a[1],'c3'));ENCARGO.lista.forEach(a=>suel(a,'c3'));
  for(const k in ENCARGO.precios)linea(ENCARGO.precios[k],'mo','c3');for(const k of['regateo','caro','pequeno','bien'])linea(ENCARGO[k],'mo','c3');ESCENARIOS.forEach(x=>linea(x.d,'lotte','c3'));for(const k in PRENDAS)linea(PRENDAS[k],'lotte','c3');linea(ASI,'lotte','c3');
  add('Bedien de gasten','tolk','c3');for(const c in CH)for(const x of CH[c].steps)if(x.t=='dish'&&x.d)add(`Breng de ${REC[x.r].n} naar ${N[x.n].n}`,'tolk','c'+c);
+ // Lo que se lleva, se señala, se escribe y se canta en cada capítulo
+ for(const c in CH)for(const x of CH[c].steps){const C='c'+c;if(x.t=='lleva'){const E=LLEVA[x.k];add(E.nl,'tolk',C);linea(E.no,x.n,C);linea(E.si,x.n,C);E.cosas.forEach(y=>linea(y.d,x.n,C))}if(PISTAS[x.t])PISTAS[x.t].forEach(y=>linea(y.d,y.q,C));if(x.tras)x.tras.forEach(l=>linea(l,x.n,C))}
+ 
+ FORMULARIOS.forEach(F=>F.d.forEach(l=>linea(l,F.q,'c5')));for(const k in PAPELES)linea(PAPELES[k],'wit','c5');
+ CANCION.flat().forEach(l=>linea([sinCorchetes(l[0])],'bram','c6'));AYER.gente.forEach(x=>linea(x.d,x.q,'c6'));linea(AYER.mal,'sofie','c6');linea(AYER.bien,'sofie','c6');
  const pasos=(P,c)=>P.forEach(p=>{for(const q of['d','early','after'])(p[q]||[]).forEach(l=>linea(l,p.n,c));if(p.l)p.l.forEach(l=>add(l[1],p.end?p.end[0]:'tolk',c));if(p.end){const e=typeof p.end[0]=='string'&&N[p.end[0]]?p.end.slice(1):[p.end];e.forEach(l=>linea(l,N[p.end[0]]?p.end[0]:'kees',c))}});
  for(const c in CH)pasos(CH[c].steps,'c'+c);for(const f in CH7)pasos(CH7[f].steps,'c7');FINAL.forEach(l=>linea(l,'willem','c7'));
  for(const k in GR)GR[k][2].forEach(f=>add(f[0],'tolk','c'+parseInt(k)));

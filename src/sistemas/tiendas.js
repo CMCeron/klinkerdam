@@ -9,3 +9,6 @@ function pega(a,cesta){const T_=TXT.tiendas,color=x=>x[0].startsWith('col:');
   if(yaTiene(a[0]))return T_.yaTienes;if(color(a)&&!st.own.includes('bici'))return T_.sinBici;
   if(!seRepite(a[0])&&cesta.includes(a))return T_.yaEnCesta;if(color(a)&&cesta.some(color))return T_.unColor;return''}
 function da(id){const[t,k]=id.split(/:(.+)/);if(id in st.inv)st.inv[id]++;else if(t=='ing')st.ing[k]=(st.ing[k]||0)+1;else if(t=='rec')st.rec[k]=2;else if(t=='col')st.bici=k;else{st.own.push(id);if(id=='bici'){st.bici='#e4572e';st.montada=1}if(t=='ab')st.look.abrigo=+k;if(t=='ex')st.look.extra=k;vestir(st.look)}}
+// Paso «compra»: gastar lo ganado en algo para ti. Si ya lo tienes todo o no te llega, el paso se salta
+const puedeComprar=p=>TIENDA[p.n].l.filter(a=>p.ids.includes(a[0])&&!yaTiene(a[0])&&a[1]<=st.mon);
+const compraHecha=()=>{const p=paso();if(p?.t=='compra'&&st.find)mision(p,p.n)};

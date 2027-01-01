@@ -17,7 +17,7 @@ function atiende(k){
   venta.c.setAttribute('aria-label',`${TC.toca} ${TC.teclado}`);
   cargaVoz('comun').then(()=>cargaVoz('tiendas'));escuchaMostrador(venta.c);miraPuesto(MOSTRADOR.hola);encajaTienda();new ResizeObserver(encajaTienda).observe($('fmesa'));venta.c.focus({preventScroll:true});requestAnimationFrame(pintaTienda);
 }
-function cierraTienda(){venta=null;calla();const f=$('fogon');f.hidden=true;f.innerHTML='';f.className='';cierra()}
+function cierraTienda(){venta=null;calla();const f=$('fogon');f.hidden=true;f.innerHTML='';f.className='';cierra();compraHecha()}
 function encajaTienda(){if(venta)encajaLienzo(venta,MOSTRADOR_.w,MOSTRADOR_.h)}
 
 // ---------- La conversación ----------
@@ -84,7 +84,7 @@ function cobra(){
   const V=venta,p=sumaCesta(),n=sumaPlatillo();
   if(n!=p){bad();V.fallos++;diceTendero(n<p?MOSTRADOR.poco:MOSTRADOR.mucho,'triste');
     if(V.fallos>1)ayudaTienda(TC.cifra(CIF[p],p));else ayudaTienda(`<b lang="nl">${totalNl(p)}</b>`);return}
-  pagar(-p);V.cesta.forEach(a=>da(a[0]));guarda();good();
+  pagar(-p);V.cesta.forEach(a=>da(a[0]));{const q=paso();if(q?.t=='compra'&&V.cesta.some(a=>q.ids.includes(a[0])))st.find=1}guarda();good();
   cambiaFase('fin');diceTendero(MOSTRADOR.justo,'risa');$('fsal').style.visibility='hidden';$('fogon').querySelector('.bolsa b').textContent=st.mon;
   const grupos=[...new Set(V.cesta)].map(a=>{const n=V.cesta.filter(b=>b==a).length;return`<li>${conArticulo(a)}${n>1?' × '+n:''}</li>`}).join('');
   ayudaTienda(V.cesta.some(a=>a[0]=='vlieger')?TC.cometa:TC.gracias);$('fnota').innerHTML=`<div class="sello n3 recibo"><span>${TC.llevas}</span><ul lang="nl">${grupos}</ul></div>`;
