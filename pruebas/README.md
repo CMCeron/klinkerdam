@@ -9,7 +9,7 @@ Desde la raíz del repositorio, en una terminal: `python3 -m http.server 8125` (
 | `node pruebas/bot.js vivir .9 9` | Juega la historia entera (unos 2 minutos). Enfoques: `vivir`, `trabajar`, `colegas` |
 | `node pruebas/func.js` y `func2.js` | Tiendas, recetas, mercado, retos, guardado y partidas antiguas. En `func.js`, «de o het» no termina porque nunca falla: es normal |
 | `node pruebas/cocina.js` | Las nueve recetas de principio a fin, con ratón y teclado, y que salir a medias no gaste nada |
-| `node pruebas/tienda.js` | El puesto de Noor: comprar los 17 artículos con ratón, tocando y con teclado, pagar mal, devolver y salir sin gastar |
+| `node pruebas/tienda.js` | Las seis tiendas: comprar los 36 artículos con ratón, tocando y con teclado, pagar mal, devolver, salir sin gastar, lo que solo se compra una vez y que cada tendero tenga su voz |
 | `node pruebas/llega.js` | Que se pueda llegar a todo. En el capítulo 1 sale lo del otro lado del puente: es normal |
 | `node pruebas/ancha.js 1919 870` | Que cada interior quepa entero en una pantalla ancha y que en el móvil siga el plano vertical. Con una carpeta detrás, guarda capturas |
 | `node pruebas/textos.js` | Que no quede ningún texto fuera de `src/textos/` y que a ningún idioma le falte nada |

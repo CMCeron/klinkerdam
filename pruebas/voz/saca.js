@@ -1,6 +1,7 @@
 const s=require('../base.js'),fs=require('fs');(async()=>{const{b,p}=await s(390,780);
 const src=['motor','sistemas','interfaz','escenas'].flatMap(c=>{const d=__dirname+'/../../src/'+c+'/';return fs.readdirSync(d).filter(f=>f.endsWith('.js')).map(f=>fs.readFileSync(d+f,'utf8'))}).join('\n');
-const R=await p.evaluate(src=>{const out=new Map();const add=(t,v,c)=>{if(!t)return;for(const m of t.includes('{n}')?[t.replace(/ ?\{n\}.*$/,''),...(t.match(/[^.!?]+[.!?]+/g)||[]).filter(x=>!x.includes('{n}'))]:[t]){const k=(v=='f'||v=='m'?v+'|':'')+nk(m);if(nk(m)&&!out.has(k))out.set(k,{k,t:m.trim(),v,c})}};
+const R=await p.evaluate(src=>{const out=new Map();// propia: clave aparte para quien habla, porque otros dicen lo mismo
+ const add=(t,v,c,propia)=>{if(!t)return;for(const m of t.includes('{n}')?[t.replace(/ ?\{n\}.*$/,''),...(t.match(/[^.!?]+[.!?]+/g)||[]).filter(x=>!x.includes('{n}'))]:[t]){const k=(propia||v=='f'||v=='m'?v+'|':'')+nk(m);if(nk(m)&&!out.has(k))out.set(k,{k,t:m.trim(),v,c})}};
  const suel=(t,c)=>t.split(' ').forEach(w=>busca(w)&&add(w.replace(/[^A-Za-zà-ÿÀ-ß’'-]/g,''),'tolk',c));
  const linea=(l,k,c)=>{if(!l)return;if(l.q){l.o.forEach(o=>{add(o[0],'f',c);add(o[0],'m',c)});return}if(l.tolk)return;if(l[0]){add(l[0],k,c);suel(l[0],c)}};
  const zc=z=>typeof z=='number'?1:+String(z)[0];
@@ -12,6 +13,8 @@ const R=await p.evaluate(src=>{const out=new Map();const add=(t,v,c)=>{if(!t)ret
  for(const i of PU){for(let n=2;n<=6;n++)add(`${cap(CIF[n])} ${PLURAL[i][1]}, alsjeblieft.`,['truus','kees','anna','henk','els','daan'][PU.indexOf(i)],'comun');for(let n=1;n<=5;n++)add(`${cap(full(i))} kost ${CIF[n]}.`,'noor','comun')}
  for(const r in REC){const R=REC[r],c='comun';(R.d||[]).forEach(l=>linea(l,R.q,c));R.p.forEach(x=>add(x[0],'tolk',c));add(R.a+' '+R.n,'tolk',c);if(R.q)add(`${cap(R.n)}! Ja, zo heet het! Dank je wel!`,R.q,c)}
  for(let i=11;i<=20;i++)add(CIF[i],'tolk','comun');for(const k in PEDIR)for(const v of['f','m'])add(pideNl(k),v,'comun');for(const k in MOSTRADOR)for(const v of k=='otro'?['f','m']:['noor'])add(MOSTRADOR[k],v,'comun');
+ // Cada tendero cobra con su voz; solo los totales a los que se llega en su tienda
+ for(const t in TIENDA)if(t!='noor'){let L=new Set([0]);for(let i=0;i<CESTA_MAX;i++)for(const n of[...L])for(const a of TIENDA[t].l)if(n+a[1]<=TOTAL_MAX)L.add(n+a[1]);L.delete(0);for(const n of L)add(totalNl(n),t,'tiendas',1);for(const k in MOSTRADOR)if(k!='otro')add(MOSTRADOR[k],t,'tiendas',1)}
  NOTAS.forEach(x=>add(x,'tolk','comun'));for(const r in REC){add(`Maak de ${REC[r].n}`,'tolk','comun');if(REC[r].q)add(`Breng de ${REC[r].n} naar ${N[REC[r].q].n}`,'tolk','comun')}
  for(const k in MAPA)if(!MAPA[k].in){add(`Een kaartje naar ${MAPA[k].n}, alsjeblieft.`,'f','comun');add(`Een kaartje naar ${MAPA[k].n}, alsjeblieft.`,'m','comun')}
  for(const m of src.matchAll(/\bT\('([^']{3,})'/g))if(!m[1].startsWith('Eh…'))linea([m[1]],/klanten|Super/.test(m[1])?'noor':'kees','comun');

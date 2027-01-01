@@ -158,7 +158,7 @@ Una sola moneda, sin dinero real.
 | Cometa para casa | 10 |
 | Bicicleta, y cada color | 20, y 5 |
 
-Comprar también enseña: el precio se oye en neerlandés y hay que pagar la cantidad correcta. En el puesto de Noor, además, se pide cada cosa con su frase y se paga moneda a moneda, mientras se oye la cuenta.
+Comprar también enseña: el precio se oye en neerlandés y hay que pagar la cantidad correcta. En las seis tiendas se pide cada cosa con su frase y se paga moneda a moneda, mientras se oye la cuenta.
 
 **Equilibrio observado:** tres partidas automáticas con un 85 % de aciertos acabaron con 265 monedas en el bolsillo. Comprar todo lo que se vende una sola vez cuesta 146. Es un indicio de que sobran monedas al final; conviene confirmarlo con jugadores antes de tocar precios.
 

@@ -2,8 +2,8 @@
 
 ## Sin publicar
 
-- El puesto de Noor se ve de cerca: tocas lo que quieres, completas la frase para pedirlo en neerlandés, lo llevas a la cesta y pagas con monedas de 1, 5 y 10. Se pueden comprar hasta seis cosas de una vez. Precios, género y partidas guardadas no cambian. Las demás tiendas siguen con la lista.
-- 50 grabaciones de voz nuevas: las frases para pedir, lo que contesta Noor y los números del once al veinte.
+- Las seis tiendas se ven de cerca, cada una con su decorado y su tendero detrás del mostrador: tocas lo que quieres, completas la frase para pedirlo en neerlandés, lo llevas a la cesta y pagas con monedas de 1, 5 y 10. Se pueden comprar hasta seis cosas de una vez. Precios, género y partidas guardadas no cambian.
+- 162 grabaciones de voz nuevas: las frases para pedir, los números del once al veinte y lo que dice cada tendero, con su propia voz.
 - Prueba nueva, `pruebas/tienda.js`.
 - Cocinar cambia por completo: cada paso es un minijuego visto de cerca, que se hace con el dedo, el ratón o el teclado. Hay catorce gestos (cortar, pelar, untar, verter, remover, voltear…) y de una a tres estrellas por paso y por plato.
 - Las nueve recetas tienen pasos nuevos en neerlandés, con sus 22 grabaciones de voz. El recetario guarda el mejor resultado. Las partidas guardadas siguen valiendo.

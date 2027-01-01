@@ -48,6 +48,7 @@ frases:{
 'Zeg het maar!':'¡Dime! ¿Qué te pongo?',
 'Nog eentje, graag.':'Otro más, por favor.',
 'Anders nog iets?':'¿Algo más?',
+'O, heb je niet genoeg?':'Ay, ¿no te llega?',
 'Dat is te weinig.':'Eso es poco.',
 'Dat is te veel.':'Eso es demasiado.',
 'Precies gepast, dank je wel!':'¡Justo, muchas gracias!',
