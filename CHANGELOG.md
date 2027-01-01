@@ -1,6 +1,6 @@
 # Cambios
 
-## Sin publicar
+## 0.11.0 (2027-01-01)
 
 - Los capítulos 2 a 7 dejan de repetir los mismos diez pasos. Cada uno cuenta algo y se aprende haciéndolo:
   - **2, cena familiar:** señalar quién es quién en la foto, poner cada cosa en su sitio, hacer tortitas con Daan y repartirlas.
@@ -39,6 +39,7 @@
 - Pruebas nuevas: `pruebas/cocina.js` y `pruebas/voz/nuevas.py`, que graba solo las frases que faltan.
 - En pantallas apaisadas, como la de un ordenador, los 13 interiores tienen su propio plano, más ancho que alto: caben enteros, con la puerta a la vista. En vertical, en el móvil, siguen igual, y las partidas guardadas siguen valiendo.
 - Prueba nueva, `pruebas/ancha.js`, que lo comprueba. Con `PANTALLA=1919x870` delante, las que usan `base.js` se pasan como en un ordenador.
+- Documentación al día: textos, anexo de diálogos, los 17 planos, capturas de las tiendas y del café, y la presentación. `pruebas/planos.js` vuelve a dibujar los planos.
 
 ## 0.10.1 (2027-01-01)
 

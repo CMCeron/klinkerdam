@@ -46,7 +46,9 @@ Los vecinos hablan en neerlandés y la traducción sale debajo. Pulsa **Escuchar
 
 ## Ayudar a los vecinos
 
-Del capítulo 2 al 7, cada uno tiene sus propios encargos: servir en un café, repartir cajas, rellenar formularios…
+![Café](kit-de-prensa/capturas/ancha-11-cafe.png)
+
+Cada capítulo tiene sus propios encargos: devolver letreros, servir en un café, repartir cajas, rellenar formularios…
 
 - **Escucha primero.** La traducción deja en blanco lo que tienes que entender.
 - **Para llevar algo,** acércate y pulsa el botón amarillo. Lo verás sobre tu cabeza. Púlsalo otra vez donde haya que dejarlo.
@@ -74,11 +76,13 @@ Si fallas, pierdes un corazón. Si los pierdes todos, se te caen unas monedas y 
 | Paraguas | Para un golpe | Mo |
 | Pista | Quita dos respuestas malas | Mo |
 
-## Monedas
+## Monedas y tiendas
 
-Se ganan con misiones, combates, platos entregados y retos. Sirven para comida, ropa, recetas y una **bicicleta**, en el taller de Fatima, con la que vas casi el doble de rápido.
+![Tienda](kit-de-prensa/capturas/ancha-08-tienda.png)
 
-Al comprar, escucha el precio: tienes que pagar la cantidad exacta. Toca lo que quieras, completa la frase para pedirlo, llévalo a la cesta y pon las monedas en el platillo.
+Se ganan con misiones, combates, platos entregados y retos. Sirven para comida, ropa, recetas, muebles para tu casa, en la tienda de Mo, y una **bicicleta**, en el taller de Fatima, con la que vas casi el doble de rápido.
+
+Al comprar, escucha el precio: tienes que pagar la cantidad exacta. Toca lo que quieras, completa la frase para pedirlo, llévalo a la cesta y pon las monedas en el platillo. Puedes llevar hasta seis cosas de una vez. Si sales sin pagar, no gastas nada.
 
 ## Cocinar
 
@@ -106,7 +110,7 @@ Cada paso da de una a tres estrellas, y el plato también. Con una sola estrella
 
 1. **Traduce todo,** aunque no te lo pidan: saldrá en los combates.
 2. **Repite en voz alta** lo que dice De Tolk.
-3. **Repasa primero lo que se te olvida.** Desde el capítulo 3, el juego te avisa.
+3. **Repasa primero lo que se te olvida.** Los globos «?» del mapa te dicen cuáles son. Desde el capítulo 3, el menú te dice cuántas hay.
 4. **Lleva comida** antes de un rival importante.
 5. **Haz el reto del día:** son diez preguntas y diez monedas.
 6. **Busca los diez stroopwafels** de Klinkerdam. Cada uno enseña un número.

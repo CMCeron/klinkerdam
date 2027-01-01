@@ -104,6 +104,13 @@ Ocho dibujos en bucle por rival, y dieciséis para el ladrón, con las letras gi
 
 Cada interior se ve de frente, con la pared del fondo a la vista. Los muebles que se usan (cocina, nevera, espejo) están separados para poder llegar a ellos.
 
+### Vistas de cerca
+
+La cocina y las seis tiendas se ven de cerca: la comida, las manos y los objetos crecen, pero siguen siendo pixel art con la misma luz y el mismo contorno. Cada tienda tiene su color, su decorado y su tendero detrás del mostrador.
+
+![Cocina de cerca](../3-lanzamiento/kit-de-prensa/capturas/ancha-07-cocina.png)
+![Tienda de cerca](../3-lanzamiento/kit-de-prensa/capturas/ancha-08-tienda.png)
+
 **Ambiente:** viento, hojas, pájaros, humo y nubes. Se apaga en Ajustes o si el sistema pide menos movimiento.
 
 ## Interfaz y HUD

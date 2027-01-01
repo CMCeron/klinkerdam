@@ -1,6 +1,6 @@
 # Documento de diseño técnico (TDD)
 
-Estado del código el 1 de enero de 2027.
+Estado del código el 1 de enero de 2027, versión 0.11.0.
 
 ## Resumen
 
@@ -9,7 +9,7 @@ Estado del código el 1 de enero de 2027.
 | **Motor** | Propio, sobre Canvas 2D. Sin librerías ni motor comercial |
 | **Lenguajes** | JavaScript sin transpilar, HTML y CSS |
 | **Compilación** | Ninguna: los archivos del repositorio son los que se ejecutan |
-| **Tamaño** | Código, unos 540 KB. Voz, unos 19 MB que se cargan por capítulos |
+| **Tamaño** | Código, unos 590 KB. Voz, unos 21 MB que se cargan por capítulos |
 | **Servidor** | Ninguno propio. Basta con alojar archivos |
 | **Guardado** | `localStorage` |
 | **Dependencias externas** | Google Fonts (con alternativa si falla) |
@@ -37,9 +37,9 @@ flowchart TD
 | `src/datos/` | Lo neerlandés y las listas: vocabulario, diálogos, capítulos, gramática, recetas, tiendas | una frase, un precio, una misión |
 | `src/arte/` | Dibujos hechos por código: personas, suelo, edificios, objetos, comida, rivales, retratos | cómo se ve algo |
 | `src/motor/` | Pantalla, mapa, movimiento, controles, sonido, voz, partida guardada y bucle | cómo se mueve o se guarda |
-| `src/sistemas/` | Reglas: misiones, preguntas, De Tolk, tiendas, mercado, cocina, retos | cómo se juega |
+| `src/sistemas/` | Reglas: misiones, juegos de los capítulos, preguntas, De Tolk, tiendas, mercado, cocina, retos | cómo se juega |
 | `src/interfaz/` | Paneles, menú, registro, creación de personaje y `estilos.css` | cómo son los menús |
-| `src/escenas/` | Mapas de pueblos e interiores, ambiente, combate, llegada, final y portada | un lugar o una escena |
+| `src/escenas/` | Mapas de pueblos e interiores, ambiente, combate, cocina, compra, llegada, final y portada | un lugar o una escena |
 | `recursos/voz/` | Grabaciones: `comun`, `tiendas` y de `c1` a `c7` | |
 
 Cada archivo empieza con una línea que dice qué contiene.
