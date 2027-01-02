@@ -40,7 +40,7 @@ Material para hablar del juego en redes, blogs o tiendas. El nombre es provision
 
 [trailer.mp4](trailer.mp4) · 1 minuto · 1920 × 1080 · 30 FPS · con música propia y voces del juego
 
-Hecho con escenas del juego real, preparadas para grabarlas. Enseña la versión 0.11.0 y los cinco idiomas. Para Google Play hay que subirlo a YouTube.
+Hecho con escenas del juego real, preparadas para grabarlas. Enseña la versión 0.12.0. Para Google Play hay que subirlo a YouTube.
 
 ## Logos e imagen
 

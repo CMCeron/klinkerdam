@@ -27,6 +27,6 @@ También está en archivo:
 
 El diseño imita las pantallas del juego: pixel art, personajes animados, bocadillos y monedas que cuentan el avance.
 
-Las cifras son de la versión 0.11.0. El tráiler y la presentación incluyen además los cinco idiomas, que llegan en la versión siguiente.
+Las cifras y el tráiler son de la versión 0.12.0.
 
 No se incluyen tamaño de mercado, previsión de ventas ni usuarios, porque no hay datos.
