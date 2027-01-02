@@ -34,7 +34,7 @@ function muestraPedido(k,d,fin=()=>{},boton=TXT.cafe.voy){
   caras(t);tapaPistas(t,conHuecos(d));glosa(t);say(d[0]);$('hear').onclick=()=>say(d[0],1);$('ok').onclick=()=>{cierra();fin()};
 }
 // Las palabras que faltan en la traducción tampoco se chivan al tocarlas
-function tapaPistas(t,hueca){const falta=w=>!hueca.toLowerCase().includes(w.replace(/^(el|la|los|las|un|una) /,'').split(',')[0]);
+function tapaPistas(t,hueca){const falta=w=>!hueca.toLowerCase().includes(TXT.sinArticulo(w).split(',')[0].toLowerCase());
   t.querySelectorAll('.nl [data-w]').forEach(s=>{if(hueca.includes('___')&&falta(s.dataset.w))s.replaceWith(s.textContent)})}
 
 function atiendeMesa(k){

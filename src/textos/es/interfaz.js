@@ -3,6 +3,8 @@
 idioma('es',{
 // Cambia {a}, {el} y {n} según el personaje: «Eres nuev{a}», «{el} nuev{a}», «Soy {n}»
 genero:(s,chica,nombre)=>s.replace(/\{a\}/g,chica?'a':'o').replace(/\{el\}/g,chica?'la':'el').replace('{n}',nombre||(chica?'la nueva vecina':'el nuevo vecino')),
+// Quita el artículo de una traducción: «la casa» es «casa»
+sinArticulo:s=>s.replace(/^(el|la|los|las|un|una) /i,''),
 portada:{
 mapa:'El mapa del juego. Muévete con las flechas, pulsa espacio para hablar o entrar y T para traducir.',
 lema:'Alguien ha robado las palabras del pueblo. Recupéralas y aprende holandés desde cero.',
@@ -144,8 +146,8 @@ menu:{
 titulo:'Menú',alJuego:'Volver al juego',capitulo:(n,titulo)=>`Capítulo ${n}: ${titulo}`,
 registro:'Registro',palabras:(n,olvidos)=>`${n} palabras${olvidos?`. ${olvidos} a punto de olvidarse`:''}`,mochila:'Mochila',enMochila:n=>`${n} monedas, comida y recetas`,
 retos:'Pruebas cortas con premio',retosCerrados:'Al terminar el capítulo 1',viajar:'Viajar',tren:'En tren, a cualquier pueblo',trenCerrado:'En tren, desde el capítulo 4',
-enfoque:'Enfoque',ajustes:'Ajustes',deAjustes:'Voz, sonido y botones',bici:'Bicicleta',aPie:'Ahora vas a pie. Pulsa para montar',enBici:'Ahora vas en bici. Pulsa para bajar'},
-ajustes:{voz:'Voz neerlandesa',fx:'Efectos',mus:'Música',zur:'Botones a la izquierda',mov:'Viento y animaciones',nota:'La voz necesita conexión la primera vez. La partida se guarda sola.'},
+enfoque:'Enfoque',ajustes:'Ajustes',deAjustes:'Idioma, voz, sonido y botones',bici:'Bicicleta',aPie:'Ahora vas a pie. Pulsa para montar',enBici:'Ahora vas en bici. Pulsa para bajar'},
+ajustes:{idioma:'Idioma',voz:'Voz neerlandesa',fx:'Efectos',mus:'Música',zur:'Botones a la izquierda',mov:'Viento y animaciones',nota:'La voz necesita conexión la primera vez. La partida se guarda sola.'},
 mochila:{
 monedas:'monedas',wafel:n=>`× ${n}. Un corazón`,koffie:n=>`× ${n}. Golpe doble`,paraplu:n=>`× ${n}. Para un golpe`,hint:n=>`× ${n}. Quita dos respuestas`,corazones:n=>`${n} corazones`,
 ingredientes:'Ingredientes',seCompran:'Se compran en el mercado de Klinkerdam.',verRecetas:'Ver mis recetas',seCocina:'Se cocina en tu casa de Klinkerdam.'},

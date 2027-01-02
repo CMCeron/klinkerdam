@@ -10,7 +10,7 @@ Material para hablar del juego en redes, blogs o tiendas. El nombre es provision
 | **Autoría** | Clementina Maria Ceron Sanchez. Desarrollado con Claude, la inteligencia artificial de Anthropic |
 | **Género** | Aventura educativa de pixel art |
 | **Plataforma** | Navegador, en móvil y ordenador |
-| **Idiomas** | Interfaz en español; enseña neerlandés |
+| **Idiomas** | Interfaz en español, inglés, alemán, polaco y portugués; enseña neerlandés |
 | **Fecha de lanzamiento** | Sin fecha prevista |
 | **Precio** | Gratis |
 | **Licencia** | [MIT](../../../LICENSE) |
