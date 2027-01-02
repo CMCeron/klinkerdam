@@ -1,6 +1,6 @@
 # Cambios
 
-## Sin publicar
+## 0.12.0 (2027-01-02)
 
 - El juego se puede jugar en español, inglés, alemán, polaco y portugués de Portugal. Se sigue aprendiendo neerlandés. El idioma se elige en la portada o en Ajustes, y la partida es la misma en todos.
 - Cada idioma es un paquete aparte de la lógica, en `src/textos/`. Solo se carga el elegido, y para añadir otro basta con su carpeta y una línea.
