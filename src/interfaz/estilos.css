@@ -205,3 +205,9 @@ button:disabled:not(.good):not(.bad){opacity:.5}
 /* En pantallas bajas, los botones de los juegos se quedan siempre a la vista */
 @media(max-height:700px){.juego{padding-top:10px}.juego>.row:last-child{position:sticky;bottom:-16px;background:var(--paper);padding:8px 0 14px;margin:6px 0 -16px;z-index:1}.juego .pic{width:56px;height:56px}.juego .caras .pic{width:36px;height:36px}.datos button{flex-basis:80px;padding:6px 4px;font-size:14px}.juego .say .nl{font-size:20px}.juego .trad{margin-top:8px}.juego .fb{margin-top:8px}#pop{width:69px;height:130px}.escaparate{margin-top:8px}.tintes{margin-top:10px;gap:8px}.tintes button{width:44px;min-height:44px}.opts.tres.genero canvas{height:40px}.escena{width:min(100%,290px)}.escena.baja{width:min(100%,205px)}.juego .manos{margin-top:8px}.juego .manos button{min-height:0;padding:3px}.juego .manos canvas{height:28px}.cancion{gap:5px}.cancion button{padding:3px 10px;min-height:0}.cancion b{font-size:16px}.cancion .es{font-size:14px;line-height:1.2}.cancion+.fichas{gap:7px}.cancion+.fichas button{font-size:18px;padding:4px 8px}.papel{gap:5px;padding:6px 10px;margin-top:8px}.papel button{min-height:40px;padding:3px 10px}}
 .opts [aria-pressed=true]{background:#bfeecb;outline:3px solid var(--ok)}
+/* Elegir idioma, en la portada y en Ajustes */
+.idiomas{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.idiomas button{min-height:44px;padding:4px 12px;font-size:16px;font-weight:800;color:var(--ink)}
+#title .idiomas button{margin:0}
+.idiomas [aria-pressed=true]{background:var(--go)}
+@media(max-height:560px){#title{padding-bottom:8px}#title button{margin-bottom:8px}#title small{margin-bottom:8px}}

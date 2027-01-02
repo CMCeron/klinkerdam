@@ -33,7 +33,7 @@ flowchart TD
 
 | Carpeta | Contenido | Para cambiar… |
 | --- | --- | --- |
-| `src/textos/` | Todo lo que se lee en español, en `es/`, y la elección de idioma | una traducción, un botón, una explicación |
+| `src/textos/` | Todo lo que se lee en el idioma de quien juega, un paquete por idioma (`es/`, `en/`, `de/`, `pl/`, `pt/`), y cómo se elige | una traducción, un botón, una explicación |
 | `src/datos/` | Lo neerlandés y las listas: vocabulario, diálogos, capítulos, gramática, recetas, tiendas | una frase, un precio, una misión |
 | `src/arte/` | Dibujos hechos por código: personas, suelo, edificios, objetos, comida, rivales, retratos | cómo se ve algo |
 | `src/motor/` | Pantalla, mapa, movimiento, controles, sonido, voz, partida guardada y bucle | cómo se mueve o se guarda |
@@ -91,20 +91,25 @@ Cada tendero habla con su voz: las grabaciones están en `recursos/voz/tiendas.j
 
 ## Idiomas
 
-El juego enseña siempre neerlandés. Lo que puede cambiar es el idioma de quien juega, que de momento es solo español.
+El juego enseña siempre neerlandés. Lo que puede cambiar es el idioma de quien juega, que puede ser español, inglés, alemán, polaco o portugués de Portugal.
+
+Cada idioma es un paquete aparte de la lógica: una carpeta de `src/textos/` con cuatro archivos (`interfaz.js`, `palabras.js`, `dialogos.js` y `mundo.js`). Las reglas propias de una lengua, como los plurales o quitar el artículo, también van en su paquete.
 
 - **Diálogos.** En `src/datos/` está solo la frase neerlandesa. Su traducción se busca por esa misma frase, igual que la voz: `T('Welkom!')` encuentra la suya en `src/textos/es/dialogos.js`.
 - **Resto de textos.** El código pide `TXT.parte.nombre`. Los textos fijos de la página llevan `data-t` (o `data-ta` para el lector de pantalla) en `index.html`.
-- **Idioma elegido.** Se lee de `klinkerdam-idioma` en `localStorage`. Lo que un idioma no tenga traducido sale en español.
+- **Idioma elegido.** Se elige en la portada o en Ajustes (`src/interfaz/idiomas.js`), se guarda en `klinkerdam-idioma`, en `localStorage`, y la página se vuelve a cargar. La partida es la misma en todos los idiomas.
+- **Carga.** `src/textos/carga.js` trae solo el idioma elegido. El español se carga siempre, porque lo que un idioma no tenga traducido sale en español.
+- **Según el personaje.** `{chica/chico}` elige una de las dos formas y `{n}` es su nombre: `Estou {cansada/cansado}`. El español usa además `{a}` y `{el}`.
+- **Pronunciación.** El «suena como» de cada palabra está escrito para quien lee en ese idioma.
 
 **Para añadir uno:**
 
-1. Copiar `src/textos/es/` con el código del idioma, por ejemplo `en/`, y cambiar `idioma('es'` por `idioma('en'` en sus archivos.
+1. Copiar `src/textos/en/` con el código del idioma, por ejemplo `fr/`, y cambiar `idioma('en'` por `idioma('fr'` en sus archivos.
 2. Traducir la parte derecha de cada frase. La neerlandesa no se toca.
-3. Añadir los archivos a `index.html`, detrás de los de `es`, y el idioma a `IDIOMAS`, en `src/textos/idioma.js`.
+3. Añadir el idioma a `IDIOMAS`, en `src/textos/idioma.js`. Los botones y la carga salen de ahí.
 4. Pasar `node pruebas/textos.js`, que avisa de lo que falta y de cualquier texto escrito fuera de su capa.
 
-Falta un botón en Ajustes para elegirlo: se hará con el segundo idioma.
+Las traducciones al inglés, alemán, polaco y portugués no las ha revisado nadie que los tenga como lengua materna.
 
 ## Bucle principal
 

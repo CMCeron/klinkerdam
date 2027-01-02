@@ -10,7 +10,7 @@ Material para hablar del juego en redes, blogs o tiendas. El nombre es provision
 | **Autoría** | Clementina Maria Ceron Sanchez. Desarrollado con Claude, la inteligencia artificial de Anthropic |
 | **Género** | Aventura educativa de pixel art |
 | **Plataforma** | Navegador, en móvil y ordenador |
-| **Idiomas** | Interfaz en español; enseña neerlandés |
+| **Idiomas** | Interfaz en español, inglés, alemán, polaco y portugués; enseña neerlandés |
 | **Fecha de lanzamiento** | Sin fecha prevista |
 | **Precio** | Gratis |
 | **Licencia** | [MIT](../../../LICENSE) |
@@ -38,9 +38,9 @@ Material para hablar del juego en redes, blogs o tiendas. El nombre es provision
 
 ## Tráiler
 
-[trailer.mp4](trailer.mp4) · 56 segundos · 1920 × 1080 · 30 FPS · con música propia y voces del juego
+[trailer.mp4](trailer.mp4) · 1 minuto · 1920 × 1080 · 30 FPS · con música propia y voces del juego
 
-Hecho con escenas del juego real, preparadas para grabarlas. Enseña la versión 0.11.0. Para Google Play hay que subirlo a YouTube.
+Hecho con escenas del juego real, preparadas para grabarlas. Enseña la versión 0.12.0. Para Google Play hay que subirlo a YouTube.
 
 ## Logos e imagen
 

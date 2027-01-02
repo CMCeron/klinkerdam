@@ -1,16 +1,19 @@
-// Comprueba la capa de textos. Uso: node pruebas/textos.js [idioma]
+// Comprueba la capa de textos. Uso: node pruebas/textos.js
 //  1. Con un idioma de mentira (todo entre ⟦ ⟧), abre los paneles y avisa de cualquier texto que no salga de src/textos.
-//  2. Avisa de las frases que no usa nadie, y de las que le faltan al idioma que se le diga.
+//  2. Avisa de las frases que no usa nadie, y de lo que le falta a cada idioma de src/textos.
 const{chromium}=require('playwright'),fs=require('fs'),path=require('path');const RAIZ=path.join(__dirname,'..'),PUERTO=process.env.PUERTO||8125;
+// Los paquetes de todos los idiomas, menos el español, que ya lo carga la página
+const TX=path.join(RAIZ,'src/textos'),IDIOMAS_=fs.readdirSync(TX).filter(k=>k!='es'&&fs.statSync(path.join(TX,k)).isDirectory()).flatMap(k=>fs.readdirSync(path.join(TX,k)).map(f=>fs.readFileSync(path.join(TX,k,f),'utf8'))).join('\n');
 (async()=>{const b=await chromium.launch(),p=await(await b.newContext({viewport:{width:390,height:780}})).newPage();let err=0;p.on('pageerror',e=>{err++;console.log('ERR',e.message)});p.on('console',m=>/Falta la/.test(m.text())&&console.log(m.text()));
 await p.addInitScript(()=>localStorage.setItem('klinkerdam-idioma','prueba'));
 await p.route('**/textos/elige.js',async r=>{r.fulfill({contentType:'text/javascript',body:`
+${IDIOMAS_}
 const USADAS=new Set(),marca_=(v,c)=>typeof v=='string'?'⟦'+v+'⟧':typeof v=='function'?(...a)=>{USADAS.add(c);return'⟦'+v(...a)+'⟧'}:Array.isArray(v)?v.map((x,i)=>marca_(x,c)):Object.fromEntries(Object.entries(v).map(([k,x])=>[k,c=='.genero'?x:marca_(x,c+'.'+k)]));
 TEXTOS.prueba={...marca_({...TEXTOS.es,genero:{}},''),genero:TEXTOS.es.genero};
 `+fs.readFileSync(path.join(RAIZ,'src/textos/elige.js'),'utf8')})});
 await p.goto(`http://localhost:${PUERTO}/index.html`);await p.waitForTimeout(1200);
 const R=await p.evaluate(()=>{
- window.requestAnimationFrame=()=>0;say=()=>{};const malos=new Map();const NL=new Set(['De Tolk','???','Klinkerdam','Winkelbeek','Spoordrecht','Duinzand','De koelkast','Mijn recepten','De spiegel']);NL.add('Ana');for(const k in N)NL.add(N[k].n);for(const i of ids)NL.add(W[i][1]);for(const k in TIENDA)NL.add(TIENDA[k].nl);for(const k in MAPA)NL.add('Naar '+MAPA[k].n);
+ window.requestAnimationFrame=()=>0;say=()=>{};const malos=new Map();const NL=new Set(['De Tolk','???','Klinkerdam','Winkelbeek','Spoordrecht','Duinzand','De koelkast','Mijn recepten','De spiegel']);NL.add('Ana');for(const k in IDIOMAS)NL.add(IDIOMAS[k]);for(const k in N)NL.add(N[k].n);for(const i of ids)NL.add(W[i][1]);for(const k in TIENDA)NL.add(TIENDA[k].nl);for(const k in MAPA)NL.add('Naar '+MAPA[k].n);
  // Un texto está bien si va entre ⟦ ⟧, si está marcado como neerlandés o si no tiene letras
  const mira=(donde)=>{for(const e of[...document.querySelectorAll('button,#fogon,#hud,#title,#talk,#sheet,#arena,#toast,canvas,input')]){for(const a of['aria-label','placeholder']){const v=e.getAttribute(a);if(v&&/[a-zà-ÿ]{2}/i.test(v)&&!v.includes('⟦'))malos.set(a+': '+v,donde)}}
   const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let prof='';for(let n;n=w.nextNode();){const e=n.parentElement;if(/SCRIPT|STYLE/.test(e.tagName))continue;const bloque=e.closest('p,button,h1,h2,h3,small,span:not(.de):not(.het):not(.nl),div')||e,t=n.data.trim();if(!/[a-zà-ÿ]{2}/i.test(t)||NL.has(t)||e.closest('[lang=nl]')||e.closest('.nl,.de,.het,.pasos'))continue;const todo=bloque.textContent,i=todo.indexOf(t);const antes=todo.slice(0,i+t.length);if((antes.match(/⟦/g)||[]).length>(todo.slice(0,i).match(/⟧/g)||[]).length||t.includes('⟦'))continue;malos.set(t,donde)}};
@@ -25,9 +28,9 @@ const R=await p.evaluate(()=>{
  for(const m in MAPA)for(const o of MAPA[m].objs)if(o.door)V('puerta',()=>{base(1,2);cruza(o)});
  const faltan=(a,b,c='')=>Object.keys(a).flatMap(k=>b?.[k]===undefined?[c+k]:a[k]&&typeof a[k]=='object'&&!Array.isArray(a[k])?faltan(a[k],b[k],c+k+'.'):Array.isArray(a[k])&&a[k].length!=b[k].length?[c+k+' (le faltan partes)']:[]);
  const dichas=new Set();const S=o=>{if(!o||typeof o!='object')return;for(const v of Object.values(o))typeof v=='string'?dichas.add(v):S(v)};S([D,SEM,CH,CH7,SMALL,BIENVENIDA,PUERTA,MENSAJE,FINAL,REC,MERCADO,FOE,PHR,GR,ZIJN,MOSTRADOR]);
- return{pasos:pasos_,malos:[...malos],sobran:Object.keys(TXT.frases).filter(f=>!dichas.has(f)),idiomas:Object.fromEntries(Object.keys(TEXTOS).filter(k=>k!='prueba').map(k=>[k,faltan(TEXTOS.es,TEXTOS[k])]))}});
+ return{pasos:pasos_,malos:[...malos],sobran:Object.keys(TXT.frases).filter(f=>!dichas.has(f)),idiomas:Object.fromEntries(Object.keys(TEXTOS).filter(k=>k!='prueba').map(k=>[k,[...faltan(TEXTOS.es,TEXTOS[k]),...Object.keys(TEXTOS[k].huecos).filter(f=>!TEXTOS[k].huecos[f].includes('___')).map(f=>'sin hueco: '+f),...(IDIOMAS[k]?[]:['no está en IDIOMAS'])]]))}});
 const codigo=fs.readdirSync(path.join(RAIZ,'src'),{recursive:true}).filter(f=>f.endsWith('.js')&&!f.startsWith('textos')).map(f=>fs.readFileSync(path.join(RAIZ,'src',f),'utf8')).join('\n');
 const sobran=R.sobran.filter(f=>!codigo.includes(`'${f}'`));
 console.log(R.pasos+' paneles abiertos; textos fuera de su capa: '+R.malos.length);R.malos.slice(0,30).forEach(m=>console.log('  ',m.join('   en: ')));
 console.log('frases que no usa nadie: '+sobran.length,sobran.slice(0,40));for(const k in R.idiomas)console.log(`idioma ${k}: faltan ${R.idiomas[k].length}`,R.idiomas[k].slice(0,20));
-await b.close();process.exitCode=err||R.malos.length||sobran.length?1:0})();
+await b.close();process.exitCode=err||R.malos.length||sobran.length||Object.values(R.idiomas).some(f=>f.length)?1:0})();

@@ -86,7 +86,7 @@ Inventora mayor, vecina de al lado y madre de Els. Te recibe de noche, te deja u
 2. Nada de instrucciones del juego en un diálogo: van en el objetivo o en un aviso.
 3. Frases cortas: una idea por bocadillo.
 4. La respuesta equivocada debe ser graciosa o útil, y se explica siempre.
-5. El español concuerda con el aspecto elegido: `{a}` se sustituye por «a» u «o».
+5. El español concuerda con el aspecto elegido: `{a}` se sustituye por «a» u «o». Los demás idiomas usan `{chica/chico}`.
 6. Quien trabaja en el ayuntamiento usa *u*; el resto, *je*.
 7. Si cambia una frase en neerlandés, hay que volver a grabar la voz. Ver [diseño de audio](../2-produccion/03-diseno-de-audio.md).
 

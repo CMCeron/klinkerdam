@@ -21,7 +21,7 @@ El idioma es la mecánica del juego: sirve para atender un café, pagar en la ti
 | **Género** | Aventura y rol con combates por turnos; juego educativo de idiomas |
 | **Plataforma** | Navegador de móvil (principal) y de ordenador. Sin instalación |
 | **Idioma que enseña** | Neerlandés, desde cero |
-| **Idioma de las explicaciones** | Español |
+| **Idioma de las explicaciones** | Español, inglés, alemán, polaco o portugués |
 | **Duración** | 7 capítulos. Sin medir con jugadores reales |
 | **Jugadores** | Uno. Sin modo en línea |
 | **Modelo de negocio** | Ninguno: gratis y con licencia libre (MIT) |

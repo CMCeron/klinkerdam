@@ -1,5 +1,13 @@
 # Cambios
 
+## 0.12.0 (2027-01-02)
+
+- El juego se puede jugar en español, inglés, alemán, polaco y portugués de Portugal. Se sigue aprendiendo neerlandés. El idioma se elige en la portada o en Ajustes, y la partida es la misma en todos.
+- Cada idioma es un paquete aparte de la lógica, en `src/textos/`. Solo se carga el elegido, y para añadir otro basta con su carpeta y una línea.
+- Están traducidos los diálogos, las 340 palabras con sus ejemplos, cómo suenan para quien habla cada idioma, los trucos de gramática y los menús.
+- Falta que personas nativas revisen las cuatro traducciones nuevas.
+- El tráiler, que pasa a durar un minuto, y la presentación, de trece diapositivas, enseñan los cinco idiomas.
+
 ## 0.11.1 (2027-01-02)
 
 - Tráiler nuevo, de 56 segundos, con la cocina, las tiendas y los juegos de los capítulos.
