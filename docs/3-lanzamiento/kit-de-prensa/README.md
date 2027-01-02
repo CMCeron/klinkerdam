@@ -38,9 +38,9 @@ Material para hablar del juego en redes, blogs o tiendas. El nombre es provision
 
 ## Tráiler
 
-[trailer.mp4](trailer.mp4) · 48 segundos · 1920 × 1080 · 30 FPS · con música propia y voces del juego
+[trailer.mp4](trailer.mp4) · 56 segundos · 1920 × 1080 · 30 FPS · con música propia y voces del juego
 
-Hecho con escenas del juego real, preparadas para grabarlas. Es anterior a la versión 0.11.0: la cocina y la tienda salen con su aspecto antiguo. Para Google Play hay que subirlo a YouTube.
+Hecho con escenas del juego real, preparadas para grabarlas. Enseña la versión 0.11.0. Para Google Play hay que subirlo a YouTube.
 
 ## Logos e imagen
 
@@ -56,7 +56,7 @@ Steam pide más tamaños, que no están hechos: 462 × 174, 1232 × 706 y 748 ×
 
 ## Capturas
 
-Once en vertical, de 1080 × 1920, y once en horizontal, de 1920 × 1080, en [`capturas/`](capturas/). Son del juego real.
+Doce en vertical, de 1080 × 1920, y doce en horizontal, de 1920 × 1080, en [`capturas/`](capturas/). Son del juego real.
 
 | | | |
 | --- | --- | --- |
@@ -64,6 +64,7 @@ Once en vertical, de 1080 × 1920, y once en horizontal, de 1920 × 1080, en [`c
 
 ![Café](capturas/ancha-11-cafe.png)
 ![Tienda](capturas/ancha-08-tienda.png)
+![Trenes](capturas/ancha-12-trenes.png)
 ![Duinzand](capturas/ancha-09-duinzand.png)
 
 ## Nota de prensa

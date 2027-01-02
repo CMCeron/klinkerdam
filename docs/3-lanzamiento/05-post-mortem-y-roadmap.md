@@ -53,7 +53,6 @@ Propuesta ordenada por prioridad. Sin fechas comprometidas.
 3. Prueba con 5 a 10 personas.
 4. Comprobar que el nombre está libre.
 5. Arreglar la prueba pendiente (P-02).
-6. Volver a grabar las escenas de cocina y tienda del tráiler.
 
 ### 1.1: más cómodo
 

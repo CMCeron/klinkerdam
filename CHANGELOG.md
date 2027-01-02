@@ -1,5 +1,11 @@
 # Cambios
 
+## Sin publicar
+
+- Tráiler nuevo, de 56 segundos, con la cocina, las tiendas y los juegos de los capítulos.
+- La presentación pasa a doce diapositivas: los juegos de cada capítulo, y cocinar y comprar de cerca.
+- Dos capturas nuevas en el kit de prensa. El juego no cambia.
+
 ## 0.11.0 (2027-01-01)
 
 - Los capítulos 2 a 7 dejan de repetir los mismos diez pasos. Cada uno cuenta algo y se aprende haciéndolo:
