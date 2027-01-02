@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8">
 <title>Klinkerdam</title>
-<meta name="claude:search" content="Juego de rol en pixel art para aprender holandés desde cero, en español. Creas tu personaje, recorres cuatro pueblos holandeses, traduces lo que ves con un aparato llamado De Tolk, hablas con los vecinos, cocinas, compras y ganas combates acertando preguntas. Siete capítulos, retos y tres finales. RPG de vocabulario, language game, Dutch for beginners.">
+<meta name="claude:search" content="Juego de rol en pixel art para aprender holandés desde cero, con explicaciones en español, inglés, alemán, polaco o portugués. Creas tu personaje, recorres cuatro pueblos holandeses, traduces lo que ves con un aparato llamado De Tolk, hablas con los vecinos, cocinas, compras y ganas combates acertando preguntas. Siete capítulos, retos y tres finales. RPG de vocabulario, language game, Dutch for beginners, Niederländisch lernen, nauka niderlandzkiego, aprender neerlandês.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;800&family=Pixelify+Sans:wght@500;700&display=swap">
 <link rel="stylesheet" href="src/interfaz/estilos.css">
@@ -24,6 +24,7 @@
   <button id="start" class="main" data-t="portada.jugar"></button>
   <button id="nueva" hidden data-t="portada.nueva"></button>
   <small data-t="portada.ayuda"></small>
+  <div id="idiomas" class="idiomas" role="group" data-ta="ajustes.idioma"></div>
 </section>
 <section id="arena" hidden></section>
 <section id="fogon" hidden></section>
@@ -38,6 +39,7 @@
 <script src="src/textos/es/palabras.js"></script>
 <script src="src/textos/es/dialogos.js"></script>
 <script src="src/textos/es/mundo.js"></script>
+<script src="src/textos/carga.js"></script>
 <script src="src/textos/elige.js"></script>
 <!-- Datos: el neerlandés y el contenido -->
 <script src="src/datos/lineas.js"></script>
@@ -111,6 +113,7 @@
 <script src="src/interfaz/retrato.js"></script>
 <script src="src/interfaz/marcador.js"></script>
 <script src="src/interfaz/personaje.js"></script>
+<script src="src/interfaz/idiomas.js"></script>
 <script src="src/interfaz/menu.js"></script>
 <script src="src/interfaz/registro.js"></script>
 <!-- Escenas -->

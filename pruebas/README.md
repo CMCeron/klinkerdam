@@ -14,6 +14,7 @@ Desde la raíz del repositorio, en una terminal: `python3 -m http.server 8125` (
 | `node pruebas/capitulos.js` | Los juegos de los capítulos: acertar, fallar, cerrar a medias y convertir partidas de la versión anterior |
 | `node pruebas/llega.js` | Que se pueda llegar a todo. En el capítulo 1 sale lo del otro lado del puente: es normal |
 | `node pruebas/ancha.js 1919 870` | Que cada interior quepa entero en una pantalla ancha y que en el móvil siga el plano vertical. Con una carpeta detrás, guarda capturas |
+| `IDIOMA=pl node pruebas/bot.js vivir .9 9` | Cualquiera de las pruebas que usan `base.js`, en otro idioma |
 | `node pruebas/textos.js` | Que no quede ningún texto fuera de `src/textos/` y que a ningún idioma le falte nada |
 | `node pruebas/vieja.js` | Que una partida antigua siga valiendo |
 | `node pruebas/suena.js` | Que todas las frases de los capítulos tengan voz |

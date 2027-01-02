@@ -1,5 +1,5 @@
-// Elige el idioma y escribe los textos fijos de la página. Se carga detrás de todos los idiomas.
-const IDIOMA=(()=>{try{const i=localStorage.getItem('klinkerdam-idioma');if(TEXTOS[i])return i}catch{}return'es'})();
+// Elige el idioma y escribe los textos fijos de la página. Se carga detrás de los idiomas.
+const IDIOMA=(()=>{try{const i=localStorage.getItem(IDIOMA_GUARDADO);if(TEXTOS[i])return i}catch{}return'es'})();
 // Español de base y, encima, lo que tenga el idioma elegido
 const encima=(a,b)=>{if(b===undefined)return a;if(!a||typeof a!='object'||Array.isArray(a))return b;const o={...a};for(const k in b)o[k]=encima(a[k],b[k]);return o};
 const TXT=IDIOMA=='es'?TEXTOS.es:encima(TEXTOS.es,TEXTOS[IDIOMA]);

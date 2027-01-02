@@ -4,7 +4,7 @@
 
 **Alguien ha robado las palabras de un pueblo holandés. Recupéralas y aprende neerlandés desde cero.**
 
-Aventura de pixel art para el navegador, pensada para el móvil y explicada en español. Siete capítulos, cuatro pueblos, 340 palabras y tres finales. El nombre es provisional.
+Aventura de pixel art para el navegador, pensada para el móvil y explicada en español, inglés, alemán, polaco o portugués. Siete capítulos, cuatro pueblos, 340 palabras y tres finales. El nombre es provisional.
 
 | | | |
 | --- | --- | --- |
@@ -42,7 +42,7 @@ JavaScript, HTML y CSS sin librerías ni compilación. El mundo se dibuja en un 
 ```
 index.html      Página del juego y orden de carga
 src/
-  textos/       Lo que se lee en español; aquí irán otros idiomas
+  textos/       Lo que se lee en tu idioma: un paquete por idioma
   datos/        Palabras, diálogos, misiones, recetas y tiendas
   arte/         Dibujos, hechos por código
   motor/        Mapa, movimiento, sonido y partida guardada

@@ -33,7 +33,7 @@ Hechas con Playwright y Chromium sobre la versión 0.11.0, el 1 de enero de 2027
 | `ancha.js` | Los interiores en una pantalla de 1919 × 870 | Caben enteros |
 | `vieja.js` | Convertir partidas antiguas | Correcto |
 | `suena.js` | Voz de los capítulos | Ninguna frase de los capítulos sin voz |
-| `textos.js` | 1.249 paneles y textos, con un idioma de mentira | Ningún texto fuera de `src/textos/`, ninguna frase sin usar ni sin traducir |
+| `textos.js` | 1.249 paneles y textos, con un idioma de mentira | Ningún texto fuera de `src/textos/`, ninguna frase sin usar ni sin traducir en los cinco idiomas |
 | `mov.js`, `amb.js` | Viento y ajuste de movimiento | Correcto |
 | `pan.js`, `dial.js`, `ini2.js` | Paneles, diálogos y comienzo | Sin errores |
 | `chico.js`, `corto.js` | De 360 × 560 a 844 × 390 | Sin errores |
